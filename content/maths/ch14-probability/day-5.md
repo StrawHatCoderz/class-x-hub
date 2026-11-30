@@ -6,6 +6,7 @@ crumb: "Two dice"
 weight: 50
 date: 2026-12-04T18:00:00+05:30
 publishDate: 2026-12-04T18:00:00+05:30
+draft: true
 eyebrow: "Ch 14 · Probability"
 lead: "What changes when an item is not put back, then the 36-outcome table for two dice."
 toc: true

@@ -6,6 +6,7 @@ crumb: "Collections & coins"
 weight: 40
 date: 2026-12-03T18:00:00+05:30
 publishDate: 2026-12-03T18:00:00+05:30
+draft: true
 eyebrow: "Ch 14 · Probability"
 lead: "Count objects in bags and boxes the same way every time, then list the outcomes for two coins and three tosses."
 toc: true

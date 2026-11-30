@@ -8,16 +8,13 @@ Launch content: **Mathematics · Ch 14 Probability**, starting with the overview
 
 Each lesson page has a `publishDate`. Pages dated in the future are not built, and they don't appear in the menu, on Home or in search. The GitHub Actions workflow rebuilds the site every day at 18:05 IST, so a page goes live at the first rebuild after its `publishDate` without anyone pushing a change.
 
-| Page | `publishDate` now |
+| Page | Status |
 | --- | --- |
-| Overview, *Outcomes & the formula* | Mon 30 Nov, 6 pm |
-| *Complements & bounds* | Tue 1 Dec, 6 pm |
-| *Playing cards* | Wed 2 Dec, 6 pm |
-| *Collections & coins* | Thu 3 Dec, 6 pm |
-| *Two dice* | Fri 4 Dec, 6 pm |
+| Overview, *Outcomes & the formula* | Live since Mon 30 Nov |
+| *Complements & bounds*, *Playing cards*, *Collections & coins*, *Two dice* | Held back (`draft: true`), released by hand |
 | Formula sheet | Held back (`draft: true`) |
 
-To hold a lesson back, move its `publishDate` later or add `draft: true`. To publish the formula sheet, remove `draft: true` from `content/maths/ch14-probability/formulas.md`.
+To release a held-back page, remove its `draft: true` line and push; it goes live on that push (as long as its `publishDate` has passed). To hold a lesson back, move its `publishDate` later or add `draft: true`. To publish the formula sheet, remove `draft: true` from `content/maths/ch14-probability/formulas.md`.
 
 Pages never show day numbers, study timings or test dates; those stay in this README and the teaching plan.
 
