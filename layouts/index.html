@@ -1,0 +1,38 @@
+{{ define "main" }}
+{{ $ch := site.GetPage "/maths/ch14-probability" }}
+{{ $latest := index ($ch.RegularPages.ByWeight.Reverse) 0 }}
+<div class="home">
+  <p class="eyebrow">Mathematics · {{ $ch.Params.navTitle }}</p>
+  <h1>Ready for today's lesson?</h1>
+  <p class="lead">One chapter at a time, in the textbook's own order. Read the concept, try the worked example yourself, then do the practice questions.</p>
+
+  {{ with $latest }}
+  <section class="today" aria-labelledby="today-title">
+    <span class="today__spine" aria-hidden="true"></span>
+    <div class="today__body">
+      <p class="today__eyebrow">Latest lesson · {{ $ch.Params.navTitle }}</p>
+      <h2 class="today__title" id="today-title">{{ .Title }}</h2>
+      {{ with .Params.lead }}<p class="today__lead">{{ . }}</p>{{ end }}
+      <div class="actions">
+        <a class="btn btn--primary" href="{{ .RelPermalink }}">Open lesson</a>
+        <a class="btn btn--secondary" href="{{ $ch.RelPermalink }}">Chapter overview</a>
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  <h2>Subjects</h2>
+  <div class="subjects">
+    {{ range site.Sections.ByWeight }}{{ if ne .Params.nav false }}
+    <a class="subject-tile" href="{{ .RelPermalink }}">
+      <span class="subject-tile__spine" aria-hidden="true"></span>
+      <span class="subject-tile__body">
+        <span class="subject-tile__name">{{ .Title }}</span>
+        <span class="subject-tile__sub">{{ range first 1 .Sections.ByWeight }}{{ .Params.navTitle | default .Title }}{{ end }}</span>
+        <span class="subject-tile__count">{{ len .Sections }} chapter{{ if ne (len .Sections) 1 }}s{{ end }}</span>
+      </span>
+    </a>
+    {{ end }}{{ end }}
+  </div>
+</div>
+{{ end }}

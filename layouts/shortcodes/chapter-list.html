@@ -1,0 +1,12 @@
+<div class="subjects">
+{{ range .Page.Sections.ByWeight }}
+  <a class="subject-tile" href="{{ .RelPermalink }}">
+    <span class="subject-tile__spine" aria-hidden="true"></span>
+    <span class="subject-tile__body">
+      <span class="subject-tile__name">{{ .Params.navTitle | default .Title }}</span>
+      <span class="subject-tile__sub">{{ .Params.lead | plainify | truncate 90 }}</span>
+      <span class="subject-tile__count">{{ len .RegularPages }} pages live</span>
+    </span>
+  </a>
+{{ end }}
+</div>

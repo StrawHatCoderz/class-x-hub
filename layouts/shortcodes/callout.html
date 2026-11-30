@@ -1,0 +1,6 @@
+{{ $type := .Get "type" | default "tip" }}
+{{ $default := dict "tip" "Good to know" "mistake" "Common mistake" "formula" "Formula" }}
+<aside class="callout callout--{{ $type }}">
+  <p class="callout__title">{{ .Get "title" | default (index $default $type) }}</p>
+  <div class="callout__body">{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+</aside>

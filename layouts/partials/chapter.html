@@ -1,0 +1,4 @@
+{{/* Returns the chapter section (section whose parent is a subject) for a page, or nil. */}}
+{{ $ch := false }}
+{{ if and .IsSection .Params.schedule }}{{ $ch = . }}{{ else if and .Parent .Parent.Params.schedule }}{{ $ch = .Parent }}{{ end }}
+{{ return $ch }}

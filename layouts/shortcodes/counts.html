@@ -1,0 +1,4 @@
+{{ $s := index site.Data .Page.Parent.Params.schedule }}
+<ul class="counts">
+{{ range $s.counts }}<li><span class="counts__k">{{ .k }}</span><span class="counts__v">{{ .v }}</span></li>{{ end }}
+</ul>

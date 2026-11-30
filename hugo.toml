@@ -1,0 +1,28 @@
+baseURL = "http://localhost:1313/"
+languageCode = "en-in"
+title = "Class X Study Hub"
+timeZone = "Asia/Kolkata"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "Daily lessons, practice and formulas for Class X AP SSC."
+  meta = "AP SSC · 2026–27"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.goldmark.parser.attribute]
+    block = true
+  [markup.goldmark.extensions.typographer]
+    disable = false
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 2
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML"]
+
+[sitemap]
+  changeFreq = "daily"

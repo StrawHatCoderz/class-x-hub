@@ -1,0 +1,9 @@
+{{ $s := index site.Data .Page.Parent.Params.schedule }}
+<figure style="margin:0 0 16px">
+<ul class="sum-chart" aria-label="Number of ways to get each sum with two dice, out of 36">
+{{ range $i, $c := $s.sums }}
+  <li><span class="sum-chart__n">{{ $c }}</span><span class="sum-chart__bar{{ if eq $c 6 }} sum-chart__bar--peak{{ end }}" style="height: {{ mul $c 22 }}px" aria-hidden="true"></span><span class="sum-chart__x"><span class="visually-hidden">sum </span>{{ add $i 2 }}</span></li>
+{{ end }}
+</ul>
+<figcaption class="source-line">Sum on two dice (bottom) and the number of ways to get it, out of 36 (top).</figcaption>
+</figure>

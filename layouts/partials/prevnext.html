@@ -1,0 +1,17 @@
+{{ $ch := partial "chapter.html" . }}
+{{ with $ch }}
+  {{ $seq := slice . }}
+  {{ range .RegularPages.ByWeight }}{{ $seq = $seq | append . }}{{ end }}
+  {{ $i := -1 }}
+  {{ range $k, $p := $seq }}{{ if eq $p $ }}{{ $i = $k }}{{ end }}{{ end }}
+  {{ if ge $i 0 }}
+  <nav class="prevnext" aria-label="Previous and next" data-pagefind-ignore>
+    {{ if gt $i 0 }}{{ with index $seq (sub $i 1) }}
+      <a class="btn btn--secondary" href="{{ .RelPermalink }}" rel="prev"><span class="prevnext__dir">Previous</span><span class="prevnext__title">{{ .Params.navTitle | default .LinkTitle }}</span></a>
+    {{ end }}{{ end }}
+    {{ if lt $i (sub (len $seq) 1) }}{{ with index $seq (add $i 1) }}
+      <a class="btn btn--primary" href="{{ .RelPermalink }}" rel="next"><span class="prevnext__dir">Next</span><span class="prevnext__title">{{ .Params.navTitle | default .LinkTitle }}</span></a>
+    {{ end }}{{ end }}
+  </nav>
+  {{ end }}
+{{ end }}

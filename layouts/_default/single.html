@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ $ch := partial "chapter.html" . }}
+<div class="page">
+  <article class="article{{ if .Params.wide }} article--wide{{ end }}" data-pagefind-body>
+    {{ partial "breadcrumb.html" . }}
+    {{ with .Params.eyebrow }}<p class="eyebrow" data-pagefind-ignore>{{ . }}</p>{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
+    {{ if .Params.toc }}
+    <details class="toc-inline"><summary>On this page</summary>{{ .TableOfContents }}</details>
+    {{ end }}
+    {{ .Content }}
+    {{ partial "prevnext.html" . }}
+  </article>
+  {{ if .Params.toc }}
+  <aside class="toc" aria-label="On this page">
+    <p class="label">On this page</p>
+    {{ .TableOfContents }}
+  </aside>
+  {{ end }}
+</div>
+{{ end }}

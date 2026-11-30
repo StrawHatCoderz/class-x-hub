@@ -1,0 +1,67 @@
+/* Design tokens — copied from the Figma file "AP SSC Study Hub — Website Design" (Color + Space & Radius collections, text styles). */
+
+@font-face { font-family: "Literata"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/literata-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Literata"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/literata-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/public-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/public-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/public-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); }
+
+:root {
+  /* Colour */
+  --bg-paper: #F7F4EC;
+  --bg-surface: #FFFDF8;
+  --bg-highlight: #FBEFC7;
+  --bg-link-soft: #E3EEF0;
+  --bg-mistake-soft: #F8E4E1;
+  --text-ink: #1E2430;
+  --text-muted: #5B6372;
+  --text-link: #155E75;
+  --text-on-dark: #FFFDF8;
+  --border-rule: #E4DED0;
+  --accent-margin: #C4453A;   /* lines, borders, icons */
+  --accent-text: #B23A30;     /* small red text: 4.9:1 on mistake-soft */
+  --subject-maths: #155E75;
+
+  /* Type families */
+  --font-serif: "Literata", Georgia, "Times New Roman", serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Type scale — desktop (phone values set in site.css media query) */
+  --h1: 600 36px/44px var(--font-serif);
+  --h2: 600 26px/34px var(--font-serif);
+  --h3: 600 20px/28px var(--font-serif);
+  --lead: 400 19px/30px var(--font-serif);
+  --body: 400 17px/28px var(--font-sans);
+  --small: 400 15px/24px var(--font-sans);
+  --nav: 500 15px/22px var(--font-sans);
+  --label: 600 12px/16px var(--font-sans);
+  --button: 600 15px/20px var(--font-sans);
+  --formula: 500 16px/24px var(--font-mono);
+  --mono-small: 400 13px/20px var(--font-mono);
+
+  /* Space & radius */
+  --s4: 4px; --s8: 8px; --s12: 12px; --s16: 16px; --s24: 24px; --s32: 32px; --s48: 48px;
+  --radius: 4px; --radius-md: 8px;
+
+  /* Layout */
+  --topbar-h: 64px;
+  --sidebar-w: 280px;
+  --article-w: 720px;
+  --toc-w: 220px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --topbar-h: 56px;
+    --h1: 600 28px/36px var(--font-serif);
+    --h2: 600 22px/30px var(--font-serif);
+    --h3: 600 18px/26px var(--font-serif);
+    --lead: 400 17px/28px var(--font-serif);
+    --body: 400 16px/26px var(--font-sans);
+    --nav: 500 16px/24px var(--font-sans);
+    --formula: 500 15px/22px var(--font-mono);
+  }
+}

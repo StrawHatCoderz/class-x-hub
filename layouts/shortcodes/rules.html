@@ -1,0 +1,6 @@
+{{ $s := index site.Data .Page.Parent.Params.schedule }}
+<ol class="rules">
+{{ range $i, $r := $s.rules }}
+  <li><span class="rules__n">{{ printf "%02d" (add $i 1) }}</span><span class="rules__f">{{ $r.f }}</span><span class="rules__use">{{ $r.use }}</span></li>
+{{ end }}
+</ol>

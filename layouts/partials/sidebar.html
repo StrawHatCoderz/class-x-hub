@@ -1,0 +1,30 @@
+{{ $current := . }}
+<nav id="sidebar" class="sidebar" aria-label="Contents" data-sidebar>
+  <div class="sidebar__close">
+    <p class="label">Contents</p>
+    <button class="icon-btn" type="button" aria-label="Close menu" data-menu-close>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <p class="label sidebar__label">Contents</p>
+  {{ range site.Sections.ByWeight }}
+    {{ if ne .Params.nav false }}
+    {{ $subject := . }}
+    <div class="nav-section">
+      <a class="nav-subject" href="{{ .RelPermalink }}"{{ if eq $current $subject }} aria-current="page"{{ end }}>
+        <span class="nav-subject__dot" aria-hidden="true"></span>{{ .Title }}
+      </a>
+      {{ range .Sections.ByWeight }}
+        {{ $chapter := . }}
+        <a class="nav-chapter" href="{{ .RelPermalink }}">{{ .Params.navTitle | default .Title }}</a>
+        <ul class="nav-list">
+          <li><a class="nav-item" href="{{ .RelPermalink }}"{{ if eq $current $chapter }} aria-current="page"{{ end }}>Overview</a></li>
+          {{ range $chapter.RegularPages.ByWeight }}
+            <li><a class="nav-item" href="{{ .RelPermalink }}"{{ if eq $current . }} aria-current="page"{{ end }}>{{ .Params.navTitle | default .LinkTitle }}</a></li>
+          {{ end }}
+        </ul>
+      {{ end }}
+    </div>
+    {{ end }}
+  {{ end }}
+</nav>

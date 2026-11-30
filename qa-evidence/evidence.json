@@ -1,0 +1,28 @@
+{
+  "contract": "Class X Study Hub (Hugo static site). Job: the learner opens today's lesson, works through it and closes it. Primary action: open the day's lesson. Hierarchy: next lesson first, then the week, then subjects. Contract source: 'Class X Study Hub — Website Build Plan' doc (Design direction, Responsive layout) and Figma file 3Fz0VWvnOOXBtqg0pQFKtX desktop frames.",
+  "targetViewports": ["390x844", "1440x900"],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "axe-core 4 (wcag2a, wcag2aa, wcag21aa, best-practice) run on 9 pages at 1440 and 390 wide: no violations after fixes (red numbers moved to accent-text #B23A30, unique table region names, search input aria-label). Keyboard: Tab reaches skip link then menu button; Enter opens the drawer with aria-expanded=true and focus on the current lesson; Esc closes it and returns focus to the menu button; focus ring solid 2px. prefers-reduced-motion disables the drawer transition. Lighthouse mobile on Day 3: accessibility 100 (lh-day3-mobile.json)."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Home, overview, Day 3, Day 5 and formula sheet checked at 1440x900 and 390x844: document scrollWidth equals clientWidth on every page (no sideways page scroll). Under 768 px the sidebar is a drawer, the day strip and tables scroll inside their own boxes, and Previous/Next is a fixed bottom bar. 768-1199 px uses the drawer and a centred article; 1200 px and up shows sidebar, article and On-this-page columns."
+  },
+  "contentStates": {
+    "loading": {"status": "not-applicable", "reason": "Static pages with no client-side data fetching; the page is complete when the HTML arrives. The search page relies on Pagefind's own loading state."},
+    "empty": {"status": "pass", "evidence": "A lesson that is not yet published shows in the sidebar and day strip as a non-link item with 'Opens <date>, 6 pm', and the overview's status column says when it opens. Built at 22:00 IST on 30 Nov, only Day 1 is a link."},
+    "error": {"status": "pass", "evidence": "Custom 404 page (404-390x844.png) explains that a lesson may not be published yet and offers Home and Ch 14 overview buttons."},
+    "partial": {"status": "not-applicable", "reason": "Each page is built whole at deploy time; there is no partially loaded data. Unpublished days are covered by the empty state."},
+    "success": {"status": "not-applicable", "reason": "There are no forms or actions that complete; reading a page is the whole job. No progress tracking by decision (no login)."},
+    "permission": {"status": "not-applicable", "reason": "Public site with no login and no restricted content, confirmed in the plan doc."}
+  },
+  "renderedEvidence": [
+    {"viewport": "390x844", "artifact": "day3-390x844.png", "observation": "Day 3 on a phone: 56 px top bar with menu and search icons, margin line 12 px from the edge, day strip scrolls sideways, collapsed 'On this page', fixed Previous/Next bar at the bottom with titles truncated, no overflow."},
+    {"viewport": "390x844", "artifact": "drawer-390x844.png", "observation": "Menu drawer open: Contents label, close button, current lesson highlighted with focus ring, page dimmed behind a scrim."},
+    {"viewport": "390x844", "artifact": "home-390x844.png", "observation": "Home on a phone: date eyebrow, 'Tomorrow is Day 1.', next-lesson panel with buttons wrapping onto two rows, week strip scrolling sideways, one Maths tile."},
+    {"viewport": "390x844", "artifact": "404-390x844.png", "observation": "Error state: 404 page with explanation and two recovery buttons."},
+    {"viewport": "1440x900", "artifact": "day3-1440x900.png", "observation": "Day 3 on desktop: 280 px sidebar with Day 3 active, 720 px article with red margin line, On-this-page column with Today box; matches the Figma Lesson frame layout."},
+    {"viewport": "1440x900", "artifact": "home-1440x900.png", "observation": "Home on desktop: next-lesson panel with maths spine, week strip with re-test chip in red, subjects grid with only Maths (launch scope)."}
+  ]
+}

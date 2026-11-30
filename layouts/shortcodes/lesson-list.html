@@ -1,0 +1,5 @@
+<ol class="lessons">
+{{ range .Page.RegularPages.ByWeight }}
+  <li><a href="{{ .RelPermalink }}"><span class="lessons__title">{{ .Title }}</span>{{ with .Params.lead }}<span class="lessons__lead">{{ . }}</span>{{ end }}</a></li>
+{{ end }}
+</ol>
