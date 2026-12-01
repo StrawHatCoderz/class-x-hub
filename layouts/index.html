@@ -22,7 +22,7 @@
 
   <h2>Subjects</h2>
   <div class="subjects">
-    {{ range site.Sections.ByWeight }}{{ if ne .Params.nav false }}
+    {{ range site.Sections.ByWeight }}{{ if and (ne .Params.nav false) (ne .Params.category "assessments") }}
     <a class="subject-tile" href="{{ .RelPermalink }}">
       <span class="subject-tile__body">
         <span class="subject-tile__name">{{ .Title }}</span>

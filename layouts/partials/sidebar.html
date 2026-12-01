@@ -24,6 +24,13 @@
           {{ end }}
         </ul>
       {{ end }}
+      {{ if and (not .Sections) .RegularPages }}
+        <ul class="nav-list nav-list--flat">
+          {{ range .RegularPages.ByWeight }}
+            <li><a class="nav-item" href="{{ .RelPermalink }}"{{ if eq $current . }} aria-current="page"{{ end }}>{{ .Params.navTitle | default .LinkTitle }}</a></li>
+          {{ end }}
+        </ul>
+      {{ end }}
     </div>
     {{ end }}
   {{ end }}
