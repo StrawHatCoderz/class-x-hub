@@ -16,5 +16,5 @@ Inside a block:
 - **Bullets** are for unordered examples or facts.
 - **Numbered lists** are only for ordered steps (worked examples).
 - **Tables** are for comparisons or look-up data.
-- **Diagrams** go right after the core idea they show, inside `<figure class="diagram">`.
+- **Diagrams** go right after the core idea they show, inside `<figure class="diagram">`. One idea per diagram. Never one combined picture for several ideas.
 - Never start a paragraph with a bold number such as `**3. Name.**`. Use a heading.
