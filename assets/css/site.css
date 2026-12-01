@@ -74,6 +74,8 @@ a:hover { text-decoration-thickness: 2px; }
 .article h2 { font: var(--h2); letter-spacing: -0.005em; margin: 48px 0 16px; }
 .article h3 { font: var(--h3); margin: 32px 0 12px; }
 .article h2 + h3 { margin-top: 16px; }
+.article h4 { font: 600 18px/26px var(--font-sans); margin: 32px 0 8px; }
+.article h5 { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin: 28px 0 10px; padding-top: 12px; border-top: 1px solid var(--border-rule); }
 .article p { margin: 0 0 16px; }
 .article ul, .article ol { margin: 0 0 16px; padding-left: 24px; }
 .article li { margin: 0 0 6px; }
@@ -300,3 +302,6 @@ a.day-chip:hover { border-color: var(--text-link); }
 .dg-sw { stroke: var(--text-ink); stroke-width: 1; }
 .dg-gas { fill: none; stroke-dasharray: 2 2; }
 .dg-white { fill: #fff; }
+
+.dg-n{fill:var(--text-link)}
+.dg-sub{font-size:14px;fill:var(--text-muted)}

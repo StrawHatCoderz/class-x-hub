@@ -17,9 +17,11 @@ Used in: Chapter 1 opening page (milk, iron tawa, grapes, cooking, digestion, re
 
 ### Concept
 
-**1. Things change all the time.** Ice melts. Milk turns into curd. An iron pan gets rusty. A matchstick burns. Scientists sort all these changes into two kinds.
+Ice melts. Milk turns into curd. An iron pan gets rusty. A matchstick burns. Scientists sort all these changes into two kinds.
 
-**2. Physical change.** The substance stays the *same substance*. Only its shape, size or state changes. No new substance is made, and the change can usually be reversed.
+#### 1. Physical change
+
+The substance stays the *same substance*. Only its shape, size or state changes. No new substance is made, and the change can usually be reversed.
 - Ice melts to water, and water freezes back to ice.
 - Sugar dissolves in water. If you let the water evaporate, the sugar comes back.
 - A glass breaks, paper is torn, a vegetable is cut.
@@ -51,7 +53,9 @@ Used in: Chapter 1 opening page (milk, iron tawa, grapes, cooking, digestion, re
 <figcaption><b>Physical change.</b> Ice melts into water. Before and after, there are the same H<sub>2</sub>O molecules. Only the way they are arranged and move has changed. Cool the water and it goes back to ice, so the change can be reversed.</figcaption>
 </figure>
 
-**3. Chemical change.** One or more **new substances** are formed, and they have properties different from the ones you started with. It is usually very hard to get the original substances back. A chemical change is the same thing as a **chemical reaction**.
+#### 2. Chemical change
+
+One or more **new substances** are formed, and they have properties different from the ones you started with. It is usually very hard to get the original substances back. A chemical change is the same thing as a **chemical reaction**.
 - A matchstick or a piece of paper burns. Ash, smoke and gases are new substances.
 - Milk left out in summer turns sour. Grape juice ferments.
 - An iron tawa left in a damp place gets a reddish-brown coating (rust).
@@ -86,7 +90,8 @@ Used in: Chapter 1 opening page (milk, iron tawa, grapes, cooking, digestion, re
 <figcaption><b>Chemical change.</b> Magnesium burns in oxygen. The same atoms are joined in a new way and make magnesium oxide, a new substance that looks and behaves differently from both magnesium and oxygen. The picture shows 4 atoms before and the same 4 atoms after. This change cannot easily be reversed.</figcaption>
 </figure>
 
-**4. Side by side.**
+##### Side by side
+
 
 | | Physical change | Chemical change |
 |---|---|---|
@@ -94,20 +99,28 @@ Used in: Chapter 1 opening page (milk, iron tawa, grapes, cooking, digestion, re
 | Can it be reversed easily? | Usually yes | Usually no |
 | Example | Ice melting | Paper burning |
 
-**5. Clues that a chemical reaction has happened.** The chapter gives four things to look for:
+##### How to tell: the clues
+
+The chapter gives four things to look for:
 - change in state
 - change in colour
 - a gas being given off (bubbles, fumes, smell)
 - change in temperature (the vessel becomes hot or cold)
 
-**6. The real test.** The clues only *suggest* a reaction. The real question is always: **has a new substance been formed?**
+##### How to tell: the real test
 
-**Worked example (textbook Activity 1.1).** A magnesium ribbon is burnt in air. It burns with a dazzling white flame and leaves a white powder.
+The clues only *suggest* a reaction. The real question is always: **has a new substance been formed?**
+
+##### Worked example · textbook Activity 1.1
+
+A magnesium ribbon is burnt in air. It burns with a dazzling white flame and leaves a white powder.
 1. Colour changed: a shiny grey ribbon became a white powder.
 2. A new substance has appeared. It is called magnesium oxide.
 3. So this is a **chemical change**.
 
-**Worked example (textbook Activity 1.3).** Zinc granules are put in dilute hydrochloric acid. Bubbles appear around the zinc, and the test tube becomes warm.
+##### Worked example · textbook Activity 1.3
+
+Zinc granules are put in dilute hydrochloric acid. Bubbles appear around the zinc, and the test tube becomes warm.
 1. A gas is given off (the bubbles).
 2. The temperature changes (the tube warms up).
 3. Two clues, and a new gas is formed, so this is a **chemical change**.
@@ -163,26 +176,96 @@ Used in: sections 1.1 to 1.2 (every equation). First met in earlier classes.
 
 ### Concept
 
-**1. Atoms.** All matter is made of extremely small particles called **atoms**. They are far too small to see, even with a school microscope. An atom of one element is different from an atom of every other element.
+#### 1. Atoms
 
-**2. What Chapter 1 says about atoms.** In a chemical reaction the atoms of one element do **not** turn into atoms of another element. No atom disappears and no new atom appears from nowhere. The atoms simply join up in new ways. Remember this sentence. It is the reason equations have to be balanced.
+All matter is made of extremely small particles called **atoms**. They are far too small to see, even with a school microscope. An atom of one element is different from an atom of every other element.
 
-**3. Element.** A substance made of only **one kind of atom**. It cannot be broken down into anything simpler by chemical methods.
+{{< callout type="chapter" title="Why it matters in Chapter 1" >}}
+In a chemical reaction the atoms of one element do **not** turn into atoms of another element. No atom disappears and no new atom appears from nowhere. The atoms simply join up in new ways. Remember this sentence. It is the reason equations have to be balanced.
+{{< /callout >}}
+
+#### 2. Element
+
+A substance made of only **one kind of atom**. It cannot be broken down into anything simpler by chemical methods.
 - Examples: magnesium (Mg), iron (Fe), copper (Cu), carbon (C), oxygen (<span style="white-space:nowrap">O<sub>2</sub></span>), hydrogen (<span style="white-space:nowrap">H<sub>2</sub></span>).
 
-**4. Molecule.** Two or more atoms joined together.
+#### 3. Molecule
+
+Two or more atoms joined together.
 - A molecule of an element has atoms of the *same* kind: oxygen <span style="white-space:nowrap">O<sub>2</sub></span> has 2 oxygen atoms, hydrogen <span style="white-space:nowrap">H<sub>2</sub></span> has 2 hydrogen atoms.
 - A molecule of a compound has atoms of *different* kinds: water <span style="white-space:nowrap">H<sub>2</sub>O</span> has 2 hydrogen atoms and 1 oxygen atom.
 - Many metals, such as Mg, Fe and Zn, are written as single atoms.
 
-**5. Compound.** A substance made of **two or more different elements joined chemically in a fixed proportion**. A compound looks and behaves differently from the elements it is made of.
+#### 4. Compound
+
+A substance made of **two or more different elements joined chemically in a fixed proportion**. A compound looks and behaves differently from the elements it is made of.
 - Examples: water <span style="white-space:nowrap">H<sub>2</sub>O</span>, carbon dioxide <span style="white-space:nowrap">CO<sub>2</sub></span>, sodium chloride <span style="white-space:nowrap">NaCl</span>, magnesium oxide <span style="white-space:nowrap">MgO</span>.
 - Magnesium (a silvery metal) and oxygen (a gas) join to make magnesium oxide, a white powder. Nothing about the powder looks like either of its parents.
 
-**6. Mixture.** Two or more substances that are only **mixed**, not chemically joined. There is no fixed proportion, each substance keeps its own properties, and a mixture can be separated by simple physical methods.
+#### 5. Mixture
+
+Two or more substances that are only **mixed**, not chemically joined. There is no fixed proportion, each substance keeps its own properties, and a mixture can be separated by simple physical methods.
 - Examples: air, salt dissolved in water, sand and water, soil.
 
-**7. How to classify a substance (ask in this order):**
+##### The five ideas in one picture
+
+<figure class="diagram">
+<svg viewBox="0 0 420 510" role="img" aria-labelledby="dg5t dg5d">
+<title id="dg5t">Atom, element, molecule, compound and mixture</title>
+<desc id="dg5d">Five rows of particle pictures. An atom is one single particle. An element has only one kind of atom, such as magnesium atoms or oxygen molecules. A molecule is two or more atoms joined, such as hydrogen and water. A compound has different atoms joined in a fixed ratio, such as magnesium oxide. A mixture has different substances side by side but not joined, such as nitrogen and oxygen in air.</desc>
+<defs>
+<g id="d5mg"><circle class="dg-mg" r="10"/></g>
+<g id="d5o"><circle class="dg-o" r="10"/></g>
+<g id="d5h"><circle class="dg-h" r="8"/></g>
+<g id="d5o2"><circle class="dg-o" cx="-8" r="9"/><circle class="dg-o" cx="8" r="9"/></g>
+<g id="d5n2"><circle class="dg-n" cx="-8" r="9"/><circle class="dg-n" cx="8" r="9"/></g>
+<g id="d5h2"><circle class="dg-h" cx="-6" r="7"/><circle class="dg-h" cx="6" r="7"/></g>
+<g id="d5w"><circle class="dg-h" cx="-11" cy="8" r="6"/><circle class="dg-h" cx="11" cy="8" r="6"/><circle class="dg-o" cx="0" cy="-3" r="10"/></g>
+<g id="d5mgo"><circle class="dg-mg" cx="-8" r="10"/><circle class="dg-o" cx="9" r="8"/></g>
+</defs>
+<rect class="dg-panel" x="5" y="6" width="410" height="86" rx="4"/>
+<text x="18" y="30"><tspan class="dg-label">Atom</tspan><tspan class="dg-note" dx="8">one tiny particle</tspan></text>
+<use href="#d5mg" transform="translate(60 66)"/>
+<use href="#d5o" transform="translate(120 66)"/>
+<use href="#d5h" transform="translate(180 66)"/>
+<rect class="dg-panel" x="5" y="100" width="410" height="86" rx="4"/>
+<text x="18" y="124"><tspan class="dg-label">Element</tspan><tspan class="dg-note" dx="8">only one kind of atom</tspan></text>
+<use href="#d5mg" transform="translate(50 160)"/>
+<use href="#d5mg" transform="translate(95 160)"/>
+<use href="#d5mg" transform="translate(140 160)"/>
+<use href="#d5o2" transform="translate(250 160)"/>
+<use href="#d5o2" transform="translate(310 160)"/>
+<use href="#d5o2" transform="translate(370 160)"/>
+<rect class="dg-panel" x="5" y="194" width="410" height="86" rx="4"/>
+<text x="18" y="218"><tspan class="dg-label">Molecule</tspan><tspan class="dg-note" dx="8">two or more atoms joined</tspan></text>
+<use href="#d5h2" transform="translate(55 254)"/>
+<use href="#d5h2" transform="translate(110 254)"/>
+<use href="#d5w" transform="translate(230 254)"/>
+<use href="#d5w" transform="translate(300 254)"/>
+<rect class="dg-panel" x="5" y="288" width="410" height="86" rx="4"/>
+<text x="18" y="312"><tspan class="dg-label">Compound</tspan><tspan class="dg-note" dx="8">different atoms joined, fixed ratio</tspan></text>
+<use href="#d5mgo" transform="translate(60 348)"/>
+<use href="#d5mgo" transform="translate(135 348)"/>
+<use href="#d5mgo" transform="translate(210 348)"/>
+<use href="#d5mgo" transform="translate(285 348)"/>
+<rect class="dg-panel" x="5" y="382" width="410" height="86" rx="4"/>
+<text x="18" y="406"><tspan class="dg-label">Mixture</tspan><tspan class="dg-note" dx="8">substances mixed, not joined</tspan></text>
+<use href="#d5n2" transform="translate(50 436) rotate(20)"/>
+<use href="#d5o2" transform="translate(110 450) rotate(-30)"/>
+<use href="#d5n2" transform="translate(170 438) rotate(50)"/>
+<use href="#d5n2" transform="translate(250 452) rotate(-15)"/>
+<use href="#d5o2" transform="translate(305 434) rotate(40)"/>
+<use href="#d5n2" transform="translate(365 448) rotate(-35)"/>
+<circle class="dg-o" cx="16" cy="490" r="7"/><text class="dg-sub" x="28" y="495">Oxygen</text>
+<circle class="dg-h" cx="104" cy="490" r="7"/><text class="dg-sub" x="116" y="495">Hydrogen</text>
+<circle class="dg-mg" cx="204" cy="490" r="7"/><text class="dg-sub" x="216" y="495">Magnesium</text>
+<circle class="dg-n" cx="312" cy="490" r="7"/><text class="dg-sub" x="324" y="495">Nitrogen</text>
+</svg>
+<figcaption>Each coloured ball is one atom. Touching balls are joined. In the mixture, nitrogen and oxygen sit side by side (this is air), and each keeps its own properties.</figcaption>
+</figure>
+
+##### How to classify a substance
+
 
 | Question | If yes |
 |---|---|
@@ -190,7 +273,9 @@ Used in: sections 1.1 to 1.2 (every equation). First met in earlier classes.
 | Is it two or more kinds of atoms chemically joined in a fixed ratio? | Compound |
 | Are separate substances just mixed together? | Mixture |
 
-**Worked example.** Classify (a) oxygen gas <span style="white-space:nowrap">O<sub>2</sub></span>, (b) carbon dioxide <span style="white-space:nowrap">CO<sub>2</sub></span>, (c) air.
+##### Worked example
+
+Classify (a) oxygen gas <span style="white-space:nowrap">O<sub>2</sub></span>, (b) carbon dioxide <span style="white-space:nowrap">CO<sub>2</sub></span>, (c) air.
 - (a) <span style="white-space:nowrap">O<sub>2</sub></span> has two atoms, but both are oxygen. One kind of atom, so it is an **element**.
 - (b) <span style="white-space:nowrap">CO<sub>2</sub></span> has carbon and oxygen atoms joined in a fixed ratio of 1 : 2. It is a **compound**.
 - (c) Air is nitrogen, oxygen and other gases mixed together, in no fixed ratio. It is a **mixture**.

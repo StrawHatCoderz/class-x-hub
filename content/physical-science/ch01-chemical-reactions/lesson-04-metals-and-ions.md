@@ -17,16 +17,22 @@ Used in: section 1.2.3 (Displacement reaction). Chapter 3 teaches this in full; 
 
 ### Concept
 
-**1. Metals around us.** Iron, copper, aluminium, zinc, silver and gold are metals. They are usually shiny and they conduct heat and electricity.
+#### 1. Metals around us
 
-**2. Reactivity.** **Reactivity** tells you how easily a metal takes part in chemical reactions. Metals are very different from each other.
+Iron, copper, aluminium, zinc, silver and gold are metals. They are usually shiny and they conduct heat and electricity.
+
+#### 2. Reactivity
+
+**Reactivity** tells you how easily a metal takes part in chemical reactions. Metals are very different from each other.
 - **Sodium and potassium** react so quickly that they are stored under kerosene.
 - **Magnesium** burns with a dazzling white flame. You saw this in the first activity of the chapter.
 - **Iron** reacts slowly: it rusts over weeks and months.
 - **Copper** slowly turns green when left in damp air.
 - **Gold** stays shiny for thousands of years.
 
-**3. The reactivity series (a short version).** Metals can be arranged from most reactive to least reactive.
+#### 3. The reactivity series (a short version)
+
+Metals can be arranged from most reactive to least reactive.
 
 | Order | Metal | Symbol |
 |---|---|---|
@@ -42,14 +48,20 @@ Used in: section 1.2.3 (Displacement reaction). Chapter 3 teaches this in full; 
 | | Silver | Ag |
 | Least reactive | Gold | Au |
 
-**4. The big idea: displacement.** A **more reactive metal can push out (displace) a less reactive metal** from a solution of its compound. A less reactive metal cannot push out a more reactive one.
+#### 4. The big idea: displacement
 
-**Worked example 1.** An iron nail is dipped in copper sulphate solution. Will anything happen?
+A **more reactive metal can push out (displace) a less reactive metal** from a solution of its compound. A less reactive metal cannot push out a more reactive one.
+
+##### Worked example 1
+
+An iron nail is dipped in copper sulphate solution. Will anything happen?
 1. Iron is above copper in the series, so iron is more reactive.
 2. So iron pushes copper out of the solution. Copper settles on the nail as a brown coating.
 3. This is the chapter's iron nail and copper sulphate activity.
 
-**Worked example 2.** A copper strip is put in zinc sulphate solution. Will anything happen?
+##### Worked example 2
+
+A copper strip is put in zinc sulphate solution. Will anything happen?
 1. Copper is below zinc, so copper is less reactive.
 2. A less reactive metal cannot push out a more reactive one.
 3. **No reaction.**
@@ -105,13 +117,18 @@ Used in: section 1.2.4 (Double displacement reaction), where the chapter writes 
 
 ### Concept
 
-**1. Inside an atom.** An atom has three kinds of particle. **Protons** have a positive charge (+). **Electrons** have a negative charge (–). **Neutrons** have no charge. In a normal atom the number of protons equals the number of electrons, so the atom is **neutral**.
+#### 1. Inside an atom
 
-**2. Ions.** An atom (or group of atoms) can **lose or gain electrons**. It is then no longer neutral. A charged atom or group is called an **ion**.
+An atom has three kinds of particle. **Protons** have a positive charge (+). **Electrons** have a negative charge (–). **Neutrons** have no charge. In a normal atom the number of protons equals the number of electrons, so the atom is **neutral**.
+
+#### 2. Ions
+
+An atom (or group of atoms) can **lose or gain electrons**. It is then no longer neutral. A charged atom or group is called an **ion**.
 - **Losing** electrons gives a **positive ion** (a cation).
 - **Gaining** electrons gives a **negative ion** (an anion).
 
-**3. Some common ions.**
+#### 3. Some common ions
+
 
 | Positive ions | Negative ions |
 |---|---|
@@ -123,15 +140,23 @@ Used in: section 1.2.4 (Double displacement reaction), where the chapter writes 
 
 The number in the charge is the **valency** you learnt earlier. Magnesium has valency 2, so its ion is <span style="white-space:nowrap">Mg<sup>2+</sup></span>.
 
-**4. Opposite charges attract.** A compound such as sodium chloride is held together by the attraction between <span style="white-space:nowrap">Na<sup>+</sup></span> and <span style="white-space:nowrap">Cl<sup>–</sup></span>. The charges of the ions in a compound always **cancel out**, so the compound as a whole is neutral.
+#### 4. Opposite charges attract
+
+A compound such as sodium chloride is held together by the attraction between <span style="white-space:nowrap">Na<sup>+</sup></span> and <span style="white-space:nowrap">Cl<sup>–</sup></span>. The charges of the ions in a compound always **cancel out**, so the compound as a whole is neutral.
 - <span style="white-space:nowrap">BaSO<sub>4</sub></span>: <span style="white-space:nowrap">Ba<sup>2+</sup></span> (2+) and <span style="white-space:nowrap">SO<sub>4</sub><sup>2–</sup></span> (2–). Total charge is zero.
 - <span style="white-space:nowrap">PbI<sub>2</sub></span>: <span style="white-space:nowrap">Pb<sup>2+</sup></span> (2+) and two <span style="white-space:nowrap">I<sup>–</sup></span> (2 × 1–). Total charge is zero.
 
-**5. Ions in water.** When a compound like sodium chloride dissolves in water, its ions separate and move freely. This is why salt solution carries an electric current, and sugar solution, which has no ions, does not.
+#### 5. Ions in water
 
-**6. Why you need this in Chapter 1.** In a double displacement reaction, the ions of two compounds swap partners. If the new partners make an insoluble solid, it appears as a precipitate.
+When a compound like sodium chloride dissolves in water, its ions separate and move freely. This is why salt solution carries an electric current, and sugar solution, which has no ions, does not.
 
-**Worked example (textbook section 1.2.4).** Sodium sulphate and barium chloride solutions are mixed.
+{{< callout type="chapter" title="Why it matters in Chapter 1" >}}
+In a double displacement reaction, the ions of two compounds swap partners. If the new partners make an insoluble solid, it appears as a precipitate.
+{{< /callout >}}
+
+##### Worked example · textbook section 1.2.4
+
+Sodium sulphate and barium chloride solutions are mixed.
 1. The solutions contain <span style="white-space:nowrap">Na<sup>+</sup></span>, <span style="white-space:nowrap">SO<sub>4</sub><sup>2–</sup></span>, <span style="white-space:nowrap">Ba<sup>2+</sup></span> and <span style="white-space:nowrap">Cl<sup>–</sup></span>.
 2. The ions swap partners: <span style="white-space:nowrap">Ba<sup>2+</sup></span> meets <span style="white-space:nowrap">SO<sub>4</sub><sup>2–</sup></span>, and <span style="white-space:nowrap">Na<sup>+</sup></span> meets <span style="white-space:nowrap">Cl<sup>–</sup></span>.
 3. Barium sulphate is insoluble, so a white precipitate forms. Sodium chloride stays dissolved.

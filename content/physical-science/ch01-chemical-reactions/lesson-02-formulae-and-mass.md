@@ -17,7 +17,9 @@ Used in: section 1.1.1 (writing a chemical equation) and section 1.1.2 (balancin
 
 ### Concept
 
-**1. Symbols.** Every element has a short name called a **symbol**. The first letter is always a capital. If there is a second letter, it is small: C, Ca, Cl, Cu. These are the elements you will meet in Chapter 1:
+#### 1. Symbols
+
+Every element has a short name called a **symbol**. The first letter is always a capital. If there is a second letter, it is small: C, Ca, Cl, Cu. These are the elements you will meet in Chapter 1:
 
 | Symbol | Element | Symbol | Element |
 |---|---|---|---|
@@ -32,30 +34,39 @@ Used in: section 1.1.1 (writing a chemical equation) and section 1.1.2 (balancin
 | Ag | Silver | I | Iodine |
 | Ba | Barium | Pb | Lead |
 
-**2. Formula.** A **formula** tells you which atoms are in a substance and how many of each. It is written with symbols and small numbers.
+#### 2. Formula
+
+A **formula** tells you which atoms are in a substance and how many of each. It is written with symbols and small numbers.
 - The small number written lower and to the right is a **subscript**. It tells you how many atoms of the element **just before it** there are.
 - If there is no subscript, there is **1** atom.
 - <span style="white-space:nowrap">H<sub>2</sub>O</span>: 2 hydrogen atoms and 1 oxygen atom.
 - <span style="white-space:nowrap">CO<sub>2</sub></span>: 1 carbon atom and 2 oxygen atoms.
 - <span style="white-space:nowrap">H<sub>2</sub>SO<sub>4</sub></span>: 2 hydrogen, 1 sulphur and 4 oxygen atoms. Total 7 atoms.
 
-**3. Brackets.** A subscript just after a bracket multiplies **every atom inside the bracket**.
+#### 3. Brackets
+
+A subscript just after a bracket multiplies **every atom inside the bracket**.
 - <span style="white-space:nowrap">Ca(OH)<sub>2</sub></span>: 1 calcium, and the (OH) twice, so 2 oxygen and 2 hydrogen.
 - <span style="white-space:nowrap">Pb(NO<sub>3</sub>)<sub>2</sub></span>: 1 lead, 2 nitrogen and 6 oxygen.
 - <span style="white-space:nowrap">Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub></span>: 2 aluminium, 3 sulphur and 12 oxygen.
 
-**4. The number in front (coefficient).** A big number written **in front of** a formula multiplies **the whole formula**.
+#### 4. The number in front (coefficient)
+
+A big number written **in front of** a formula multiplies **the whole formula**.
 - <span style="white-space:nowrap">3H<sub>2</sub>O</span> means 3 molecules of water: 6 hydrogen atoms and 3 oxygen atoms.
 - <span style="white-space:nowrap">2Ca(OH)<sub>2</sub></span> means 2 units: 2 calcium, 4 oxygen and 4 hydrogen atoms.
 - <span style="white-space:nowrap">3Fe</span> means 3 iron atoms.
 
-**5. The key rule for the whole chapter.**
+{{< callout type="chapter" title="The key rule for the whole chapter" >}}
 - **Subscripts are part of the substance's identity. Never change them.** <span style="white-space:nowrap">H<sub>2</sub>O</span> is water; <span style="white-space:nowrap">H<sub>2</sub>O<sub>2</sub></span> is a different substance.
 - **Coefficients can be changed.** They only change *how much* of the substance you have.
 
 Chapter 1 repeats this rule when it teaches balancing: "we cannot alter the formulae of the compounds or elements involved in the reactions".
+{{< /callout >}}
 
-**6. Groups that stay together.** Some groups of atoms move around as one unit, and they have names. In formulae they sit inside a bracket if more than one is needed.
+#### 5. Groups that stay together
+
+Some groups of atoms move around as one unit, and they have names. In formulae they sit inside a bracket if more than one is needed.
 
 | Group | Name | Example |
 |---|---|---|
@@ -66,7 +77,9 @@ Chapter 1 repeats this rule when it teaches balancing: "we cannot alter the form
 
 A name ending in **-ide** (sodium chloride) usually means two elements only. A name ending in **-ate** (sulphate, nitrate) means oxygen is present too.
 
-**7. Valency and writing a formula.** The **valency** of an element is its combining power. To write a formula, swap the valencies and use them as subscripts.
+#### 6. Valency and writing a formula
+
+The **valency** of an element is its combining power. To write a formula, swap the valencies and use them as subscripts.
 
 | Valency 1 | Valency 2 | Valency 3 |
 |---|---|---|
@@ -79,7 +92,9 @@ A name ending in **-ide** (sodium chloride) usually means two elements only. A n
 
 In the chapter and in exam questions, the formulae are almost always given. This is useful when you need one that is not.
 
-**Worked example (counting atoms).** Count the atoms in <span style="white-space:nowrap">3Ca(OH)<sub>2</sub></span>.
+##### Worked example · counting atoms
+
+Count the atoms in <span style="white-space:nowrap">3Ca(OH)<sub>2</sub></span>.
 
 | Step | Working |
 |---|---|
@@ -138,15 +153,20 @@ Used in: section 1.1.2 (Balanced chemical equations). The chapter asks you to re
 
 ### Concept
 
-**1. The law.** In a chemical reaction, mass can neither be created nor destroyed. The total mass of the substances you start with (the reactants) is equal to the total mass of the substances you end up with (the products).
+#### 1. The law
+
+In a chemical reaction, mass can neither be created nor destroyed. The total mass of the substances you start with (the reactants) is equal to the total mass of the substances you end up with (the products).
 
 > **Mass of reactants = Mass of products**
 
-**2. Why it is true.** Atoms are only **rearranged** in a reaction. They are not made and not destroyed. So the number of atoms of each element is the same before and after, and the mass is the same too.
+#### 2. Why it is true
+
+Atoms are only **rearranged** in a reaction. They are not made and not destroyed. So the number of atoms of each element is the same before and after, and the mass is the same too.
 
 For example, hydrogen and chlorine form hydrogen chloride: 2 hydrogen atoms and 2 chlorine atoms go in, and the same 2 hydrogen and 2 chlorine atoms come out, in new pairs.
 
-**3. Worked examples.**
+##### Worked examples
+
 
 | Reaction | Reactants | Products |
 |---|---|---|
@@ -156,14 +176,18 @@ For example, hydrogen and chlorine form hydrogen chloride: 2 hydrogen atoms and 
 
 In the last row you find the missing mass by subtracting: 100 − 56 = 44 g.
 
-**4. When it seems not to work.** Mass is not lost, but it is easy to miss part of it.
+#### 3. When it seems not to work
+
+Mass is not lost, but it is easy to miss part of it.
 - **Burnt paper or incense (agarbatti) leaves less ash than you started with.** The rest escaped as gases (carbon dioxide and water vapour) into the air.
 - **Burnt magnesium ribbon leaves *more* mass than the ribbon.** Oxygen from the air joined with it. This is why the first activity in the chapter collects the ash.
 - **A rusted iron nail is heavier than the clean nail.** Oxygen and water from the air have joined with the iron.
 
 The law is true when you include *everything*: the gases that escape and the gases that join in. That is the reason scientists do experiments like this in a closed container.
 
-**5. Link to this chapter.** Because atoms are neither made nor destroyed, a chemical equation must have the same number of each atom on both sides. That is what "balancing" means, and you will learn how in section 1.1.2.
+{{< callout type="chapter" title="Why it matters in Chapter 1" >}}
+Because atoms are neither made nor destroyed, a chemical equation must have the same number of each atom on both sides. That is what "balancing" means, and you will learn how in section 1.1.2.
+{{< /callout >}}
 
 ### Real-life examples
 

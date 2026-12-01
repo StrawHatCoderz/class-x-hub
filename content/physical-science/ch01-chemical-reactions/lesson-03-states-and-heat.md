@@ -17,7 +17,8 @@ Used in: section 1.1.2, Step VII (symbols of physical states), and Activity 1.2 
 
 ### Concept
 
-**1. Three states.**
+#### 1. Three states
+
 
 | State | Shape | Volume | Particles |
 |---|---|---|---|
@@ -25,14 +26,18 @@ Used in: section 1.1.2, Step VII (symbols of physical states), and Activity 1.2 
 | Liquid | Takes the shape of its container | Fixed | Close together, can slide past one another |
 | Gas | No fixed shape, fills the container | Not fixed | Far apart, move fast in all directions |
 
-**2. Changes of state.** Heating or cooling can move a substance from one state to another.
+#### 2. Changes of state
+
+Heating or cooling can move a substance from one state to another.
 - **Melting:** solid to liquid (ice to water).
 - **Freezing:** liquid to solid (water to ice).
 - **Evaporation or boiling:** liquid to gas (water to water vapour).
 - **Condensation:** gas to liquid (vapour to water drops on a cold glass).
 - **Sublimation:** solid straight to gas, without turning liquid (camphor, naphthalene balls).
 
-**3. Symbols for states in equations.** Chapter 1 shows the state of every substance in a short bracket after its formula:
+#### 3. Symbols for states in equations
+
+Chapter 1 shows the state of every substance in a short bracket after its formula:
 
 | Symbol | Meaning |
 |---|---|
@@ -43,18 +48,26 @@ Used in: section 1.1.2, Step VII (symbols of physical states), and Activity 1.2 
 
 Example from the chapter: <span style="white-space:nowrap">CaO(s) + H<sub>2</sub>O(l) → Ca(OH)<sub>2</sub>(aq)</span>. Solid quicklime reacts with liquid water and the product is dissolved in water.
 
-**4. Solutions.** When a substance **dissolves** in a liquid, the result is a **solution**.
+#### 4. Solutions
+
+When a substance **dissolves** in a liquid, the result is a **solution**.
 - The substance that dissolves is the **solute** (salt, sugar).
 - The liquid it dissolves in is the **solvent**.
 - If the solvent is water, the solution is **aqueous**, and we write (aq).
 
-**5. Soluble and insoluble.** Salt and sugar dissolve in water (they are *soluble*). Sand and chalk powder do not (they are *insoluble*). They settle down at the bottom.
+#### 5. Soluble and insoluble
+
+Salt and sugar dissolve in water (they are *soluble*). Sand and chalk powder do not (they are *insoluble*). They settle down at the bottom.
 
 You will meet this idea again in section 1.2.4: when two solutions are mixed and an insoluble solid is formed, it is called a **precipitate**.
 
-**6. A way to tell.** In a solution, the dissolved substance cannot be seen, and it cannot be separated by filtering. The dissolved particles are so small that they pass straight through filter paper. An insoluble solid stays on the filter paper.
+##### How to tell a solution
 
-**Worked example.** Describe the state of each substance in <span style="white-space:nowrap">Zn(s) + H<sub>2</sub>SO<sub>4</sub>(aq) → ZnSO<sub>4</sub>(aq) + H<sub>2</sub>(g)</span>.
+In a solution, the dissolved substance cannot be seen, and it cannot be separated by filtering. The dissolved particles are so small that they pass straight through filter paper. An insoluble solid stays on the filter paper.
+
+##### Worked example
+
+Describe the state of each substance in <span style="white-space:nowrap">Zn(s) + H<sub>2</sub>SO<sub>4</sub>(aq) → ZnSO<sub>4</sub>(aq) + H<sub>2</sub>(g)</span>.
 - Zinc is a solid.
 - Sulphuric acid is dissolved in water.
 - Zinc sulphate is dissolved in water.
@@ -111,32 +124,46 @@ Used in: section 1.2.1 (exothermic reactions), section 1.2.2 (energy needed for 
 
 ### Concept
 
-**1. Energy.** Energy is what makes things happen: it heats, lights, moves and works. You will meet these forms in this chapter:
+#### 1. Energy
+
+Energy is what makes things happen: it heats, lights, moves and works. You will meet these forms in this chapter:
 - **Heat:** from a burner or a flame.
 - **Light:** for example sunlight.
 - **Electricity:** from a battery or a socket.
 
-**2. Heat and temperature are not the same.**
+#### 2. Heat and temperature are not the same
+
 - **Temperature** tells you *how hot or cold* something is. It is measured with a thermometer in degrees Celsius (°C).
 - **Heat** is energy that **flows** from one thing to another.
 
-**3. Which way does heat flow?** Heat always flows from the **hotter** object to the **colder** one, until both are at the same temperature. It never flows the other way by itself.
+#### 3. Which way does heat flow?
 
-**4. What "hot" and "cold" feel like.**
+Heat always flows from the **hotter** object to the **colder** one, until both are at the same temperature. It never flows the other way by itself.
+
+##### What hot and cold feel like
+
 - A cup of tea feels hot because heat flows **from the cup into your hand**.
 - A piece of ice feels cold because heat flows **from your hand into the ice**. You lose heat. Cold does not flow into you.
 
-**5. Reactions and heat.** In a chemical reaction, energy is either given out or taken in:
+#### 4. Reactions and heat
+
+In a chemical reaction, energy is either given out or taken in:
 - If the mixture gets **warmer** (the thermometer reading rises, the test tube feels hot), the reaction is **giving out** heat to the surroundings.
 - If the mixture gets **colder** (the reading drops, the test tube feels cold), the reaction is **taking in** heat from the surroundings.
 
 Chapter 1 gives these two kinds of reactions their names. For now, learn to read the clue.
 
-**6. Energy can start a reaction.** Some reactions will only happen when energy is supplied: heat from a burner, light from the sun, or electricity from a battery.
+#### 5. Energy can start a reaction
 
-**7. Reading a thermometer.** The lab thermometer is marked in °C. A normal room is about 25 to 30 °C. Water freezes at 0 °C and boils at 100 °C.
+Some reactions will only happen when energy is supplied: heat from a burner, light from the sun, or electricity from a battery.
 
-**Worked example.** The temperature of water in a beaker is 27 °C. A chemical is added, and the temperature changes to 41 °C. What does this tell you?
+#### 6. Reading a thermometer
+
+The lab thermometer is marked in °C. A normal room is about 25 to 30 °C. Water freezes at 0 °C and boils at 100 °C.
+
+##### Worked example
+
+The temperature of water in a beaker is 27 °C. A chemical is added, and the temperature changes to 41 °C. What does this tell you?
 1. The temperature has risen by 14 °C (41 − 27).
 2. The mixture got warmer, so heat was given out by the reaction.
 3. The beaker would feel warm to the touch.
