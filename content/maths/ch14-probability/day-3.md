@@ -64,20 +64,8 @@ Textbook: paragraph before Example 4, Example 4.
 One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting (i) a king of red colour (ii) a face card (iii) a red face card (iv) the jack of hearts (v) a spade (vi) the queen of diamonds.
 {{< /question >}}
 
-{{< question n="2" source="2022 paper Q32(b) (8 marks)" >}}
-One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting (i) a king of black colour (ii) a face card (iii) a spade (iv) a card not a heart.
-{{< /question >}}
-
-{{< question n="3" source="2023 paper Q32(b) (8 marks)" >}}
-One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting (i) a king of red colour (ii) a face card (iii) a jack of hearts (iv) a spade.
-{{< /question >}}
-
-{{< question n="4" source="2024 paper Q32(b) (8 marks)" >}}
-One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting (i) a face card (ii) a spade (iii) the queen of diamonds (iv) the king of hearts.
-{{< /question >}}
-
-{{< question n="5" source="2025 paper Q31(a) (8 marks)" >}}
-One card is drawn from a well-shuffled deck of 52 cards. Calculate the probability that the card will (i) be an ace (ii) not be an ace (iii) a face card and (iv) a spade.
+{{< question n="2" source="2022 paper Q32(b), parts not covered above · the same question type was asked in 2023, 2024 and 2025" >}}
+One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting (i) a king of black colour (ii) a card that is not a heart.
 {{< /question >}}
 
 {{< callout type="tip" title="Good to know" >}}

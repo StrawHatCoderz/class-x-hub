@@ -18,3 +18,14 @@ Inside a block:
 - **Tables** are for comparisons or look-up data.
 - **Diagrams** go right after the core idea they show, inside `<figure class="diagram">`. One idea per diagram. Never one combined picture for several ideas.
 - Never start a paragraph with a bold number such as `**3. Name.**`. Use a heading.
+
+# No duplicate or redundant content (all subjects)
+
+This applies to every lesson, formula sheet and assessment, in every subject.
+
+- **One question per skill.** Each practice question must test something no other question on the page tests. Two questions are duplicates when they ask the same thing with different numbers or wording (for example, "P(E) = 0.05, find P(not E)" and "P(E) = 0.3, find P(not E)").
+- **Keep one, credit the rest.** When the textbook and past papers ask the same question, keep one copy and name the other sources in its `source` line, for example `source="Exercise 14.1 Q4 · also 2024 paper Q12"`. Prefer the past-paper version when the wording is the same, since that is the exam format.
+- **Keep only the new parts.** When a question overlaps only partly with one already on the page, keep just the parts that are new and say so in the source line ("parts not covered above").
+- **No repeat of the worked example.** A question already solved as a worked example in the Concept section does not appear again under Practice.
+- **Say each fact once.** Don't restate a rule, definition or tip that the page already gave. Refer back to it instead.
+- **Check the whole page, not just one topic.** Before publishing, read every Practice block on the page together and remove repeats.

@@ -46,25 +46,13 @@ These events are not elementary: they have 2 and 4 outcomes. Notice also that 1/
 
 ### Practice
 
-{{< question n="1" source="Exercise 14.1 Q1 (iv)" >}}
-Complete the statement: The sum of the probabilities of all the elementary events of an experiment is ____.
-{{< /question >}}
-
-{{< question n="2" source="2026 paper Q10 (1 mark)" >}}
+{{< question n="1" source="2026 paper Q10 (1 mark) · also Exercise 14.1 Q1 (iv)" >}}
 The sum of the probabilities of all elementary events of an experiment is\
 A) 1   B) 0   C) 1/3   D) 1/2
 {{< /question >}}
 
-{{< question n="3" source="Exercise 14.1 Q13" >}}
+{{< question n="2" source="Exercise 14.1 Q13 · similar questions in the 2022, 2023 and 2024 papers" >}}
 A die is thrown once. Find the probability of getting (i) a prime number; (ii) a number lying between 2 and 6; (iii) an odd number.
-{{< /question >}}
-
-{{< question n="4" source="2022 paper Q27 (4 marks)" >}}
-A die is thrown once. Find the probability of getting (i) a prime number (ii) a number lying between 1 and 5.
-{{< /question >}}
-
-{{< question n="5" source="2023 paper Q20 (2 marks) and 2024 paper Q27 (4 marks), same question" >}}
-A die is thrown once, find the probability of getting (i) a prime number (ii) an odd number.
 {{< /question >}}
 
 {{< callout type="tip" title="Good to know" >}}
@@ -109,13 +97,8 @@ Check with Example 3: 1/3 + 2/3 = 1. ✓
 Complete: Probability of an event E + Probability of the event "not E" = ____.
 {{< /question >}}
 
-{{< question n="2" source="Exercise 14.1 Q5 (also 2023 paper Q11, 1 mark)" >}}
+{{< question n="2" source="Exercise 14.1 Q5 · also 2023 paper Q11, and 2022 paper Q11 with P(E) = 0.3" >}}
 If P(E) = 0.05, what is the probability of "not E"?
-{{< /question >}}
-
-{{< question n="3" source="2022 paper Q11 (1 mark)" >}}
-If P(E) = 0.3, then P(not E) = ____.\
-(A) 0.3   (B) 1/3   (C) 0   (D) 0.7
 {{< /question >}}
 
 {{< callout type="tip" title="Good to know" >}}
@@ -152,29 +135,23 @@ P = 6/6 = **1**. The probability of a sure event is 1.
 
 ### Practice
 
-{{< question n="1" source="Exercise 14.1 Q1 (ii), (iii), (v)" >}}
+{{< question n="1" source="Exercise 14.1 Q1 (ii), (iii)" >}}
 Complete the statements:\
 (ii) The probability of an event that cannot happen is ____. Such an event is called ____.\
-(iii) The probability of an event that is certain to happen is ____. Such an event is called ____.\
-(v) The probability of an event is greater than or equal to ____ and less than or equal to ____.
+(iii) The probability of an event that is certain to happen is ____. Such an event is called ____.
 {{< /question >}}
 
-{{< question n="2" source="Exercise 14.1 Q4" >}}
+{{< question n="2" source="Exercise 14.1 Q4 · also 2024 paper Q12" >}}
 Which of the following cannot be the probability of an event?\
 (A) 2/3   (B) −1.5   (C) 15%   (D) 0.7
 {{< /question >}}
 
-{{< question n="3" source="2024 paper Q12 (1 mark)" >}}
-Which of the following cannot be the probability of an event?\
-(A) 0.3   (B) −1.5   (C) 15%   (D) 2/7
-{{< /question >}}
-
-{{< question n="4" source="2025 paper Q3 (1 mark)" >}}
+{{< question n="3" source="2025 paper Q3 (1 mark) · also Exercise 14.1 Q1 (v)" >}}
 If P(E) is the probability of an event "E", then\
 A) P(E) ≥ 1   B) P(E) ≤ 0   C) 0 ≤ P(E) ≤ 1   D) P(E) ≤ 1
 {{< /question >}}
 
-{{< question n="5" source="Exercise 14.1 Q6" >}}
+{{< question n="4" source="Exercise 14.1 Q6" >}}
 A bag contains lemon flavoured candies only. Malini takes out one candy without looking into the bag. What is the probability that she takes out (i) an orange flavoured candy? (ii) a lemon flavoured candy?
 {{< /question >}}
 
