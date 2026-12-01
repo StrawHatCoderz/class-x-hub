@@ -180,6 +180,16 @@ Used in: sections 1.1 to 1.2 (every equation). First met in earlier classes.
 
 All matter is made of extremely small particles called **atoms**. They are far too small to see, even with a school microscope. An atom of one element is different from an atom of every other element.
 
+<figure class="diagram">
+<svg viewBox="0 0 420 125" role="img" aria-labelledby="dg51t dg51d">
+<title id="dg51t">Atoms</title>
+<desc id="dg51d">Three single atoms: magnesium, oxygen and hydrogen, each drawn as one ball with its symbol.</desc>
+<rect class="dg-panel" x="5" y="5" width="410" height="115" rx="4"/>
+<circle class="dg-mg" cx="90" cy="55" r="15"/><text class="dg-atomtxt" x="90" y="59">Mg</text><circle class="dg-o" cx="210" cy="55" r="15"/><text class="dg-atomtxt" x="210" y="59">O</text><circle class="dg-h" cx="330" cy="55" r="15"/><text class="dg-label" x="330" y="60" text-anchor="middle" style="font-size:13px">H</text><text class="dg-sub" x="90" y="100" text-anchor="middle">magnesium atom</text><text class="dg-sub" x="210" y="100" text-anchor="middle">oxygen atom</text><text class="dg-sub" x="330" y="100" text-anchor="middle">hydrogen atom</text>
+</svg>
+<figcaption>An atom is one single particle. Each kind of atom has its own symbol.</figcaption>
+</figure>
+
 {{< callout type="chapter" title="Why it matters in Chapter 1" >}}
 In a chemical reaction the atoms of one element do **not** turn into atoms of another element. No atom disappears and no new atom appears from nowhere. The atoms simply join up in new ways. Remember this sentence. It is the reason equations have to be balanced.
 {{< /callout >}}
@@ -189,6 +199,16 @@ In a chemical reaction the atoms of one element do **not** turn into atoms of an
 A substance made of only **one kind of atom**. It cannot be broken down into anything simpler by chemical methods.
 - Examples: magnesium (Mg), iron (Fe), copper (Cu), carbon (C), oxygen (<span style="white-space:nowrap">O<sub>2</sub></span>), hydrogen (<span style="white-space:nowrap">H<sub>2</sub></span>).
 
+<figure class="diagram">
+<svg viewBox="0 0 420 130" role="img" aria-labelledby="dg52t dg52d">
+<title id="dg52t">Element</title>
+<desc id="dg52d">Left: three separate magnesium atoms, all the same kind. Right: three oxygen molecules, each made of two oxygen atoms. Every ball in each group is the same kind of atom.</desc>
+<rect class="dg-panel" x="5" y="5" width="410" height="120" rx="4"/>
+<circle class="dg-mg" cx="45" cy="55" r="14"/><text class="dg-atomtxt" x="45" y="59">Mg</text><circle class="dg-mg" cx="95" cy="55" r="14"/><text class="dg-atomtxt" x="95" y="59">Mg</text><circle class="dg-mg" cx="145" cy="55" r="14"/><text class="dg-atomtxt" x="145" y="59">Mg</text><circle class="dg-o" cx="247" cy="55" r="9"/><circle class="dg-o" cx="263" cy="55" r="9"/><circle class="dg-o" cx="307" cy="55" r="9"/><circle class="dg-o" cx="323" cy="55" r="9"/><circle class="dg-o" cx="367" cy="55" r="9"/><circle class="dg-o" cx="383" cy="55" r="9"/><text class="dg-sub" x="95" y="100" text-anchor="middle">Magnesium, Mg</text><text class="dg-sub" x="315" y="100" text-anchor="middle">Oxygen, O₂</text><line x1="200" y1="25" x2="200" y2="105" stroke="var(--border-rule)" stroke-width="1.5"/>
+</svg>
+<figcaption>Both are elements. Every ball in a group is the same kind of atom. Oxygen comes as pairs of joined atoms, but still only one kind of atom.</figcaption>
+</figure>
+
 #### 3. Molecule
 
 Two or more atoms joined together.
@@ -196,72 +216,45 @@ Two or more atoms joined together.
 - A molecule of a compound has atoms of *different* kinds: water <span style="white-space:nowrap">H<sub>2</sub>O</span> has 2 hydrogen atoms and 1 oxygen atom.
 - Many metals, such as Mg, Fe and Zn, are written as single atoms.
 
+<figure class="diagram">
+<svg viewBox="0 0 420 130" role="img" aria-labelledby="dg53t dg53d">
+<title id="dg53t">Molecule</title>
+<desc id="dg53d">Left: two hydrogen molecules, each two hydrogen atoms joined. Right: two water molecules, each one oxygen atom joined to two hydrogen atoms.</desc>
+<rect class="dg-panel" x="5" y="5" width="410" height="120" rx="4"/>
+<circle class="dg-h" cx="49" cy="55" r="7"/><circle class="dg-h" cx="61" cy="55" r="7"/><circle class="dg-h" cx="114" cy="55" r="7"/><circle class="dg-h" cx="126" cy="55" r="7"/><circle class="dg-h" cx="249" cy="60" r="6"/><circle class="dg-h" cx="271" cy="60" r="6"/><circle class="dg-o" cx="260" cy="49" r="10"/><circle class="dg-h" cx="324" cy="60" r="6"/><circle class="dg-h" cx="346" cy="60" r="6"/><circle class="dg-o" cx="335" cy="49" r="10"/><text class="dg-sub" x="88" y="100" text-anchor="middle">Hydrogen, H₂</text><text class="dg-sub" x="298" y="100" text-anchor="middle">Water, H₂O</text><line x1="180" y1="25" x2="180" y2="105" stroke="var(--border-rule)" stroke-width="1.5"/>
+</svg>
+<figcaption>A molecule is two or more atoms joined. H₂ joins the same kind of atom. H₂O joins different kinds.</figcaption>
+</figure>
+
 #### 4. Compound
 
 A substance made of **two or more different elements joined chemically in a fixed proportion**. A compound looks and behaves differently from the elements it is made of.
 - Examples: water <span style="white-space:nowrap">H<sub>2</sub>O</span>, carbon dioxide <span style="white-space:nowrap">CO<sub>2</sub></span>, sodium chloride <span style="white-space:nowrap">NaCl</span>, magnesium oxide <span style="white-space:nowrap">MgO</span>.
 - Magnesium (a silvery metal) and oxygen (a gas) join to make magnesium oxide, a white powder. Nothing about the powder looks like either of its parents.
 
+<figure class="diagram">
+<svg viewBox="0 0 420 140" role="img" aria-labelledby="dg54t dg54d">
+<title id="dg54t">Compound</title>
+<desc id="dg54d">Left: separate magnesium atoms and oxygen molecules. An arrow labelled joins points right to four pairs of magnesium joined to oxygen, which is magnesium oxide.</desc>
+<rect class="dg-panel" x="5" y="5" width="410" height="130" rx="4"/>
+<circle class="dg-mg" cx="35" cy="45" r="12"/><text class="dg-atomtxt" x="35" y="49">Mg</text><circle class="dg-mg" cx="35" cy="85" r="12"/><text class="dg-atomtxt" x="35" y="89">Mg</text><circle class="dg-o" cx="77" cy="45" r="9"/><circle class="dg-o" cx="93" cy="45" r="9"/><circle class="dg-o" cx="77" cy="85" r="9"/><circle class="dg-o" cx="93" cy="85" r="9"/><line x1="130" y1="65" x2="215" y2="65" class="dg-arrow"/><polygon class="dg-arrowhead" points="215,57 231,65 215,73"/><text class="dg-sub" x="180" y="52" text-anchor="middle">join</text><circle class="dg-mg" cx="277" cy="45" r="10"/><circle class="dg-o" cx="294" cy="45" r="8"/><circle class="dg-mg" cx="347" cy="45" r="10"/><circle class="dg-o" cx="364" cy="45" r="8"/><circle class="dg-mg" cx="277" cy="85" r="10"/><circle class="dg-o" cx="294" cy="85" r="8"/><circle class="dg-mg" cx="347" cy="85" r="10"/><circle class="dg-o" cx="364" cy="85" r="8"/><text class="dg-sub" x="60" y="118" text-anchor="middle">Mg and O₂</text><text class="dg-sub" x="320" y="118" text-anchor="middle">MgO</text>
+</svg>
+<figcaption>A compound joins different kinds of atom in a fixed ratio (here 1 Mg : 1 O). It is a new substance, not a mix of the old ones.</figcaption>
+</figure>
+
 #### 5. Mixture
 
 Two or more substances that are only **mixed**, not chemically joined. There is no fixed proportion, each substance keeps its own properties, and a mixture can be separated by simple physical methods.
 - Examples: air, salt dissolved in water, sand and water, soil.
 
-##### The five ideas in one picture
-
 <figure class="diagram">
-<svg viewBox="0 0 420 510" role="img" aria-labelledby="dg5t dg5d">
-<title id="dg5t">Atom, element, molecule, compound and mixture</title>
-<desc id="dg5d">Five rows of particle pictures. An atom is one single particle. An element has only one kind of atom, such as magnesium atoms or oxygen molecules. A molecule is two or more atoms joined, such as hydrogen and water. A compound has different atoms joined in a fixed ratio, such as magnesium oxide. A mixture has different substances side by side but not joined, such as nitrogen and oxygen in air.</desc>
-<defs>
-<g id="d5mg"><circle class="dg-mg" r="10"/></g>
-<g id="d5o"><circle class="dg-o" r="10"/></g>
-<g id="d5h"><circle class="dg-h" r="8"/></g>
-<g id="d5o2"><circle class="dg-o" cx="-8" r="9"/><circle class="dg-o" cx="8" r="9"/></g>
-<g id="d5n2"><circle class="dg-n" cx="-8" r="9"/><circle class="dg-n" cx="8" r="9"/></g>
-<g id="d5h2"><circle class="dg-h" cx="-6" r="7"/><circle class="dg-h" cx="6" r="7"/></g>
-<g id="d5w"><circle class="dg-h" cx="-11" cy="8" r="6"/><circle class="dg-h" cx="11" cy="8" r="6"/><circle class="dg-o" cx="0" cy="-3" r="10"/></g>
-<g id="d5mgo"><circle class="dg-mg" cx="-8" r="10"/><circle class="dg-o" cx="9" r="8"/></g>
-</defs>
-<rect class="dg-panel" x="5" y="6" width="410" height="86" rx="4"/>
-<text x="18" y="30"><tspan class="dg-label">Atom</tspan><tspan class="dg-note" dx="8">one tiny particle</tspan></text>
-<use href="#d5mg" transform="translate(60 66)"/>
-<use href="#d5o" transform="translate(120 66)"/>
-<use href="#d5h" transform="translate(180 66)"/>
-<rect class="dg-panel" x="5" y="100" width="410" height="86" rx="4"/>
-<text x="18" y="124"><tspan class="dg-label">Element</tspan><tspan class="dg-note" dx="8">only one kind of atom</tspan></text>
-<use href="#d5mg" transform="translate(50 160)"/>
-<use href="#d5mg" transform="translate(95 160)"/>
-<use href="#d5mg" transform="translate(140 160)"/>
-<use href="#d5o2" transform="translate(250 160)"/>
-<use href="#d5o2" transform="translate(310 160)"/>
-<use href="#d5o2" transform="translate(370 160)"/>
-<rect class="dg-panel" x="5" y="194" width="410" height="86" rx="4"/>
-<text x="18" y="218"><tspan class="dg-label">Molecule</tspan><tspan class="dg-note" dx="8">two or more atoms joined</tspan></text>
-<use href="#d5h2" transform="translate(55 254)"/>
-<use href="#d5h2" transform="translate(110 254)"/>
-<use href="#d5w" transform="translate(230 254)"/>
-<use href="#d5w" transform="translate(300 254)"/>
-<rect class="dg-panel" x="5" y="288" width="410" height="86" rx="4"/>
-<text x="18" y="312"><tspan class="dg-label">Compound</tspan><tspan class="dg-note" dx="8">different atoms joined, fixed ratio</tspan></text>
-<use href="#d5mgo" transform="translate(60 348)"/>
-<use href="#d5mgo" transform="translate(135 348)"/>
-<use href="#d5mgo" transform="translate(210 348)"/>
-<use href="#d5mgo" transform="translate(285 348)"/>
-<rect class="dg-panel" x="5" y="382" width="410" height="86" rx="4"/>
-<text x="18" y="406"><tspan class="dg-label">Mixture</tspan><tspan class="dg-note" dx="8">substances mixed, not joined</tspan></text>
-<use href="#d5n2" transform="translate(50 436) rotate(20)"/>
-<use href="#d5o2" transform="translate(110 450) rotate(-30)"/>
-<use href="#d5n2" transform="translate(170 438) rotate(50)"/>
-<use href="#d5n2" transform="translate(250 452) rotate(-15)"/>
-<use href="#d5o2" transform="translate(305 434) rotate(40)"/>
-<use href="#d5n2" transform="translate(365 448) rotate(-35)"/>
-<circle class="dg-o" cx="16" cy="490" r="7"/><text class="dg-sub" x="28" y="495">Oxygen</text>
-<circle class="dg-h" cx="104" cy="490" r="7"/><text class="dg-sub" x="116" y="495">Hydrogen</text>
-<circle class="dg-mg" cx="204" cy="490" r="7"/><text class="dg-sub" x="216" y="495">Magnesium</text>
-<circle class="dg-n" cx="312" cy="490" r="7"/><text class="dg-sub" x="324" y="495">Nitrogen</text>
+<svg viewBox="0 0 420 135" role="img" aria-labelledby="dg55t dg55d">
+<title id="dg55t">Mixture</title>
+<desc id="dg55d">Nitrogen and oxygen molecules scattered side by side with gaps between them. None are joined to each other.</desc>
+<rect class="dg-panel" x="5" y="5" width="410" height="125" rx="4"/>
+<g transform="translate(70 50) rotate(20)"><circle class="dg-n" cx="-8" cy="0" r="9"/><circle class="dg-n" cx="8" cy="0" r="9"/></g><g transform="translate(140 80) rotate(-30)"><circle class="dg-o" cx="-8" cy="0" r="9"/><circle class="dg-o" cx="8" cy="0" r="9"/></g><g transform="translate(210 45) rotate(50)"><circle class="dg-n" cx="-8" cy="0" r="9"/><circle class="dg-n" cx="8" cy="0" r="9"/></g><g transform="translate(280 82) rotate(-15)"><circle class="dg-n" cx="-8" cy="0" r="9"/><circle class="dg-n" cx="8" cy="0" r="9"/></g><g transform="translate(350 50) rotate(40)"><circle class="dg-o" cx="-8" cy="0" r="9"/><circle class="dg-o" cx="8" cy="0" r="9"/></g><text class="dg-sub" x="210" y="118" text-anchor="middle">Air: nitrogen N₂ (blue) mixed with oxygen O₂ (red)</text>
 </svg>
-<figcaption>Each coloured ball is one atom. Touching balls are joined. In the mixture, nitrogen and oxygen sit side by side (this is air), and each keeps its own properties.</figcaption>
+<figcaption>Different substances side by side, not joined. Each keeps its own properties, and a mixture can be separated by physical methods.</figcaption>
 </figure>
 
 ##### How to classify a substance
