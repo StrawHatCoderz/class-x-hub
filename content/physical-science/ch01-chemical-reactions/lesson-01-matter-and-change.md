@@ -24,11 +24,67 @@ Used in: Chapter 1 opening page (milk, iron tawa, grapes, cooking, digestion, re
 - Sugar dissolves in water. If you let the water evaporate, the sugar comes back.
 - A glass breaks, paper is torn, a vegetable is cut.
 
+<figure class="diagram">
+<svg viewBox="0 0 420 245" role="img" aria-labelledby="dg1t dg1d">
+<title id="dg1t">Physical change: ice melting to water</title>
+<desc id="dg1d">Six water molecules in a tidy grid as ice, and the same six water molecules spread out and loose as liquid water. Arrows show melting one way and freezing back the other way.</desc>
+<defs><g id="mol"><circle class="dg-h" cx="-11" cy="8" r="6"/><circle class="dg-h" cx="11" cy="8" r="6"/><circle class="dg-o" cx="0" cy="-3" r="10"/></g></defs>
+<rect class="dg-panel" x="5" y="34" width="150" height="150" rx="4"/>
+<rect class="dg-panel" x="265" y="34" width="150" height="150" rx="4"/>
+<text class="dg-label" x="80" y="24" text-anchor="middle">Ice (solid)</text>
+<text class="dg-label" x="340" y="24" text-anchor="middle">Water (liquid)</text>
+<use href="#mol" x="33" y="85"/><use href="#mol" x="80" y="85"/><use href="#mol" x="127" y="85"/>
+<use href="#mol" x="33" y="135"/><use href="#mol" x="80" y="135"/><use href="#mol" x="127" y="135"/>
+<use href="#mol" transform="translate(296 78) rotate(25)"/>
+<use href="#mol" transform="translate(356 70) rotate(-40)"/>
+<use href="#mol" transform="translate(389 118) rotate(70)"/>
+<use href="#mol" transform="translate(322 126) rotate(-15)"/>
+<use href="#mol" transform="translate(368 160) rotate(150)"/>
+<use href="#mol" transform="translate(290 165) rotate(-80)"/>
+<line class="dg-arrow" x1="170" y1="100" x2="244" y2="100"/><polygon class="dg-arrowhead" points="252,100 241,94 241,106"/>
+<text class="dg-note" x="210" y="88" text-anchor="middle">melting</text>
+<line class="dg-arrow" x1="256" y1="140" x2="182" y2="140"/><polygon class="dg-arrowhead" points="174,140 185,134 185,146"/>
+<text class="dg-note" x="210" y="162" text-anchor="middle">freezing</text>
+<rect class="dg-badge" x="100" y="200" width="220" height="30" rx="4"/>
+<text class="dg-label" x="210" y="220" text-anchor="middle">Same substance: H<tspan dy="3" font-size="10">2</tspan><tspan dy="-3">O</tspan></text>
+</svg>
+<figcaption><b>Physical change.</b> Ice melts into water. Before and after, there are the same H<sub>2</sub>O molecules. Only the way they are arranged and move has changed. Cool the water and it goes back to ice, so the change can be reversed.</figcaption>
+</figure>
+
 **3. Chemical change.** One or more **new substances** are formed, and they have properties different from the ones you started with. It is usually very hard to get the original substances back. A chemical change is the same thing as a **chemical reaction**.
 - A matchstick or a piece of paper burns. Ash, smoke and gases are new substances.
 - Milk left out in summer turns sour. Grape juice ferments.
 - An iron tawa left in a damp place gets a reddish-brown coating (rust).
 - Food is cooked, food is digested, and we respire.
+
+<figure class="diagram">
+<svg viewBox="0 0 420 280" role="img" aria-labelledby="dg2t dg2d">
+<title id="dg2t">Chemical change: magnesium burning in oxygen</title>
+<desc id="dg2d">Two magnesium atoms and one oxygen molecule on the left. On the right, the same four atoms joined as two units of magnesium oxide. One arrow shows burning.</desc>
+<rect class="dg-panel" x="5" y="34" width="150" height="150" rx="4"/>
+<rect class="dg-panel" x="265" y="34" width="150" height="150" rx="4"/>
+<text class="dg-label" x="80" y="24" text-anchor="middle">Magnesium + Oxygen</text>
+<text class="dg-label" x="340" y="24" text-anchor="middle">Magnesium oxide</text>
+<circle class="dg-mg" cx="40" cy="80" r="15"/><text class="dg-atomtxt" x="40" y="84">Mg</text>
+<circle class="dg-mg" cx="40" cy="140" r="15"/><text class="dg-atomtxt" x="40" y="144">Mg</text>
+<circle class="dg-o" cx="100" cy="110" r="11"/><text class="dg-atomtxt" x="100" y="114">O</text>
+<circle class="dg-o" cx="122" cy="110" r="11"/><text class="dg-atomtxt" x="122" y="114">O</text>
+<circle class="dg-mg" cx="329" cy="80" r="15"/><text class="dg-atomtxt" x="329" y="84">Mg</text>
+<circle class="dg-o" cx="354" cy="80" r="11"/><text class="dg-atomtxt" x="354" y="84">O</text>
+<circle class="dg-mg" cx="329" cy="140" r="15"/><text class="dg-atomtxt" x="329" y="144">Mg</text>
+<circle class="dg-o" cx="354" cy="140" r="11"/><text class="dg-atomtxt" x="354" y="144">O</text>
+<line class="dg-arrow" x1="170" y1="112" x2="244" y2="112"/><polygon class="dg-arrowhead" points="252,112 241,106 241,118"/>
+<text class="dg-note" x="210" y="100" text-anchor="middle">burning</text>
+<text class="dg-note" x="210" y="138" text-anchor="middle">no easy</text>
+<text class="dg-note" x="210" y="153" text-anchor="middle">way back</text>
+<rect class="dg-sw dg-mg" x="12" y="194" width="12" height="12" rx="2"/><text class="dg-note" x="30" y="205">shiny grey metal</text>
+<rect class="dg-sw dg-gas" x="12" y="212" width="12" height="12" rx="2"/><text class="dg-note" x="30" y="223">colourless gas</text>
+<rect class="dg-sw dg-white" x="272" y="194" width="12" height="12" rx="2"/><text class="dg-note" x="290" y="205">white powder</text>
+<rect class="dg-badge" x="60" y="240" width="300" height="30" rx="4"/>
+<text class="dg-label" x="210" y="260" text-anchor="middle">A new substance with new properties</text>
+</svg>
+<figcaption><b>Chemical change.</b> Magnesium burns in oxygen. The same atoms are joined in a new way and make magnesium oxide, a new substance that looks and behaves differently from both magnesium and oxygen. The picture shows 4 atoms before and the same 4 atoms after. This change cannot easily be reversed.</figcaption>
+</figure>
 
 **4. Side by side.**
 

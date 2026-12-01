@@ -281,3 +281,22 @@ a.day-chip:hover { border-color: var(--text-link); }
 .lessons a:hover { background: var(--bg-paper); }
 .lessons__title { display: block; font: var(--button); font-size: 16px; color: var(--text-link); }
 .lessons__lead { display: block; font: var(--small); color: var(--text-muted); margin-top: 2px; }
+
+/* Diagrams */
+.diagram { margin: 0 0 20px; padding: 16px; border: 1px solid var(--border-rule); border-radius: var(--radius); background: var(--bg-surface); }
+.diagram svg { display: block; width: 100%; height: auto; max-width: 560px; margin: 0 auto; }
+.diagram svg text { font-family: var(--font-sans); }
+.diagram figcaption { font: var(--small); color: var(--text-muted); margin-top: 12px; }
+.dg-panel { fill: var(--bg-paper); stroke: var(--border-rule); stroke-width: 1.5; }
+.dg-label { font-size: 15px; font-weight: 600; fill: var(--text-ink); }
+.dg-note { font-size: 14px; fill: var(--text-muted); }
+.dg-o { fill: var(--accent-margin); }
+.dg-h { fill: var(--bg-highlight); stroke: var(--text-ink); stroke-width: 1.2; }
+.dg-mg { fill: var(--text-muted); }
+.dg-atomtxt { font-size: 12px; font-weight: 600; fill: var(--text-on-dark); text-anchor: middle; }
+.dg-arrow { stroke: var(--text-link); stroke-width: 2.5; fill: none; }
+.dg-arrowhead { fill: var(--text-link); }
+.dg-badge { fill: var(--bg-highlight); stroke: var(--text-ink); stroke-width: 1; }
+.dg-sw { stroke: var(--text-ink); stroke-width: 1; }
+.dg-gas { fill: none; stroke-dasharray: 2 2; }
+.dg-white { fill: #fff; }
