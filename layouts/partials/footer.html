@@ -1,4 +1,8 @@
 <footer class="site-footer">
   <p>{{ site.Title }} · AP SSC · 2026–27</p>
+  {{ if hasPrefix .RelPermalink "/physical-science" }}
+  <p>Lessons follow the AP Class X Physical Science textbook (2024-25). Fundamentals lessons revise earlier-class ideas, so their practice questions are written for the lessons.</p>
+  {{ else }}
   <p>Lessons follow the AP Class X Semester-2 Mathematics textbook (2024-25). Practice questions come from the textbook and AP SSC Mathematics papers, 2022–2026.</p>
+  {{ end }}
 </footer>
