@@ -34,6 +34,12 @@ Every element has a short name called a **symbol**. The first letter is always a
 | Ag | Silver | I | Iodine |
 | Ba | Barium | Pb | Lead |
 
+##### Flashcards: element symbols
+
+Tap a card to see the answer. Press **Got it** if you knew it, or **Again** and it comes back in a few cards. You can flip the direction to practise both ways.
+
+{{< flashcards deck="symbols" >}}
+
 #### 2. Formula
 
 A **formula** tells you which atoms are in a substance and how many of each. It is written with symbols and small numbers.

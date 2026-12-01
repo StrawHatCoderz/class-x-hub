@@ -1,0 +1,7 @@
+{{ $deck := index .Site.Data.flashcards (.Get "deck") }}
+<div class="fc" data-flashcards hidden>
+  <script type="application/json">{{ $deck | jsonify | safeJS }}</script>
+</div>
+<noscript><p class="fc__nojs">Flashcards need JavaScript. Use the table above instead.</p></noscript>
+{{ $js := resources.Get "js/flashcards.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>

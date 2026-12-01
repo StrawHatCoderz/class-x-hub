@@ -1,0 +1,26 @@
+# Flashcard decks. Each card: a = symbol, b = element name, note = optional memory aid.
+symbols:
+  title: "Element symbols"
+  front: "Symbol"
+  back: "Element"
+  cards:
+    - {a: "H",  b: "Hydrogen"}
+    - {a: "C",  b: "Carbon"}
+    - {a: "N",  b: "Nitrogen"}
+    - {a: "O",  b: "Oxygen"}
+    - {a: "Na", b: "Sodium",    note: "From the Latin natrium"}
+    - {a: "Mg", b: "Magnesium"}
+    - {a: "Al", b: "Aluminium"}
+    - {a: "S",  b: "Sulphur"}
+    - {a: "Ag", b: "Silver",    note: "From the Latin argentum"}
+    - {a: "Ba", b: "Barium"}
+    - {a: "Cl", b: "Chlorine"}
+    - {a: "K",  b: "Potassium", note: "From the Latin kalium"}
+    - {a: "Ca", b: "Calcium"}
+    - {a: "Mn", b: "Manganese"}
+    - {a: "Fe", b: "Iron",      note: "From the Latin ferrum"}
+    - {a: "Cu", b: "Copper",    note: "From the Latin cuprum"}
+    - {a: "Zn", b: "Zinc"}
+    - {a: "Br", b: "Bromine"}
+    - {a: "I",  b: "Iodine"}
+    - {a: "Pb", b: "Lead",      note: "From the Latin plumbum"}

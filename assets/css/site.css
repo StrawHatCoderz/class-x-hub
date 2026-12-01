@@ -305,3 +305,27 @@ a.day-chip:hover { border-color: var(--text-link); }
 
 .dg-n{fill:var(--text-link)}
 .dg-sub{font-size:14px;fill:var(--text-muted)}
+
+/* Flashcards */
+.fc { margin: 0 0 24px; padding: 16px; border: 1px solid var(--border-rule); border-radius: var(--radius); background: var(--bg-surface); }
+.fc__head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.fc__title { margin: 0; font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+.fc__modes { display: flex; gap: 8px; flex-wrap: wrap; }
+.fc__mode { min-height: 44px; padding: 0 14px; font: var(--small); color: var(--text-ink); background: var(--bg-paper); border: 1px solid var(--border-rule); border-radius: var(--radius); cursor: pointer; }
+.fc__mode[aria-pressed="true"] { background: var(--text-ink); color: var(--text-on-dark); border-color: var(--text-ink); }
+.fc__status { margin: 0 0 12px; font: var(--small); color: var(--text-muted); min-height: 24px; }
+.fc__card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 200px; padding: 20px; text-align: center; font: var(--body); color: var(--text-ink); background: var(--bg-paper); border: 1px solid var(--text-ink); border-radius: var(--radius); cursor: pointer; }
+.fc__card.is-back { background: var(--bg-highlight); }
+.fc__side { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+.fc__main { font: 600 32px/40px var(--font-serif); }
+.fc__card--sym .fc__main { font-size: 64px; line-height: 72px; }
+.fc__note { font: var(--small); color: var(--text-muted); min-height: 24px; }
+.fc__hint { font: var(--small); color: var(--text-link); }
+.fc__rate { display: flex; gap: 12px; margin-top: 12px; }
+.fc__btn { flex: 1; min-height: 48px; font: 600 16px/24px var(--font-sans); border-radius: var(--radius); cursor: pointer; border: 1px solid var(--text-ink); }
+.fc__btn--again { background: var(--bg-paper); color: var(--text-ink); }
+.fc__btn--got { background: var(--text-ink); color: var(--text-on-dark); }
+.fc__end { text-align: center; }
+.fc__endmsg { font: var(--body); margin: 0 0 12px; }
+.fc__live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.fc[hidden], .fc__stage[hidden], .fc__end[hidden], .fc__rate[hidden] { display: none; }
