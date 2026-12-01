@@ -1,5 +1,6 @@
 (function () {
   document.querySelectorAll('[data-flashcards]').forEach(function (root) {
+    if (root.dataset.ready) return; root.dataset.ready = '1';
     var deck = JSON.parse(root.querySelector('script').textContent);
     var cards = deck.cards, total = cards.length;
     var mode = 'ab', queue = [], done = 0, flipped = false;
@@ -11,7 +12,7 @@
     var modes = el('div', 'fc__modes'); modes.setAttribute('role', 'group'); modes.setAttribute('aria-label', 'Card direction');
     var bAB = el('button', 'fc__mode', deck.front + ' → ' + deck.back), bBA = el('button', 'fc__mode', deck.back + ' → ' + deck.front);
     [bAB, bBA].forEach(function (b) { b.type = 'button'; modes.appendChild(b); });
-    head.appendChild(title); head.appendChild(modes);
+    head.appendChild(title); if (!deck.oneway) head.appendChild(modes);
     var status = el('p', 'fc__status');
     var card = el('button', 'fc__card'); card.type = 'button';
     var side = el('span', 'fc__side'), main = el('span', 'fc__main'), note = el('span', 'fc__note'), hint = el('span', 'fc__hint');
@@ -39,10 +40,10 @@
       stage.hidden = false; end.hidden = true;
       var c = queue[0];
       card.classList.toggle('is-back', flipped);
-      card.classList.toggle('fc__card--sym', (flipped ? mode === 'ba' : mode === 'ab'));
+      card.classList.toggle('fc__card--sym', deck.oneway || (flipped ? mode === 'ba' : mode === 'ab'));
       side.textContent = flipped ? (mode === 'ab' ? deck.back : deck.front) : (mode === 'ab' ? deck.front : deck.back);
       main.textContent = face(c, !flipped);
-      note.textContent = flipped && c.note ? c.note : '';
+      note.textContent = flipped ? (c.note || '') : (c.sub || '');
       hint.textContent = flipped ? '' : 'Tap to see the answer';
       rate.hidden = !flipped;
       card.setAttribute('aria-label', flipped ? 'Answer: ' + face(c, false) + (c.note ? '. ' + c.note : '') : 'Question: ' + face(c, true) + '. Press to reveal the answer.');

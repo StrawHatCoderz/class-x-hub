@@ -35,6 +35,33 @@ Heating or cooling can move a substance from one state to another.
 - **Condensation:** gas to liquid (vapour to water drops on a cold glass).
 - **Sublimation:** solid straight to gas, without turning liquid (camphor, naphthalene balls).
 
+##### Flowchart: changes of state
+
+<figure class="diagram">
+<svg viewBox="0 0 420 410" role="img" aria-labelledby="dgcst dgcsd">
+<title id="dgcst">Changes of state</title>
+<desc id="dgcsd">Three states of matter stacked top to bottom: solid, liquid, gas. Solid-to-liquid is melting and liquid-to-solid is freezing. Liquid-to-gas is evaporation or boiling and gas-to-liquid is condensation. Solid goes straight to gas by sublimation. Solid arrows pointing down mean heat is taken in. Dashed arrows pointing up mean heat is given out.</desc>
+<rect class="dg-panel" x="130" y="10" width="160" height="60" rx="4"/><text class="dg-label" x="210" y="36" text-anchor="middle">Solid</text><text class="dg-note" x="210" y="57" text-anchor="middle">packed tightly</text>
+<rect class="dg-panel" x="130" y="150" width="160" height="60" rx="4"/><text class="dg-label" x="210" y="176" text-anchor="middle">Liquid</text><text class="dg-note" x="210" y="197" text-anchor="middle">close, can slide</text>
+<rect class="dg-panel" x="130" y="290" width="160" height="60" rx="4"/><text class="dg-label" x="210" y="316" text-anchor="middle">Gas</text><text class="dg-note" x="210" y="337" text-anchor="middle">far apart, fast</text>
+<line class="dg-arrow" x1="165" y1="72" x2="165" y2="134"/><polygon class="dg-arrowhead" points="157,132 165,148 173,132"/>
+<text class="dg-note" x="155" y="116" text-anchor="end">melting</text>
+<line class="dg-arrow dg-cool" x1="255" y1="148" x2="255" y2="86"/><polygon class="dg-arrowhead" points="247,88 255,72 263,88"/>
+<text class="dg-note" x="265" y="116" text-anchor="start">freezing</text>
+<line class="dg-arrow" x1="165" y1="212" x2="165" y2="274"/><polygon class="dg-arrowhead" points="157,272 165,288 173,272"/>
+<text class="dg-note" x="155" y="248" text-anchor="end">evaporation</text>
+<text class="dg-note" x="155" y="266" text-anchor="end">or boiling</text>
+<line class="dg-arrow dg-cool" x1="255" y1="288" x2="255" y2="226"/><polygon class="dg-arrowhead" points="247,228 255,212 263,228"/>
+<text class="dg-note" x="265" y="256" text-anchor="start">condensation</text>
+<path class="dg-arrow" d="M290 40 H385 V320 H306"/><polygon class="dg-arrowhead" points="308,312 292,320 308,328"/>
+<text class="dg-note" x="375" y="185" text-anchor="end">sublimation</text>
+<text class="dg-note" x="375" y="203" text-anchor="end">(camphor)</text>
+<line class="dg-arrow" x1="20" y1="382" x2="62" y2="382"/><polygon class="dg-arrowhead" points="60,375 74,382 60,389"/><text class="dg-note" x="82" y="387">heat taken in</text>
+<line class="dg-arrow dg-cool" x1="215" y1="382" x2="257" y2="382"/><polygon class="dg-arrowhead" points="255,375 269,382 255,389"/><text class="dg-note" x="277" y="387">heat given out</text>
+</svg>
+<figcaption>Solid lines: heating, the substance takes in heat. Dashed lines: cooling, it gives out heat. Sublimation skips the liquid state.</figcaption>
+</figure>
+
 #### 3. Symbols for states in equations
 
 Chapter 1 shows the state of every substance in a short bracket after its formula:

@@ -21,7 +21,7 @@ wide: true
 3. Then do the practice questions.
 
 {{< callout type="tip" title="Before you start" >}}
-Chapter 1 takes it for granted that you remember a few ideas from earlier classes: what a chemical change is, how to read a formula, why mass is conserved, how heat flows, which metals are more reactive, and what an ion is. These four lessons teach each of them from scratch, so nothing in the chapter is a surprise.
+Chapter 1 takes it for granted that you remember a few ideas from earlier classes: what a chemical change is, how to read a formula, why mass is conserved, how heat flows, which metals are more reactive, and what an ion is. These five lessons teach each of them from scratch, so nothing in the chapter is a surprise.
 {{< /callout >}}
 
 {{< callout type="tip" title="Where the questions come from" >}}

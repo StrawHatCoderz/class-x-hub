@@ -24,3 +24,26 @@ symbols:
     - {a: "Br", b: "Bromine"}
     - {a: "I",  b: "Iodine"}
     - {a: "Pb", b: "Lead",      note: "From the Latin plumbum"}
+
+valency:
+  title: "Valency"
+  front: "Element or group"
+  back: "Valency"
+  oneway: true
+  cards:
+    - {a: "H", sub: "hydrogen", b: "1"}
+    - {a: "Na", sub: "sodium", b: "1"}
+    - {a: "K", sub: "potassium", b: "1"}
+    - {a: "Cl", sub: "chlorine", b: "1"}
+    - {a: "Ag", sub: "silver", b: "1"}
+    - {a: "OH", sub: "hydroxide", b: "1"}
+    - {a: "NO₃", sub: "nitrate", b: "1"}
+    - {a: "Mg", sub: "magnesium", b: "2"}
+    - {a: "Ca", sub: "calcium", b: "2"}
+    - {a: "Zn", sub: "zinc", b: "2"}
+    - {a: "Ba", sub: "barium", b: "2"}
+    - {a: "Cu", sub: "copper", b: "2"}
+    - {a: "O", sub: "oxygen", b: "2"}
+    - {a: "SO₄", sub: "sulphate", b: "2"}
+    - {a: "CO₃", sub: "carbonate", b: "2"}
+    - {a: "Al", sub: "aluminium", b: "3"}
