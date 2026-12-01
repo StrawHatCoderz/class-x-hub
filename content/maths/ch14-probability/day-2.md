@@ -6,7 +6,6 @@ crumb: "Complements & bounds"
 weight: 20
 date: 2026-12-01T18:00:00+05:30
 publishDate: 2026-12-01T18:00:00+05:30
-draft: true
 eyebrow: "Ch 14 · Probability"
 lead: "Three rules that answer most 1-mark questions: elementary events add up to 1, P(not E) = 1 − P(E), and every probability sits between 0 and 1."
 toc: true
