@@ -8,7 +8,6 @@
 
   {{ with $latest }}
   <section class="today" aria-labelledby="today-title">
-    <span class="today__spine" aria-hidden="true"></span>
     <div class="today__body">
       <p class="today__eyebrow">Latest lesson · {{ $ch.Params.navTitle }}</p>
       <h2 class="today__title" id="today-title">{{ .Title }}</h2>
@@ -25,7 +24,6 @@
   <div class="subjects">
     {{ range site.Sections.ByWeight }}{{ if ne .Params.nav false }}
     <a class="subject-tile" href="{{ .RelPermalink }}">
-      <span class="subject-tile__spine" aria-hidden="true"></span>
       <span class="subject-tile__body">
         <span class="subject-tile__name">{{ .Title }}</span>
         <span class="subject-tile__sub">{{ range first 1 .Sections.ByWeight }}{{ .Params.navTitle | default .Title }}{{ end }}</span>
