@@ -32,21 +32,64 @@ Iron, copper, aluminium, zinc, silver and gold are metals. They are usually shin
 
 #### 3. The reactivity series (a short version)
 
-Metals can be arranged from most reactive to least reactive.
+A **ladder**, not a list: the higher a metal is, the more eagerly it reacts. Learn it in three chunks: **K Na Ca Mg**, then **Al Zn Fe Pb**, then **Cu Ag Au**.
 
-| Order | Metal | Symbol |
-|---|---|---|
-| Most reactive | Potassium | K |
-| | Sodium | Na |
-| | Calcium | Ca |
-| | Magnesium | Mg |
-| | Aluminium | Al |
-| | Zinc | Zn |
-| | Iron | Fe |
-| | Lead | Pb |
-| | Copper | Cu |
-| | Silver | Ag |
-| Least reactive | Gold | Au |
+<figure class="diagram">
+<svg viewBox="0 0 420 428" role="img" aria-labelledby="dgrst dgrsd">
+<title id="dgrst">The reactivity series, most reactive at the top</title>
+<desc id="dgrsd">A ladder of eleven metals from most to least reactive: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, copper, silver, gold. Bars get shorter going down. Potassium and sodium are kept under kerosene, magnesium burns with a white flame, iron rusts slowly, copper slowly turns green, gold stays shiny.</desc>
+<text class="dg-label" x="8" y="22" style="font-size:14px">▲ MOST REACTIVE</text>
+<circle class="dg-t1" cx="22" cy="51" r="14"/><text class="dg-atomtxt" x="22" y="56">K</text>
+<text class="dg-label" x="44" y="56" style="font-size:14px">Potassium</text>
+<rect class="dg-t1" x="130" y="40" width="270" height="22" rx="3"/>
+<text class="dg-atomtxt" x="138" y="56" style="text-anchor:start;font-size:14px">kept under kerosene</text>
+<circle class="dg-t1" cx="22" cy="81" r="14"/><text class="dg-atomtxt" x="22" y="86">Na</text>
+<text class="dg-label" x="44" y="86" style="font-size:14px">Sodium</text>
+<rect class="dg-t1" x="130" y="70" width="247" height="22" rx="3"/>
+<text class="dg-atomtxt" x="138" y="86" style="text-anchor:start;font-size:14px">kept under kerosene</text>
+<circle class="dg-t1" cx="22" cy="111" r="14"/><text class="dg-atomtxt" x="22" y="116">Ca</text>
+<text class="dg-label" x="44" y="116" style="font-size:14px">Calcium</text>
+<rect class="dg-t1" x="130" y="100" width="224" height="22" rx="3"/>
+<circle class="dg-t1" cx="22" cy="141" r="14"/><text class="dg-atomtxt" x="22" y="146">Mg</text>
+<text class="dg-label" x="44" y="146" style="font-size:14px">Magnesium</text>
+<rect class="dg-t1" x="130" y="130" width="201" height="22" rx="3"/>
+<text class="dg-atomtxt" x="138" y="146" style="text-anchor:start;font-size:14px">burns with white flame</text>
+<circle class="dg-t2" cx="22" cy="183" r="14"/><text class="dg-atomtxt" x="22" y="188">Al</text>
+<text class="dg-label" x="44" y="188" style="font-size:14px">Aluminium</text>
+<rect class="dg-t2" x="130" y="172" width="178" height="22" rx="3"/>
+<circle class="dg-t2" cx="22" cy="213" r="14"/><text class="dg-atomtxt" x="22" y="218">Zn</text>
+<text class="dg-label" x="44" y="218" style="font-size:14px">Zinc</text>
+<rect class="dg-t2" x="130" y="202" width="155" height="22" rx="3"/>
+<circle class="dg-t2" cx="22" cy="243" r="14"/><text class="dg-atomtxt" x="22" y="248">Fe</text>
+<text class="dg-label" x="44" y="248" style="font-size:14px">Iron</text>
+<rect class="dg-t2" x="130" y="232" width="132" height="22" rx="3"/>
+<text class="dg-atomtxt" x="138" y="248" style="text-anchor:start;font-size:14px">rusts slowly</text>
+<circle class="dg-t2" cx="22" cy="273" r="14"/><text class="dg-atomtxt" x="22" y="278">Pb</text>
+<text class="dg-label" x="44" y="278" style="font-size:14px">Lead</text>
+<rect class="dg-t2" x="130" y="262" width="109" height="22" rx="3"/>
+<circle class="dg-t3" cx="22" cy="315" r="14"/><text class="dg-atomtxt" x="22" y="320">Cu</text>
+<text class="dg-label" x="44" y="320" style="font-size:14px">Copper</text>
+<rect class="dg-t3" x="130" y="304" width="86" height="22" rx="3"/>
+<text class="dg-note" x="224" y="320">slowly turns green</text>
+<circle class="dg-t3" cx="22" cy="345" r="14"/><text class="dg-atomtxt" x="22" y="350">Ag</text>
+<text class="dg-label" x="44" y="350" style="font-size:14px">Silver</text>
+<rect class="dg-t3" x="130" y="334" width="63" height="22" rx="3"/>
+<circle class="dg-t3" cx="22" cy="375" r="14"/><text class="dg-atomtxt" x="22" y="380">Au</text>
+<text class="dg-label" x="44" y="380" style="font-size:14px">Gold</text>
+<rect class="dg-t3" x="130" y="364" width="40" height="22" rx="3"/>
+<text class="dg-note" x="178" y="380">stays shiny</text>
+<text class="dg-label" x="8" y="416" style="font-size:14px">▼ LEAST REACTIVE</text>
+</svg>
+<figcaption>Longer bar means more reactive. A metal higher up the ladder can push out a metal lower down from its solution (displacement, the next idea).</figcaption>
+</figure>
+
+{{< callout type="tip" title="Memory trick" >}}
+Take the first letter of each metal, top to bottom: Potassium, Sodium, Calcium, Magnesium, Aluminium, Zinc, Iron, Lead, Copper, Silver, Gold.
+
+**P**lease **S**top **C**alling **M**e **A** **Z**ebra, **I** **L**ike **C**ute **S**illy **G**oats
+
+A silly sentence you make up yourself sticks better than this one.
+{{< /callout >}}
 
 #### 4. The big idea: displacement
 

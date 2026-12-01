@@ -331,3 +331,4 @@ a.day-chip:hover { border-color: var(--text-link); }
 .fc[hidden], .fc__stage[hidden], .fc__end[hidden], .fc__rate[hidden] { display: none; }
 
 .dg-cool{stroke-dasharray:7 5}
+.dg-t1{fill:var(--accent-margin)}.dg-t2{fill:var(--text-link)}.dg-t3{fill:var(--text-muted)}
