@@ -6,7 +6,6 @@ crumb: "Playing cards"
 weight: 30
 date: 2026-12-02T18:00:00+05:30
 publishDate: 2026-12-02T18:00:00+05:30
-draft: true
 eyebrow: "Ch 14 · Probability"
 lead: "Build the 52-card deck from scratch so every card count comes easily, then use the complement rule in word problems."
 toc: true
