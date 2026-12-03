@@ -20,12 +20,9 @@ Textbook: paragraph before Example 4, Example 4.
 
 **1. The deck.** 52 cards, divided into **4 suits** of **13 cards** each.
 
-| Suit | Symbol | Colour | Cards |
-|---|---|---|---|
-| Spades | ♠ | Black | 13 |
-| Clubs | ♣ | Black | 13 |
-| Hearts | ♥ | Red | 13 |
-| Diamonds | ♦ | Red | 13 |
+Spades ♠ and clubs ♣ are black; hearts ♥ and diamonds ♦ are red. Play with the deck below: shuffle it, filter it, and pick up any card.
+
+{{< deck >}}
 
 **2. Inside every suit** (13 cards): Ace, King, Queen, Jack, 10, 9, 8, 7, 6, 5, 4, 3, 2.
 - **Face cards** are King, Queen and Jack. The Ace is **not** a face card.

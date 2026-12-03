@@ -1,0 +1,14 @@
+<div class="deck" data-deck hidden></div>
+<noscript>
+<table>
+<thead><tr><th>Suit</th><th>Symbol</th><th>Colour</th><th>Cards</th></tr></thead>
+<tbody>
+<tr><td>Spades</td><td>♠</td><td>Black</td><td>13</td></tr>
+<tr><td>Clubs</td><td>♣</td><td>Black</td><td>13</td></tr>
+<tr><td>Hearts</td><td>♥</td><td>Red</td><td>13</td></tr>
+<tr><td>Diamonds</td><td>♦</td><td>Red</td><td>13</td></tr>
+</tbody>
+</table>
+</noscript>
+{{ if not (.Page.Scratch.Get "deckjs") }}{{ .Page.Scratch.Set "deckjs" true }}{{ $js := resources.Get "js/deck.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>{{ end }}
