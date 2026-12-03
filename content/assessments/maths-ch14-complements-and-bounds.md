@@ -1,12 +1,13 @@
 ---
-title: "Outcomes, complements & bounds: check 2"
-linkTitle: "Probability · Check 2"
-navTitle: "Probability · Check 2"
-crumb: "Check 2"
+title: "Complements & bounds: diagnostic check"
+linkTitle: "Probability · Complements & bounds"
+navTitle: "Probability · Complements & bounds"
+crumb: "Complements & bounds"
 weight: 20
 date: 2026-12-03T21:00:00+05:30
+aliases: ["/assessments/maths-ch14-check-2/"]
 eyebrow: "Mathematics · Ch 14 · Probability"
-lead: "A harder check on the first two lessons. Two questions come from past exam papers; the other four each mix two ideas."
+lead: "A harder check on equally likely outcomes, complements and bounds. Two questions come from past exam papers; the other four each mix two ideas."
 ---
 
 ## Instructions

@@ -29,3 +29,16 @@ This applies to every lesson, formula sheet and assessment, in every subject.
 - **No repeat of the worked example.** A question already solved as a worked example in the Concept section does not appear again under Practice.
 - **Say each fact once.** Don't restate a rule, definition or tip that the page already gave. Refer back to it instead.
 - **Check the whole page, not just one topic.** Before publishing, read every Practice block on the page together and remove repeats.
+
+# Naming assessments
+
+Name every assessment after the lesson it checks, never with a number such as "Check 2".
+
+| Field | Pattern | Example |
+| --- | --- | --- |
+| File name | `content/assessments/<subject>-<chapter>-<lesson-slug>.md` | `maths-ch14-complements-and-bounds.md` |
+| `title` | `<Lesson name>: diagnostic check` | Complements & bounds: diagnostic check |
+| `navTitle`, `linkTitle` | `<Chapter topic> · <Lesson name>` | Probability · Complements & bounds |
+| `crumb` | `<Lesson name>` | Complements & bounds |
+
+When a check also covers earlier lessons, it is still named after the latest lesson; say in the `lead` which lessons it covers.
