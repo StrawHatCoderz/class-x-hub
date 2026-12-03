@@ -4,6 +4,14 @@
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--topbar-h) + 16px); }
 body { margin: 0; background: var(--bg-paper); color: var(--text-ink); font: var(--body); }
 img, svg { display: block; max-width: 100%; }
+
+/* Block text selection across the site (learners should not select/copy lesson text).
+   Form fields stay selectable so the search box still works. */
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+input, textarea, [contenteditable] { -webkit-user-select: text; user-select: text; }
+.pagefind-ui, .pagefind-ui * { -webkit-user-select: text; user-select: text; }
+::selection { background: transparent; }
+input::selection, textarea::selection { background: var(--bg-link-soft); }
 a { color: var(--text-link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--text-link); outline-offset: 2px; border-radius: 2px; }
