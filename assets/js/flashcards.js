@@ -40,7 +40,8 @@
       stage.hidden = false; end.hidden = true;
       var c = queue[0];
       card.classList.toggle('is-back', flipped);
-      card.classList.toggle('fc__card--sym', deck.oneway || (flipped ? mode === 'ba' : mode === 'ab'));
+      card.classList.toggle('fc__card--sym', !deck.text && (deck.oneway || (flipped ? mode === 'ba' : mode === 'ab')));
+      card.classList.toggle('fc__card--text', !!deck.text);
       side.textContent = flipped ? (mode === 'ab' ? deck.back : deck.front) : (mode === 'ab' ? deck.front : deck.back);
       main.textContent = face(c, !flipped);
       note.textContent = flipped ? (c.note || '') : (c.sub || '');

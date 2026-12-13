@@ -33,3 +33,13 @@ Sum 7 is the most likely, with 6 of 36 outcomes. Sums 2 and 12 happen only once 
 > Primes {2, 3, 5} · Odd {1, 3, 5} · Even {2, 4, 6}
 
 1 is not a prime number.
+
+## Flashcards
+
+Say the answer first, then tap to check.
+
+{{< flashcards deck="cards" >}}
+
+{{< flashcards deck="coins" >}}
+
+{{< flashcards deck="dice" >}}

@@ -47,3 +47,51 @@ valency:
     - {a: "SO₄", sub: "sulphate", b: "2"}
     - {a: "CO₃", sub: "carbonate", b: "2"}
     - {a: "Al", sub: "aluminium", b: "3"}
+
+cards:
+  title: "Playing cards"
+  front: "Question"
+  back: "Answer"
+  oneway: true
+  text: true
+  cards:
+    - {a: "Cards in a deck?", b: "52"}
+    - {a: "Cards in one suit?", b: "13", note: "4 suits × 13 = 52"}
+    - {a: "Red cards?", b: "26", note: "Hearts and diamonds"}
+    - {a: "Aces?", b: "4", note: "One in each suit"}
+    - {a: "Face cards?", b: "12", note: "K, Q, J in each of 4 suits"}
+    - {a: "Red face cards?", b: "6"}
+    - {a: "Is an ace a face card?", b: "No"}
+    - {a: "P(a king)?", b: "1/13", note: "4/52"}
+    - {a: "P(a face card)?", b: "3/13", note: "12/52"}
+
+coins:
+  title: "Coins"
+  front: "Question"
+  back: "Answer"
+  oneway: true
+  text: true
+  cards:
+    - {a: "Outcomes with one coin?", b: "2", note: "H, T"}
+    - {a: "Outcomes with two coins?", b: "4", note: "HH, HT, TH, TT"}
+    - {a: "Outcomes with three coins?", b: "8", note: "2 × 2 × 2"}
+    - {a: "Are HT and TH the same outcome?", b: "No", note: "A different coin shows the head"}
+    - {a: "Two coins: P(at least one head)?", b: "3/4", note: "1 − P(TT)"}
+    - {a: "Two coins: P(exactly one head)?", b: "1/2", note: "HT, TH"}
+    - {a: "Three tosses: P(all the same)?", b: "1/4", note: "HHH, TTT"}
+
+dice:
+  title: "Dice"
+  front: "Question"
+  back: "Answer"
+  oneway: true
+  text: true
+  cards:
+    - {a: "Outcomes with one die?", b: "6"}
+    - {a: "Outcomes with two dice?", b: "36", note: "6 × 6"}
+    - {a: "One die: P(an even number)?", b: "1/2", note: "2, 4, 6"}
+    - {a: "One die: P(a prime number)?", b: "1/2", note: "2, 3, 5"}
+    - {a: "Two dice: most common sum?", b: "7", note: "6 ways out of 36"}
+    - {a: "Two dice: ways to get sum 2?", b: "1", note: "(1,1)"}
+    - {a: "Two dice: P(same number on both)?", b: "1/6", note: "6/36"}
+    - {a: "Are (1,4) and (4,1) the same outcome?", b: "No", note: "Blue and grey dice are different"}

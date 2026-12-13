@@ -327,6 +327,7 @@ a.day-chip:hover { border-color: var(--text-link); }
 .fc__side { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
 .fc__main { font: 600 32px/40px var(--font-serif); }
 .fc__card--sym .fc__main { font-size: 64px; line-height: 72px; }
+.fc__card--text .fc__main { font-size: 24px; line-height: 32px; }
 .fc__note { font: var(--small); color: var(--text-muted); min-height: 24px; }
 .fc__hint { font: var(--small); color: var(--text-link); }
 .fc__rate { display: flex; gap: 12px; margin-top: 12px; }
