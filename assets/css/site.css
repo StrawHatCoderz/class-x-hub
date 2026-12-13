@@ -442,3 +442,32 @@ a.day-chip:hover { border-color: var(--text-link); }
   .deck__card--big .deck__pip { font-size: 68px; }
   .deck__card--big .deck__letter { font-size: 58px; line-height: 60px; }
 }
+
+/* Two-dice board (shortcode: dice) */
+.dice { margin: 0 0 24px; padding: 16px; border: 1px solid var(--border-rule); border-radius: var(--radius); background: var(--bg-surface); }
+.dice[hidden] { display: none; }
+.dice button { min-width: 0; padding: 0; color: var(--text-ink); background: var(--bg-paper); border: 1px solid var(--border-rule); border-radius: var(--radius); cursor: pointer; }
+.dice__pick { display: grid; grid-template-columns: 40px repeat(6, minmax(0, 1fr)); gap: 4px; align-items: center; margin-bottom: 6px; }
+.dice__label { font: var(--label); color: var(--text-muted); }
+.dice .dice__btn { min-height: 44px; }
+.dice .dice__btn[aria-pressed="true"] { background: var(--bg-highlight); border: 2px solid var(--text-ink); }
+.dice__die { display: block; width: 24px; max-width: 100%; height: auto; margin: 0 auto; }
+.dice__die rect { fill: none; stroke: currentColor; stroke-width: 1.5; }
+.dice__die circle { fill: currentColor; }
+.dice__die--blue { color: var(--text-link); }
+.dice__die--grey { color: var(--text-muted); }
+.dice__actions { display: flex; gap: 8px; margin: 8px 0 12px; }
+.dice .dice__action { min-height: 44px; padding: 0 18px; font: var(--button); border-color: var(--text-ink); }
+.dice .dice__action--dark { background: var(--text-ink); color: var(--text-on-dark); }
+.article .dice__result { min-height: 72px; margin: 0 0 12px; padding: 12px; font: var(--formula); font-size: 14px; background: var(--bg-highlight); border-radius: var(--radius); }
+.dice__grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; align-items: center; }
+.dice .dice__cell { min-height: 40px; font: var(--mono-small); }
+.dice .dice__cell[aria-pressed="true"] { background: var(--text-ink); color: var(--text-on-dark); border-color: var(--text-ink); }
+.dice .dice__cell.is-dim { opacity: .35; }
+.article .dice__caption { margin: 16px 0 6px; font: var(--small); color: var(--text-muted); }
+.dice__bars { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 3px; align-items: end; }
+.dice .dice__bar { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: 4px 0; font: var(--mono-small); }
+.dice__fill { display: block; margin: 0 3px; background: var(--border-rule); border-radius: 2px; }
+.dice .dice__bar[aria-pressed="true"] { background: var(--bg-highlight); border-color: var(--text-ink); }
+.dice__bar[aria-pressed="true"] .dice__fill { background: var(--text-ink); }
+@media (max-width: 420px) { .dice { padding: 10px; } .dice__pick { grid-template-columns: 34px repeat(6, minmax(0, 1fr)); gap: 3px; } }

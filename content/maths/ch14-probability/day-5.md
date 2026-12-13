@@ -70,14 +70,7 @@ Textbook: Example 13 and Fig. 14.3; Exercise 14.1 Q22 and Q24.
 
 **1. All outcomes.** Two dice (one blue, one grey) are thrown together. Each die shows 1 to 6, so there are 6 × 6 = **36 outcomes**. Write each one as an ordered pair (blue, grey):
 
-| Blue \ Grey | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|
-| **1** | (1,1) | (1,2) | (1,3) | (1,4) | (1,5) | (1,6) |
-| **2** | (2,1) | (2,2) | (2,3) | (2,4) | (2,5) | (2,6) |
-| **3** | (3,1) | (3,2) | (3,3) | (3,4) | (3,5) | (3,6) |
-| **4** | (4,1) | (4,2) | (4,3) | (4,4) | (4,5) | (4,6) |
-| **5** | (5,1) | (5,2) | (5,3) | (5,4) | (5,5) | (5,6) |
-| **6** | (6,1) | (6,2) | (6,3) | (6,4) | (6,5) | (6,6) |
+{{< dice >}}
 
 (1, 4) and (4, 1) are **different** outcomes: blue 1 and grey 4 is not the same as blue 4 and grey 1. Draw this table from memory before every two-dice question.
 
