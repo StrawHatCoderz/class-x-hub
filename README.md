@@ -4,6 +4,16 @@ Daily lessons, practice questions and formulas for Class X AP SSC, published as 
 
 Launch content: **Mathematics · Ch 14 Probability**, starting with the overview and the first lesson. Solutions are not published.
 
+## Writing content
+
+Rules are in [CONTENT_RULES.md](CONTENT_RULES.md) and page layout in [CONTENT_STRUCTURE.md](CONTENT_STRUCTURE.md). Claude Code skills in `.claude/skills/` cover Maths:
+
+| Skill | Use it to |
+| --- | --- |
+| `write-maths-lesson` | Draft a lesson from the textbook and past papers |
+| `review-maths-content` | Check a lesson or assessment against the rules |
+| `publish-content` | Create a lesson check, and publish approved content |
+
 ## How lessons go live
 
 Each lesson page has a `publishDate`. Pages dated in the future are not built, and they don't appear in the menu, on Home or in search. The GitHub Actions workflow rebuilds the site every day at 18:05 IST, so a page goes live at the first rebuild after its `publishDate` without anyone pushing a change.
