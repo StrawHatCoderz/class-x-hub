@@ -5,7 +5,6 @@ navTitle: "Formula sheet"
 crumb: "Formula sheet"
 weight: 100
 date: 2026-11-30T18:00:00+05:30
-draft: true
 lead: "Everything from Chapter 14 on one page. Print it, or keep it open during practice."
 wide: true
 ---

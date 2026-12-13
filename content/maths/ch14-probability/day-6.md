@@ -5,7 +5,6 @@ navTitle: "Writing answers"
 crumb: "Writing answers"
 weight: 60
 date: 2026-12-13T10:45:00+05:30
-draft: true
 eyebrow: "Ch 14 · Probability"
 lead: "Write your working clearly, step by step, so the examiner can see what you know."
 toc: true
