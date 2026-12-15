@@ -1,5 +1,5 @@
 # Ch 14 Probability — formula sheet data.
-chapter: "Ch 14 · Probability"
+chapter: "Ch 14: Probability"
 rules:
   - f: "P(E) = favourable ÷ total"
     use: "Every probability question (outcomes must be equally likely)"

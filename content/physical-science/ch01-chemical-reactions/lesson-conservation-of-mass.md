@@ -5,12 +5,11 @@ navTitle: "Conservation of mass"
 crumb: "Conservation of mass"
 weight: 25
 date: 2026-12-01T19:00:00+05:30
-eyebrow: "Ch 1 · Before you start"
 lead: "Why the mass before a reaction always equals the mass after it, and why that means an equation must balance."
 toc: true
 ---
 
-## P4 · The law of conservation of mass
+## Topic 4: The law of conservation of mass
 
 Used in: section 1.1.2 (Balanced chemical equations). The chapter asks you to recall this law from Class IX.
 {.source-line}

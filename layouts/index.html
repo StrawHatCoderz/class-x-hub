@@ -2,14 +2,13 @@
 {{ $ch := site.GetPage "/maths/ch14-probability" }}
 {{ $latest := index ($ch.RegularPages.ByWeight.Reverse) 0 }}
 <div class="home">
-  <p class="eyebrow">Mathematics · {{ $ch.Params.navTitle }}</p>
   <h1>Ready for today's lesson?</h1>
   <p class="lead">One chapter at a time, in the textbook's own order. Read the concept, try the worked example yourself, then do the practice questions.</p>
 
   {{ with $latest }}
   <section class="today" aria-labelledby="today-title">
     <div class="today__body">
-      <p class="today__eyebrow">Latest lesson · {{ $ch.Params.navTitle }}</p>
+      <p class="today__label">Latest lesson in {{ $ch.Params.navTitle }}</p>
       <h2 class="today__title" id="today-title">{{ .Title }}</h2>
       {{ with .Params.lead }}<p class="today__lead">{{ . }}</p>{{ end }}
       <div class="actions">

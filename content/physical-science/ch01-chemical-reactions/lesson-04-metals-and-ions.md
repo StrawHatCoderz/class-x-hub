@@ -5,12 +5,11 @@ navTitle: "Metals & ions"
 crumb: "Metals & ions"
 weight: 40
 date: 2026-12-01T19:00:00+05:30
-eyebrow: "Ch 1 · Before you start"
 lead: "Why some metals push others out of their compounds, and what an ion is. Both ideas are needed for displacement and double displacement reactions."
 toc: true
 ---
 
-## P7 · Metals and how reactive they are
+## Topic 7: Metals and how reactive they are
 
 Used in: section 1.2.3 (Displacement reaction). Chapter 3 teaches this in full; here you only need the idea.
 {.source-line}
@@ -153,7 +152,7 @@ Position decides who wins. The metal that is *higher* in the series displaces th
 - The full series, with hydrogen included, comes in Chapter 3. This short list is enough for Chapter 1.
 {{< /callout >}}
 
-## P8 · Atoms, charges and ions
+## Topic 8: Atoms, charges and ions
 
 Used in: section 1.2.4 (Double displacement reaction), where the chapter writes Ba<sup>2+</sup> and SO<sub>4</sub><sup>2–</sup>. Chapters 3 and 4 explain the bonding in detail; here you only need the idea.
 {.source-line}
@@ -197,7 +196,7 @@ When a compound like sodium chloride dissolves in water, its ions separate and m
 In a double displacement reaction, the ions of two compounds swap partners. If the new partners make an insoluble solid, it appears as a precipitate.
 {{< /callout >}}
 
-##### Worked example · textbook section 1.2.4
+##### Worked example: textbook section 1.2.4
 
 Sodium sulphate and barium chloride solutions are mixed.
 1. The solutions contain <span style="white-space:nowrap">Na<sup>+</sup></span>, <span style="white-space:nowrap">SO<sub>4</sub><sup>2–</sup></span>, <span style="white-space:nowrap">Ba<sup>2+</sup></span> and <span style="white-space:nowrap">Cl<sup>–</sup></span>.

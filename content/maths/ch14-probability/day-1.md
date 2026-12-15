@@ -6,12 +6,11 @@ crumb: "Outcomes & the formula"
 weight: 10
 date: 2026-11-30T18:00:00+05:30
 publishDate: 2026-11-30T18:00:00+05:30
-eyebrow: "Ch 14 · Probability"
 lead: "What “equally likely” means, and the one formula every probability question uses: favourable outcomes ÷ total outcomes."
 toc: true
 ---
 
-## T1 · Equally likely outcomes
+## Topic 1: Equally likely outcomes
 
 Textbook: section 14.1, opening pages (coin, die, bag with 4 red balls and 1 blue ball).
 {.source-line}
@@ -57,10 +56,10 @@ Is this argument correct? Give reasons. "If a die is thrown, there are two possi
 
 {{< callout type="tip" title="Good to know" >}}
 - When you are unsure whether outcomes are equally likely, ask: "If I repeated this many times, would each result come up about equally often?"
-- Q25 (i), about two coins, looks similar but is **wrong**. It is covered in T9 (Collections & coins), so you can compare the two.
+- Q25 (i), about two coins, looks similar but is **wrong**. It is covered in Topic 9 (Collections & coins), so you can compare the two.
 {{< /callout >}}
 
-## T2 · The probability formula
+## Topic 2: The probability formula
 
 Textbook: section 14.1, definition of theoretical probability, Example 1, Example 2.
 {.source-line}

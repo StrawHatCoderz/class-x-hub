@@ -10,16 +10,16 @@
 
 :root {
   /* Colour */
-  --bg-paper: #F7F4EC;
-  --bg-surface: #FFFDF8;
-  --bg-highlight: #FBEFC7;
-  --bg-link-soft: #E3EEF0;
-  --bg-mistake-soft: #F8E4E1;
+  --bg-paper: #F7F8FA;
+  --bg-surface: #FFFFFF;
+  --bg-highlight: #FFF6D6;
+  --bg-link-soft: #E6F0F3;
+  --bg-mistake-soft: #FBEAE8;
   --text-ink: #1E2430;
   --text-muted: #5B6372;
   --text-link: #155E75;
-  --text-on-dark: #FFFDF8;
-  --border-rule: #E4DED0;
+  --text-on-dark: #FFFFFF;
+  --border-rule: #E2E5EA;
   --accent-margin: #C4453A;   /* lines, borders, icons */
   --accent-text: #B23A30;     /* small red text: 4.9:1 on mistake-soft */
   --subject-maths: #155E75;

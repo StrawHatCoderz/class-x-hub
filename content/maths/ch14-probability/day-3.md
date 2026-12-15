@@ -6,12 +6,11 @@ crumb: "Playing cards"
 weight: 30
 date: 2026-12-02T18:00:00+05:30
 publishDate: 2026-12-02T18:00:00+05:30
-eyebrow: "Ch 14 · Probability"
 lead: "Build the 52-card deck from scratch so every card count comes easily, then use the complement rule in word problems."
 toc: true
 ---
 
-## T6 · Playing cards
+## Topic 6: Playing cards
 
 Textbook: paragraph before Example 4, Example 4.
 {.source-line}
@@ -70,14 +69,14 @@ One card is drawn from a well-shuffled deck of 52 cards. Find the probability of
 - Common mistake: using 4 for every question. Always ask "how many cards **of this exact kind** are there?" before writing a number.
 {{< /callout >}}
 
-## T7 · Using the complement in word problems
+## Topic 7: Using the complement in word problems
 
 Textbook: Example 5 (tennis match) and Example 6 (birthdays).
 {.source-line}
 
 ### Concept
 
-This is the T4 rule applied to sentences. The skill is recognising that the two events in the story are complementary, meaning exactly one of them must happen.
+This is the Topic 4 rule applied to sentences. The skill is recognising that the two events in the story are complementary, meaning exactly one of them must happen.
 
 **Worked example (textbook Example 5).** Sangeeta and Reshma play a tennis match. The probability of Sangeeta winning is 0.62. What is the probability of Reshma winning?
 1. A tennis match has a winner, so exactly one of them wins. "Reshma wins" = "Sangeeta does not win".

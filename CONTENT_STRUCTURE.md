@@ -4,7 +4,7 @@ Every topic page, in every subject, follows the same fixed set of blocks, so the
 
 | Level | Markdown | Meaning |
 |---|---|---|
-| Topic | `## P1 · Title` (Maths: `## T1 · Title`) | One topic. Followed by a `.source-line` ("Used in: ..."). |
+| Topic | `## Topic 1: Title` (numbered per chapter, Maths and Physical Science alike) | One topic. Followed by a `.source-line` ("Used in: ..."). |
 | Section | `### Concept`, `### Real-life examples`, `### Practice` | Always these three, in this order. |
 | Lead | plain paragraph, no label | Optional single paragraph at the start of Concept. Never numbered. |
 | Core idea | `#### 1. Name` | A term or rule the learner must know. Numbered, restarts at 1 in each topic. Only parallel ideas get numbers. |
@@ -38,7 +38,7 @@ Name every assessment after the lesson it checks, never with a number such as "C
 | --- | --- | --- |
 | File name | `content/assessments/<subject>-<chapter>-<lesson-slug>.md` | `maths-ch14-complements-and-bounds.md` |
 | `title` | `<Lesson name>: diagnostic check` | Complements & bounds: diagnostic check |
-| `navTitle`, `linkTitle` | `<Chapter topic> · <Lesson name>` | Probability · Complements & bounds |
+| `navTitle`, `linkTitle` | `<Chapter topic>: <Lesson name>` | Probability: Complements & bounds |
 | `crumb` | `<Lesson name>` | Complements & bounds |
 
 When a check also covers earlier lessons, it is still named after the latest lesson; say in the `lead` which lessons it covers.

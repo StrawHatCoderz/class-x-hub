@@ -5,12 +5,11 @@ navTitle: "Symbols & formulae"
 crumb: "Symbols & formulae"
 weight: 20
 date: 2026-12-01T19:00:00+05:30
-eyebrow: "Ch 1 · Before you start"
 lead: "How to read a formula, count its atoms and write a formula from valencies."
 toc: true
 ---
 
-## P3 · Symbols, formulae and counting atoms
+## Topic 3: Symbols, formulae and counting atoms
 
 Used in: section 1.1.1 (writing a chemical equation) and section 1.1.2 (balancing). First met in earlier classes.
 {.source-line}
@@ -104,7 +103,7 @@ You are shown an element or group. Say its valency, then tap to check. **Again**
 
 {{< flashcards deck="valency" >}}
 
-##### Worked example · counting atoms
+##### Worked example: counting atoms
 
 Count the atoms in <span style="white-space:nowrap">3Ca(OH)<sub>2</sub></span>.
 

@@ -5,12 +5,11 @@ navTitle: "States & heat"
 crumb: "States & heat"
 weight: 30
 date: 2026-12-01T19:00:00+05:30
-eyebrow: "Ch 1 · Before you start"
 lead: "Solid, liquid and gas, what it means to dissolve, and how heat flows. These are the ideas behind state symbols and exothermic and endothermic reactions."
 toc: true
 ---
 
-## P5 · States of matter and solutions
+## Topic 5: States of matter and solutions
 
 Used in: section 1.1.2, Step VII (symbols of physical states), and Activity 1.2 and the sodium sulphate and barium chloride activity (two solutions mixing to give a solid). First met in earlier classes.
 {.source-line}
@@ -144,7 +143,7 @@ True or false, with a reason: "Steam is visible."
 - Usually, state symbols are not written in an equation unless it is necessary to say them.
 {{< /callout >}}
 
-## P6 · Heat, temperature and energy
+## Topic 6: Heat, temperature and energy
 
 Used in: section 1.2.1 (exothermic reactions), section 1.2.2 (energy needed for decomposition) and the Activity with barium hydroxide and ammonium chloride. First met in earlier classes.
 {.source-line}

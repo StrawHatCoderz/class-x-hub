@@ -1,11 +1,10 @@
 ---
 title: "Whole chapter: diagnostic check"
-linkTitle: "Probability · Whole chapter"
-navTitle: "Probability · Whole chapter"
+linkTitle: "Probability: Whole chapter"
+navTitle: "Probability: Whole chapter"
 crumb: "Whole chapter"
 weight: 100
 date: 2026-12-13T11:00:00+05:30
-eyebrow: "Mathematics · Ch 14 · Probability"
 lead: "A full test of Chapter 14: ideas, reasoning and problem solving."
 ---
 

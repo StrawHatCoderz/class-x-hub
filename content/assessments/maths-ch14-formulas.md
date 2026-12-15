@@ -1,11 +1,10 @@
 ---
 title: "Chapter formulas: diagnostic check"
-linkTitle: "Probability · Chapter formulas"
-navTitle: "Probability · Chapter formulas"
+linkTitle: "Probability: Chapter formulas"
+navTitle: "Probability: Chapter formulas"
 crumb: "Chapter formulas"
 weight: 90
 date: 2026-12-13T10:30:00+05:30
-eyebrow: "Mathematics · Ch 14 · Probability"
 lead: "Fill in the formulas and key counts of the chapter from memory. Covers all five lessons."
 ---
 

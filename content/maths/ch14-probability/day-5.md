@@ -6,12 +6,11 @@ crumb: "Two dice"
 weight: 50
 date: 2026-12-04T18:00:00+05:30
 publishDate: 2026-12-04T18:00:00+05:30
-eyebrow: "Ch 14 · Probability"
 lead: "What changes when an item is not put back, then the 36-outcome table for two dice."
 toc: true
 ---
 
-## T10 · Defective items, acceptance conditions, and drawing without replacement
+## Topic 10: Defective items, acceptance conditions, and drawing without replacement
 
 Textbook: Example 12 (shirts); Exercise 14.1 Q15, Q17, Q21.
 {.source-line}
@@ -58,10 +57,10 @@ Five cards, the ten, jack, queen, king and ace of diamonds, are well-shuffled wi
 
 {{< callout type="tip" title="Good to know" >}}
 - In without-replacement questions, write the "left in the bag" list before calculating. It takes 10 seconds and removes almost every error.
-- Q15 (ii)(b) joins T5 (impossible event = 0) with this topic, which is a favourite way to test both ideas at once.
+- Q15 (ii)(b) joins Topic 5 (impossible event = 0) with this topic, which is a favourite way to test both ideas at once.
 {{< /callout >}}
 
-## T11 · Two dice thrown together
+## Topic 11: Two dice thrown together
 
 Textbook: Example 13 and Fig. 14.3; Exercise 14.1 Q22 and Q24.
 {.source-line}

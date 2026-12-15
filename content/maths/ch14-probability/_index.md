@@ -1,11 +1,10 @@
 ---
 title: "Probability"
-navTitle: "Ch 14 · Probability"
+navTitle: "Ch 14: Probability"
 crumb: "Ch 14 Probability"
 weight: 140
 schedule: "ch14"
 date: 2026-11-30T18:00:00+05:30
-eyebrow: "Chapter 14 · Semester-2 textbook"
 lead: "From equally likely outcomes to two dice, in the textbook's own order. New lessons appear here as they are published."
 wide: true
 ---

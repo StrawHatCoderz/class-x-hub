@@ -6,12 +6,11 @@ crumb: "Collections & coins"
 weight: 40
 date: 2026-12-03T18:00:00+05:30
 publishDate: 2026-12-03T18:00:00+05:30
-eyebrow: "Ch 14 · Probability"
 lead: "Count objects in bags and boxes the same way every time, then list the outcomes for two coins and three tosses."
 toc: true
 ---
 
-## T8 · Picking one object from a collection
+## Topic 8: Picking one object from a collection
 
 Textbook: Example 7 (class representative), Example 8 (marbles).
 {.source-line}
@@ -66,7 +65,7 @@ A box contains 90 discs which are numbered from 1 to 90. If one disc is drawn at
 - Q18 teaches counting a range. "How many numbers from a to b?" = b − a + 1. Two-digit numbers 10 to 90: 90 − 10 + 1 = 81.
 {{< /callout >}}
 
-## T9 · Two coins, and one coin tossed three times
+## Topic 9: Two coins, and one coin tossed three times
 
 Textbook: Example 9; Exercise 14.1 Q23 and Q25 (i).
 {.source-line}
@@ -113,6 +112,6 @@ Is this argument correct? Give reasons. "If two coins are tossed simultaneously 
 {{< /question >}}
 
 {{< callout type="tip" title="Good to know" >}}
-- Compare Q25 (i) with Q25 (ii) from T1. Odd/even on a die really is 50-50, but "two heads / two tails / one each" is not. The difference is whether each named result covers the same number of basic outcomes.
+- Compare Q25 (i) with Q25 (ii) from Topic 1. Odd/even on a die really is 50-50, but "two heads / two tails / one each" is not. The difference is whether each named result covers the same number of basic outcomes.
 - For any number of coins, total outcomes = 2 × 2 × ... (once per coin): 2, 4, 8, 16.
 {{< /callout >}}

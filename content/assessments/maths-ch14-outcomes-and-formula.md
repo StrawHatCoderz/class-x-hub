@@ -1,11 +1,10 @@
 ---
 title: "Outcomes & the formula: diagnostic check"
-linkTitle: "Probability · Outcomes & the formula"
-navTitle: "Probability · Outcomes & the formula"
+linkTitle: "Probability: Outcomes & the formula"
+navTitle: "Probability: Outcomes & the formula"
 crumb: "Outcomes & the formula"
 weight: 10
 date: 2026-12-01T21:00:00+05:30
-eyebrow: "Mathematics · Ch 14 · Probability"
 lead: "Five questions on equally likely outcomes and P(E) = favourable ÷ total. Some contain a trap, so read each one twice."
 ---
 

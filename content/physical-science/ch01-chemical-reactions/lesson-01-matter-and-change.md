@@ -5,12 +5,11 @@ navTitle: "Matter & change"
 crumb: "Matter & change"
 weight: 10
 date: 2026-12-01T19:00:00+05:30
-eyebrow: "Ch 1 · Before you start"
 lead: "How to tell a physical change from a chemical change, and what everything is made of: atoms, molecules, elements, compounds and mixtures."
 toc: true
 ---
 
-## P1 · Physical and chemical changes
+## Topic 1: Physical and chemical changes
 
 Used in: Chapter 1 opening page (milk, iron tawa, grapes, cooking, digestion, respiration) and section 1.1. First met in earlier classes.
 {.source-line}
@@ -111,14 +110,14 @@ The chapter gives four things to look for:
 
 The clues only *suggest* a reaction. The real question is always: **has a new substance been formed?**
 
-##### Worked example · textbook Activity 1.1
+##### Worked example: textbook Activity 1.1
 
 A magnesium ribbon is burnt in air. It burns with a dazzling white flame and leaves a white powder.
 1. Colour changed: a shiny grey ribbon became a white powder.
 2. A new substance has appeared. It is called magnesium oxide.
 3. So this is a **chemical change**.
 
-##### Worked example · textbook Activity 1.3
+##### Worked example: textbook Activity 1.3
 
 Zinc granules are put in dilute hydrochloric acid. Bubbles appear around the zinc, and the test tube becomes warm.
 1. A gas is given off (the bubbles).
@@ -169,7 +168,7 @@ Do not decide only from the clues. Ice melting is a change of state, and a heate
 - Respiration and digestion are chemical reactions that happen inside your own body.
 {{< /callout >}}
 
-## P2 · Atoms, molecules, elements, compounds and mixtures
+## Topic 2: Atoms, molecules, elements, compounds and mixtures
 
 Used in: sections 1.1 to 1.2 (every equation). First met in earlier classes.
 {.source-line}

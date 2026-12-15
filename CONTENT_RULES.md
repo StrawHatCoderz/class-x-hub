@@ -26,7 +26,7 @@ General rules apply to every subject. The skills cover **Mathematics only** for 
 ### Pages
 - **C1** One structure for all subjects, as set out in CONTENT_STRUCTURE.md.
 - **C2** One hand-built diagram (SVG or HTML) directly under the idea it shows. No stock or AI images.
-- **C3** No day numbers, study timings, re-test dates or solutions on learner pages. "AP SSC · 2026–27" appears in the footer only.
+- **C3** No day numbers, study timings, re-test dates or solutions on learner pages. "AP SSC, 2026–27" appears in the footer only.
 - **C4** Pages must read well on a phone.
 
 ### Publishing

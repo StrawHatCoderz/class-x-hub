@@ -1,11 +1,10 @@
 ---
 title: "Playing cards & complements: diagnostic check"
-linkTitle: "Probability · Playing cards & complements"
-navTitle: "Probability · Playing cards & complements"
+linkTitle: "Probability: Playing cards & complements"
+navTitle: "Probability: Playing cards & complements"
 crumb: "Playing cards & complements"
 weight: 30
 date: 2026-12-07T20:00:00+05:30
-eyebrow: "Mathematics · Ch 14 · Probability"
 lead: "A harder check on playing cards and complement word problems, mixed with the formula, equally likely outcomes and bounds."
 ---
 

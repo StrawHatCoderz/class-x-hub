@@ -6,12 +6,11 @@ crumb: "Complements & bounds"
 weight: 20
 date: 2026-12-01T18:00:00+05:30
 publishDate: 2026-12-01T18:00:00+05:30
-eyebrow: "Ch 14 · Probability"
 lead: "Three rules that answer most 1-mark questions: elementary events add up to 1, P(not E) = 1 − P(E), and every probability sits between 0 and 1."
 toc: true
 ---
 
-## T3 · Elementary events, and the sum of their probabilities
+## Topic 3: Elementary events, and the sum of their probabilities
 
 Textbook: Remarks after Example 2, Example 3.
 {.source-line}
@@ -37,7 +36,7 @@ Why? Something has to happen. Between them, the elementary events cover every po
 2. (i) Greater than 4: {5, 6}, 2 outcomes. P = 2/6 = 1/3.
 3. (ii) Less than or equal to 4: {1, 2, 3, 4}, 4 outcomes. P = 4/6 = 2/3.
 
-These events are not elementary: they have 2 and 4 outcomes. Notice also that 1/3 + 2/3 = 1. That leads to T4.
+These events are not elementary: they have 2 and 4 outcomes. Notice also that 1/3 + 2/3 = 1. That leads to Topic 4.
 
 ### Real-life examples
 
@@ -60,7 +59,7 @@ A die is thrown once. Find the probability of getting (i) a prime number; (ii) a
 - **1 is not a prime number.** Many learners count {1, 2, 3, 5} and get 4/6, which is wrong.
 {{< /callout >}}
 
-## T4 · Complementary events: P(E) + P(not E) = 1
+## Topic 4: Complementary events: P(E) + P(not E) = 1
 
 Textbook: Remarks after Example 3.
 {.source-line}
@@ -103,10 +102,10 @@ If P(E) = 0.05, what is the probability of "not E"?
 
 {{< callout type="tip" title="Good to know" >}}
 - Write the subtraction as decimals with the same number of places: 1.000 − 0.992 = 0.008. This prevents slips like 0.08.
-- The complement trick becomes very powerful in "at least one" questions (T9 and T11).
+- The complement trick becomes very powerful in "at least one" questions (Topics 9 and 11).
 {{< /callout >}}
 
-## T5 · Impossible and sure events: 0 ≤ P(E) ≤ 1
+## Topic 5: Impossible and sure events: 0 ≤ P(E) ≤ 1
 
 Textbook: the two questions after the complement rule (getting 8 on a die; getting a number less than 7), and the Note that follows.
 {.source-line}

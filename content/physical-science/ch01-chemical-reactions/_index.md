@@ -1,11 +1,10 @@
 ---
 title: "Chemical Reactions and Equations"
-navTitle: "Ch 1 · Chemical Reactions"
+navTitle: "Ch 1: Chemical Reactions"
 crumb: "Ch 1 Chemical Reactions"
 weight: 10
 schedule: "ps-ch01"
 date: 2026-12-01T19:00:00+05:30
-eyebrow: "Chapter 1 · Physical Science"
 lead: "Start with the basics you need for the chapter. The chapter's own lessons follow, in the textbook's order, as they are published."
 wide: true
 ---

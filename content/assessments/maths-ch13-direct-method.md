@@ -1,11 +1,10 @@
 ---
 title: "Direct method: diagnostic check"
-linkTitle: "Statistics · Direct method"
-navTitle: "Statistics · Direct method"
+linkTitle: "Statistics: Direct method"
+navTitle: "Statistics: Direct method"
 crumb: "Direct method"
 weight: 130
 date: 2026-12-15T20:00:00+05:30
-eyebrow: "Mathematics · Ch 13 · Statistics"
 lead: "Five questions on grouped data and the direct method."
 ---
 

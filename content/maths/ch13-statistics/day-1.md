@@ -5,12 +5,11 @@ navTitle: "Direct method"
 crumb: "Direct method"
 weight: 10
 date: 2026-12-13T11:00:00+05:30
-eyebrow: "Ch 13 · Statistics"
 lead: "What grouped data is, and how to find its mean."
 toc: true
 ---
 
-## T1 · Mean of grouped data
+## Topic 1: Mean of grouped data
 
 Textbook: sections 13.1 and 13.2, Example 1.
 {.source-line}
