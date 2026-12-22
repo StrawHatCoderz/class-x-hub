@@ -76,7 +76,7 @@ A phone company noted the daily data used by 50 customers.
 2. l = 200, h = 100, f₁ = 20, f₀ = 11, f₂ = 9.
 3. Mode = 200 + [(20 − 11) ÷ (40 − 11 − 9)] × 100 = 200 + 9/20 × 100 = **245 MB**
 
-##### Good to know: where does the mode sit inside the modal class?
+{{< callout type="tip" title="Good to know: where does the mode sit inside the modal class?" >}}
 
 The formula can be written in a simpler way. Let
 
@@ -106,6 +106,7 @@ Three more facts follow from this:
 1. **The mode always stays inside the modal class.** d₁ ÷ (d₁ + d₂) is between 0 and 1, so the answer is between l and l + h. If your answer falls outside the class, recheck f₀ and f₂.
 2. **The class size h only stretches the answer.** The share stays the same, and a wider class gives a wider spread. This is why you multiply by h at the end.
 3. **A taller modal class does not by itself move the mode.** Only the **gaps** to the neighbours (d₁ and d₂) matter. Adding the same number to f₀, f₁ and f₂ leaves d₁ and d₂ unchanged, so it leaves the mode unchanged.
+{{< /callout >}}
 
 #### 4. Reading mode and mean together
 
