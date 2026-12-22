@@ -119,7 +119,7 @@ f₀, f₁ and f₂ are frequencies, not class limits. Write all five values bef
 
 ### Real-life examples
 
-- **Shoe shop (mode of a plain list):** a shop sold 40 pairs in one week: size 6 sold 5, size 7 sold 9, size 8 sold 14, size 9 sold 8, size 10 sold 4. The mode is size 8, so the owner orders the most pairs of size 8. The mean size (about 7.9) is no use here, because nobody sells a size 8.1 shoe.
+- **Shoe shop (mode of a plain list):** a shop sold 40 pairs in one week: size 6 sold 5, size 7 sold 9, size 8 sold 14, size 9 sold 8, size 10 sold 4. The mode is size 8, so the owner orders the most pairs of size 8. The mean size (about 7.9) is no use here, because nobody sells a size 7.9 shoe.
 - **Colours and brands:** a showroom sells cars in white, red, black and blue. Only the mode ("white sells most") makes sense, because you cannot add colours and divide.
 - **Shop bills (grouped data):** the shopkeeper sorted 60 bills.
 
