@@ -76,6 +76,37 @@ A phone company noted the daily data used by 50 customers.
 2. l = 200, h = 100, f₁ = 20, f₀ = 11, f₂ = 9.
 3. Mode = 200 + [(20 − 11) ÷ (40 − 11 − 9)] × 100 = 200 + 9/20 × 100 = **245 MB**
 
+##### Good to know: where does the mode sit inside the modal class?
+
+The formula can be written in a simpler way. Let
+
+- **d₁ = f₁ − f₀**: how much taller the modal class is than the class **before** it.
+- **d₂ = f₁ − f₂**: how much taller the modal class is than the class **after** it.
+
+Then 2f₁ − f₀ − f₂ = d₁ + d₂, so
+
+> **Mode = l + [d₁ ÷ (d₁ + d₂)] × h**
+
+Read it as a share of the class. The class is h wide. The mode sits d₁ ÷ (d₁ + d₂) of the way up from the lower limit. The mode is pulled towards the side where the **neighbouring class is taller**, because that neighbour holds more of the crowd.
+
+| Neighbours | What it means | Where the mode sits |
+|---|---|---|
+| f₀ = f₂ | both neighbours are equally tall, so d₁ = d₂ | exactly in the middle: l + h/2 |
+| f₀ > f₂ | the class **before** is taller, so d₁ is smaller | in the lower half, nearer l |
+| f₂ > f₀ | the class **after** is taller, so d₂ is smaller | in the upper half, nearer l + h |
+| f₀ = 0 or very small | d₁ is large | close to the upper limit |
+
+Check with the examples above:
+
+- Shop bills: f₀ = 14 is taller than f₂ = 10. d₁ = 11 and d₂ = 15, so the share is 11/26 (less than half) and the mode ₹484.6 is in the lower half of 400–600.
+- Travel time: f₂ = 12 is taller than f₀ = 8. d₁ = 12 and d₂ = 8, so the share is 12/20 (more than half) and the mode 16 is in the upper half of 10–20.
+
+Three more facts follow from this:
+
+1. **The mode always stays inside the modal class.** d₁ ÷ (d₁ + d₂) is between 0 and 1, so the answer is between l and l + h. If your answer falls outside the class, recheck f₀ and f₂.
+2. **The class size h only stretches the answer.** The share stays the same, and a wider class gives a wider spread. This is why you multiply by h at the end.
+3. **A taller modal class does not by itself move the mode.** Only the **gaps** to the neighbours (d₁ and d₂) matter. Adding the same number to f₀, f₁ and f₂ leaves d₁ and d₂ unchanged, so it leaves the mode unchanged.
+
 #### 4. Reading mode and mean together
 
 Ten workers earn ₹12,000 (five of them), ₹15,000 (two), ₹18,000, ₹20,000 and ₹60,000.
