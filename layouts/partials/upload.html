@@ -17,9 +17,15 @@
     {{ end }}
   {{ end }}
   {{ if and $subject $chapter }}
-  <section class="upload" data-upload data-url="{{ $url }}" data-subject="{{ $subject }}" data-chapter="{{ $chapter }}" data-check="{{ $.Params.crumb | default $.Title }}" data-pagefind-ignore aria-labelledby="upload-title">
-    <h2 id="upload-title">Upload answers</h2>
-    <p>Write your answers on paper, then add one photo of each page, in order.</p>
+  <div class="upload" data-pagefind-ignore>
+  <button type="button" class="btn btn--secondary" data-upload-open aria-haspopup="dialog" hidden>Upload answers</button>
+  <noscript><p>Uploading needs JavaScript.</p></noscript>
+  <dialog class="upload__dialog" data-upload data-url="{{ $url }}" data-subject="{{ $subject }}" data-chapter="{{ $chapter }}" data-check="{{ $.Params.crumb | default $.Title }}" aria-labelledby="upload-title">
+    <div class="upload__head">
+      <h2 id="upload-title">Upload answers</h2>
+      <button type="button" class="upload__close" data-upload-close>Close</button>
+    </div>
+    <p>Add one photo of each page, in order.</p>
     <form novalidate>
       <label class="btn btn--secondary upload__pick">Add photos<input type="file" accept="image/*" multiple data-upload-input></label>
       <ol class="upload__list" data-upload-list></ol>
@@ -29,8 +35,8 @@
       <button type="submit" class="btn btn--primary" data-upload-send disabled>Send answers</button>
       <p class="upload__status" role="status" data-upload-status></p>
     </form>
-    <noscript><p>Uploading needs JavaScript.</p></noscript>
-  </section>
+  </dialog>
+  </div>
   {{ $js := resources.Get "js/upload.js" | minify | fingerprint }}
   <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
   {{ end }}

@@ -16,6 +16,16 @@
 
   var photos = [];       // { blob, url, sent }
   var attempt = null;    // one Drive folder per attempt; kept so a retry resumes
+  var open = document.querySelector("[data-upload-open]");
+  if (!root.showModal) return;   // very old browser: leave the button hidden
+  open.hidden = false;
+  open.addEventListener("click", function () {
+    root.showModal();
+    document.body.style.overflow = "hidden";
+  });
+  root.querySelector("[data-upload-close]").addEventListener("click", function () { root.close(); });
+  // Closing keeps the chosen photos, so reopening carries on where it was.
+  root.addEventListener("close", function () { document.body.style.overflow = ""; });
   var busy = false;
   var preparing = 0;
 

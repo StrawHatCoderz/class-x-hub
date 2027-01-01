@@ -437,7 +437,12 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 420px) { .dice { padding: 10px; } .dice__pick { grid-template-columns: 34px repeat(6, minmax(0, 1fr)); gap: 3px; } }
 
 /* Upload answers */
-.upload { margin: 32px 0; padding-top: 8px; border-top: 1px solid var(--border-rule); }
+.upload { margin: 24px 0; }
+.upload__dialog { width: min(560px, calc(100% - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 20px; overflow-y: auto; color: var(--text-ink); background: var(--bg-paper); border: 1px solid var(--border-rule); border-radius: var(--radius-md); }
+.upload__dialog::backdrop { background: rgba(30, 36, 48, .55); }
+.upload__head { display: flex; align-items: center; justify-content: space-between; gap: var(--s16); }
+.upload .upload__head h2 { margin: 0; font: var(--h3); }
+.upload__close { min-height: 44px; padding: 0 12px; font: var(--button); color: var(--text-link); background: transparent; border: 0; cursor: pointer; }
 .upload form { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s16); }
 .upload .btn { cursor: pointer; }
 .upload .btn:disabled { opacity: .45; cursor: default; }
