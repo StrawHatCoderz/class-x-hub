@@ -1,0 +1,17 @@
+# Ch 13 Statistics — formula sheet data.
+chapter: "Ch 13 · Statistics"
+rules:
+  - f: "Class mark = (lower + upper) ÷ 2"
+    use: "The x of every class"
+  - f: "Mean = Σfx ÷ Σf"
+    use: "Direct method"
+  - f: "Mean = a + Σfd ÷ Σf, d = x − a"
+    use: "Assumed mean method"
+  - f: "Mean = a + (Σfu ÷ Σf) × h, u = (x − a) ÷ h"
+    use: "Step-deviation method"
+  - f: "Mode = l + [(f₁ − f₀) ÷ (2f₁ − f₀ − f₂)] × h"
+    use: "Most frequent value"
+  - f: "Median = l + [(n/2 − cf) ÷ f] × h"
+    use: "Middle value"
+  - f: "3 Median = Mode + 2 Mean"
+    use: "Estimate one measure from the other two"
