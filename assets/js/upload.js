@@ -13,6 +13,7 @@
   var code = root.querySelector("[data-upload-code]");
   var send = root.querySelector("[data-upload-send]");
   var status = root.querySelector("[data-upload-status]");
+  var bar = root.querySelector("[data-upload-progress]");
 
   var photos = [];       // { blob, url, sent }
   var attempt = null;    // one Drive folder per attempt; kept so a retry resumes
@@ -29,16 +30,26 @@
   var busy = false;
   var preparing = 0;
 
-  try { code.value = localStorage.getItem("uploadCode") || ""; } catch (e) {}
+  // The code is typed for each send. Drop any copy saved by an earlier version.
+  try { localStorage.removeItem("uploadCode"); } catch (e) {}
 
   function say(text, isError) {
     status.textContent = text;
     status.classList.toggle("is-error", !!isError);
   }
 
+  // Leaving mid-send would lose the remaining pages.
+  window.addEventListener("beforeunload", function (e) {
+    if (!busy) return;
+    e.preventDefault();
+    e.returnValue = "";
+  });
+
   function refresh() {
+    root.querySelector("[data-upload-keep]").hidden = !busy;
     send.disabled = busy || preparing > 0 || !photos.length;
     input.disabled = busy;
+    input.parentNode.classList.toggle("is-disabled", busy);
     code.disabled = busy;
   }
 
@@ -99,7 +110,7 @@
   input.addEventListener("change", function () {
     var files = Array.prototype.slice.call(input.files);
     input.value = "";
-    if (!files.length) return;
+    if (busy || !files.length) return;   // pages cannot change during a send
     var room = MAX_PHOTOS - photos.length;
     var skipped = files.length > room;
     var failed = 0;
@@ -165,25 +176,31 @@
     busy = true;
     attempt = attempt || stamp();
     render();
+    say("");
+    bar.hidden = false;
 
     photos.reduce(function (chain, p, i) {
       return chain.then(function () {
         if (p.sent) return;
-        say("Sending page " + (i + 1) + " of " + photos.length + "…");
+        // Half a step while a page is on its way, a full step once Drive has it.
+        bar.value = (i + 0.5) / photos.length;
         return base64(p.blob).then(function (data) { return post(i + 1, data); })
-          .then(function () { p.sent = true; });
+          .then(function () { p.sent = true; bar.value = (i + 1) / photos.length; });
       });
     }, Promise.resolve()).then(function () {
-      try { localStorage.setItem("uploadCode", code.value.trim()); } catch (err) {}
+      code.value = "";
       var n = photos.length;
       photos.forEach(function (p) { URL.revokeObjectURL(p.url); });
       photos = [];
       attempt = null;
       busy = false;
+      bar.hidden = true;
+      bar.value = 0;
       render();
       say("Sent " + n + (n === 1 ? " page." : " pages."));
     }).catch(function (err) {
       busy = false;
+      bar.hidden = true;
       render();
       say(err.message === "code"
         ? "That upload code is not right."
