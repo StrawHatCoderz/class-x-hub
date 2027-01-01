@@ -9,7 +9,7 @@
     <details class="toc-inline"><summary>On this page</summary>{{ .TableOfContents }}</details>
     {{ end }}
     {{ .Content }}
-    {{ if and (eq .Section "assessments") .IsPage }}{{ partial "upload.html" . }}{{ end }}
+    {{ if and .IsPage (or (eq .Section "assessments") (.HasShortcode "question")) }}{{ partial "upload.html" . }}{{ end }}
     {{ partial "prevnext.html" . }}
   </article>
   {{ if .Params.toc }}

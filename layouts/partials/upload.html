@@ -1,26 +1,36 @@
-{{/* "Upload answers" block on assessment pages. Hidden until params.uploadURL is set. */}}
+{{/* "Upload answers" button on checks and on lessons with practice questions. Hidden until params.uploadURL is set. */}}
 {{ with site.Params.uploadURL }}
   {{ $url := . }}
-  {{ $name := $.File.ContentBaseName }}
-  {{ $subject := "" }}{{ $chapter := "" }}
-  {{ range site.Home.Sections }}
-    {{ $slug := path.Base .RelPermalink }}
-    {{ if hasPrefix $name (printf "%s-" $slug) }}
-      {{ $subject = .Title }}
-      {{ $chSlug := index (split (strings.TrimPrefix (printf "%s-" $slug) $name) "-") 0 }}
-      {{ range .Sections }}
-        {{ if hasPrefix (path.Base .RelPermalink) (printf "%s-" $chSlug) }}
-          {{ $words := after 1 (split (path.Base .RelPermalink) "-") }}
-          {{ $chapter = printf "Ch %s %s" (strings.TrimPrefix "ch" $chSlug) (humanize (delimit $words " ")) }}
+  {{ $subject := "" }}{{ $chapter := "" }}{{ $chDir := "" }}
+  {{ $check := $.Params.crumb | default $.Title }}
+  {{ if eq $.Section "assessments" }}
+    {{/* A check is named <subject>-<chNN>-<slug>.md; find its chapter from that. */}}
+    {{ $name := $.File.ContentBaseName }}
+    {{ range site.Home.Sections }}
+      {{ $slug := path.Base .RelPermalink }}
+      {{ if hasPrefix $name (printf "%s-" $slug) }}
+        {{ $subject = .Title }}
+        {{ $chNum := index (split (strings.TrimPrefix (printf "%s-" $slug) $name) "-") 0 }}
+        {{ range .Sections }}
+          {{ if hasPrefix (path.Base .RelPermalink) (printf "%s-" $chNum) }}{{ $chDir = path.Base .RelPermalink }}{{ end }}
         {{ end }}
       {{ end }}
     {{ end }}
+  {{ else }}
+    {{/* A lesson: its folder is the chapter. Kept apart from the check of the same name. */}}
+    {{ with $.CurrentSection.Parent }}{{ $subject = .Title }}{{ end }}
+    {{ $chDir = path.Base $.CurrentSection.RelPermalink }}
+    {{ $check = printf "%s practice" ($.Params.navTitle | default $.LinkTitle) }}
+  {{ end }}
+  {{ with $chDir }}
+    {{ $words := split . "-" }}
+    {{ $chapter = printf "Ch %s %s" (strings.TrimPrefix "ch" (index $words 0)) (humanize (delimit (after 1 $words) " ")) }}
   {{ end }}
   {{ if and $subject $chapter }}
   <div class="upload" data-pagefind-ignore>
   <button type="button" class="btn btn--secondary" data-upload-open aria-haspopup="dialog" hidden>Upload answers</button>
   <noscript><p>Uploading needs JavaScript.</p></noscript>
-  <dialog class="upload__dialog" data-upload data-url="{{ $url }}" data-subject="{{ $subject }}" data-chapter="{{ $chapter }}" data-check="{{ $.Params.crumb | default $.Title }}" aria-labelledby="upload-title">
+  <dialog class="upload__dialog" data-upload data-url="{{ $url }}" data-subject="{{ $subject }}" data-chapter="{{ $chapter }}" data-check="{{ $check }}" aria-labelledby="upload-title">
     <div class="upload__head">
       <h2 id="upload-title">Upload answers</h2>
       <button type="button" class="upload__close" data-upload-close>Close</button>
