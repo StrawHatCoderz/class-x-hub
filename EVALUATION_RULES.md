@@ -95,7 +95,7 @@ Mark an answer **Wrong** when the method is wrong from the start.
 - **B3** After any attempt, right or wrong, explain the method in at most three lines.
 
 ## In the result document
-- **D1** One document per request, with the questions in page order under each set's name.
+- **D1** One PDF per upload, named "Results - <set>.pdf", with the questions in page order.
 - **D2** Mark questions that are Partly right, Wrong or Not attempted with "Redo" beside the question number.
 - **D3** Cannot check is not a redo. It asks for the page again.
 

@@ -23,7 +23,7 @@ Read `EVALUATION_RULES.md` first. It is the only source for states, wording and 
 Then add a Google Doc, `Correct answers - <check>`, to the attempt folder, with each answer worked step by step. Skip it if one is already there. The folder is private to the owner; never put these answers in the repository.
 
 ## 3. Make the result document
-Write a phone-friendly PDF, laid out as "In the result document" says, and send it to the owner. The owner forwards it on WhatsApp. Never add a result to the site or the repository.
+Write a phone-friendly PDF, laid out as "In the result document" says, save it in the attempt folder in Drive beside the correct-answers document, and send it to the owner. The owner forwards it on WhatsApp. Never add a result to the site or the repository.
 
 ## 4. Report and gaps
 Tell the owner the state of each question, which pages you judged and anything you were unsure of.
