@@ -37,7 +37,6 @@
     </div>
     <p>Add one photo of each page, in order.</p>
     <form novalidate>
-      <label class="btn btn--secondary upload__pick">Add photos<input type="file" accept="image/*" multiple data-upload-input></label>
       {{/* The extra PDF type makes Android open its file manager instead of the photo picker. */}}
       <label class="btn btn--secondary upload__pick">Browse files<input type="file" accept="image/*,application/pdf" multiple data-upload-input></label>
       <ol class="upload__list" data-upload-list></ol>
