@@ -221,11 +221,11 @@ Step-deviation is tidy only when every class has the same size h. If the sizes d
 
 ### Practice
 
-{{< question n="1" source="2026 paper Q26, 4 marks" >}}
+{{< question n="1" source="2026 paper Q26" >}}
 Write the formula to find mean by step deviation method of a grouped data and explain the terms in it.
 {{< /question >}}
 
-{{< question n="2" source="2025 paper Q32(a), 8 marks" >}}
+{{< question n="2" source="2025 paper Q32(a)" >}}
 Find the mean for the following data (using step deviation method).
 
 | Class | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 |

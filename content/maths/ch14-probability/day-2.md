@@ -45,7 +45,7 @@ These events are not elementary: they have 2 and 4 outcomes. Notice also that 1/
 
 ### Practice
 
-{{< question n="1" source="2026 paper Q10 (1 mark) · also Exercise 14.1 Q1 (iv)" >}}
+{{< question n="1" source="2026 paper Q10 · also Exercise 14.1 Q1 (iv)" >}}
 The sum of the probabilities of all elementary events of an experiment is\
 A) 1   B) 0   C) 1/3   D) 1/2
 {{< /question >}}
@@ -145,7 +145,7 @@ Which of the following cannot be the probability of an event?\
 (A) 2/3   (B) −1.5   (C) 15%   (D) 0.7
 {{< /question >}}
 
-{{< question n="3" source="2025 paper Q3 (1 mark) · also Exercise 14.1 Q1 (v)" >}}
+{{< question n="3" source="2025 paper Q3 · also Exercise 14.1 Q1 (v)" >}}
 If P(E) is the probability of an event "E", then\
 A) P(E) ≥ 1   B) P(E) ≤ 0   C) 0 ≤ P(E) ≤ 1   D) P(E) ≤ 1
 {{< /question >}}

@@ -10,37 +10,37 @@ lead: "Fill in the formulas and key counts of the chapter from memory. Covers al
 
 ## Instructions
 
-- 5 questions, 20 marks in all. Allow about 15 minutes.
+- 5 questions. About 15 minutes.
 - Fill in every blank from memory.
 
 ## Questions
 
-{{< question n="1" source="2 marks" >}}
+{{< question n="1" >}}
 Fill in the blanks:\
 (i) P(E) = ____ ÷ ____\
 (ii) Experimental P(E) = ____ ÷ total number of trials
 {{< /question >}}
 
-{{< question n="2" source="4 marks" >}}
+{{< question n="2" >}}
 Fill in the blanks:\
 (i) ____ ≤ P(E) ≤ ____\
 (ii) Probability of an impossible event = ____\
 (iii) Probability of a sure event = ____
 {{< /question >}}
 
-{{< question n="3" source="2 marks" >}}
+{{< question n="3" >}}
 Fill in the blanks:\
 (i) P(not E) = ____\
 (ii) The probabilities of all elementary events add up to ____
 {{< /question >}}
 
-{{< question n="4" source="2 marks" >}}
+{{< question n="4" >}}
 Fill in the blanks:\
 (i) P(at least one) = 1 − ____\
 (ii) One item is drawn and not put back. New total = ____
 {{< /question >}}
 
-{{< question n="5" source="10 marks" >}}
+{{< question n="5" >}}
 How many?\
 (i) Outcomes: one coin ____, two coins ____, three coins ____\
 (ii) Outcomes: one die ____, two dice ____\

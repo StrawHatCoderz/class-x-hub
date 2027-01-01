@@ -1,7 +1,7 @@
 <div class="question">
   <span class="question__n">{{ printf "%02d" (int (.Get "n")) }}</span>
   <div>
-    <p class="question__source">{{ .Get "source" }}</p>
+    {{ with .Get "source" }}<p class="question__source">{{ . }}</p>{{ end }}
     <div class="question__text">{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
   </div>
 </div>

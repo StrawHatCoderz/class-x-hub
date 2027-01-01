@@ -135,11 +135,11 @@ A survey regarding the heights (in cm) of 51 girls of Class X of a school was co
 Find the median height.
 {{< /question >}}
 
-{{< question n="2" source="2025 paper Q22, 4 marks · also 2024 paper Q28" >}}
+{{< question n="2" source="2025 paper Q22 · also 2024 paper Q28" >}}
 Write the formula to find the median of a grouped data and explain the terms involved in it.
 {{< /question >}}
 
-{{< question n="3" source="2026 paper Q32(a), 8 marks · also 2023 paper Q31(a) · Exercise 13.3 Q7" >}}
+{{< question n="3" source="2026 paper Q32(a) · also 2023 paper Q31(a) · Exercise 13.3 Q7" >}}
 The distribution below gives the weights of 30 students of a class. Find the median weight of the students using the cumulative frequencies.
 
 | Weight (in kg) | 40–45 | 45–50 | 50–55 | 55–60 | 60–65 | 65–70 | 70–75 |

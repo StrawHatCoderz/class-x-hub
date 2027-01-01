@@ -96,11 +96,11 @@ The counts rise from 1 to 6 (at sum 7), then fall back to 1. They add up to 36.
 
 ### Practice
 
-{{< question n="1" source="2025 paper Q21 (4 marks)" >}}
+{{< question n="1" source="2025 paper Q21" >}}
 Two dice, one blue and one grey, are thrown at the same time. What is the probability that the sum of the two numbers appearing on their tops is (i) 6 (ii) 12 (iii) 9 (iv) 13?
 {{< /question >}}
 
-{{< question n="2" source="2026 paper Q27 (4 marks)" >}}
+{{< question n="2" source="2026 paper Q27" >}}
 Two dice are thrown at the same time. Based on the above data create 4 questions similar to the example given below: "What is the probability that the sum of two numbers appearing on the top of the dice is 8?"
 {{< /question >}}
 

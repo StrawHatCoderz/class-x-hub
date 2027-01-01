@@ -105,7 +105,7 @@ The formula was given by Pierre Simon Laplace in 1795.
 Gopi buys a fish from a shop for his aquarium. The shopkeeper takes out one fish at random from a tank containing 5 male fish and 8 female fish. What is the probability that the fish taken out is a male fish?
 {{< /question >}}
 
-{{< question n="2" source="Exercise 14.1 Q12 (also asked as 2026 paper Q31(a), 8 marks)" >}}
+{{< question n="2" source="Exercise 14.1 Q12 (also asked as 2026 paper Q31(a))" >}}
 A game of chance consists of spinning an arrow which comes to rest pointing at one of the numbers 1, 2, 3, 4, 5, 6, 7, 8, and these are equally likely outcomes. What is the probability that it will point at (i) 8? (ii) an odd number? (iii) a number greater than 2? (iv) a number less than 9?
 {{< /question >}}
 
