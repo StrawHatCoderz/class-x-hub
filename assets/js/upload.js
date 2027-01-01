@@ -54,6 +54,7 @@
   }
 
   function render() {
+    var at = list.scrollLeft;   // removing a page should not jump back to page 1
     list.textContent = "";
     photos.forEach(function (p, i) {
       var li = document.createElement("li");
@@ -77,6 +78,7 @@
       li.append(img, label, rm);
       list.appendChild(li);
     });
+    list.scrollLeft = at;
     refresh();
   }
 
@@ -123,6 +125,7 @@
         return shrink(file).then(function (blob) {
           photos.push({ blob: blob, url: URL.createObjectURL(blob), sent: false });
           render();
+          list.scrollLeft = list.scrollWidth;   // show the page just added
         }, function () { failed++; });
       });
     }, Promise.resolve()).then(function () {

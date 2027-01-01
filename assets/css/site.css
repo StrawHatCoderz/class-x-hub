@@ -450,9 +450,9 @@ a:hover { text-decoration-thickness: 2px; }
 .upload__pick { position: relative; }
 .upload__pick input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 .upload__pick:focus-within { outline: 2px solid var(--text-link); outline-offset: 2px; }
-.upload .upload__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: var(--s12); width: 100%; margin: 0; padding: 0; list-style: none; }
+.upload .upload__list { display: flex; gap: var(--s12); width: 100%; margin: 0; padding: 0 0 var(--s8); overflow-x: auto; scroll-snap-type: x proximity; overscroll-behavior-x: contain; list-style: none; }
 .upload__list:empty { display: none; }
-.upload .upload__list li { display: flex; flex-direction: column; gap: var(--s4); margin: 0; font: var(--small); }
+.upload .upload__list li { flex: 0 0 130px; display: flex; flex-direction: column; gap: var(--s4); margin: 0; font: var(--small); scroll-snap-align: start; }
 .upload__list img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--bg-surface); border: 1px solid var(--border-rule); border-radius: var(--radius); }
 .upload__list button { min-height: 44px; font: var(--small); color: var(--text-ink); background: transparent; border: 1px solid var(--border-rule); border-radius: var(--radius); cursor: pointer; }
 .upload__code { display: flex; flex-direction: column; gap: var(--s4); font: var(--button); }
