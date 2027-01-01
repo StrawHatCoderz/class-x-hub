@@ -435,3 +435,21 @@ a:hover { text-decoration-thickness: 2px; }
 .dice .dice__bar[aria-pressed="true"] { background: var(--bg-highlight); border-color: var(--text-ink); }
 .dice__bar[aria-pressed="true"] .dice__fill { background: var(--text-ink); }
 @media (max-width: 420px) { .dice { padding: 10px; } .dice__pick { grid-template-columns: 34px repeat(6, minmax(0, 1fr)); gap: 3px; } }
+
+/* Upload answers */
+.upload { margin: 32px 0; padding-top: 8px; border-top: 1px solid var(--border-rule); }
+.upload form { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s16); }
+.upload .btn { cursor: pointer; }
+.upload .btn:disabled { opacity: .45; cursor: default; }
+.upload__pick { position: relative; }
+.upload__pick input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.upload__pick:focus-within { outline: 2px solid var(--text-link); outline-offset: 2px; }
+.upload .upload__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: var(--s12); width: 100%; margin: 0; padding: 0; list-style: none; }
+.upload__list:empty { display: none; }
+.upload .upload__list li { display: flex; flex-direction: column; gap: var(--s4); margin: 0; font: var(--small); }
+.upload__list img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--bg-surface); border: 1px solid var(--border-rule); border-radius: var(--radius); }
+.upload__list button { min-height: 44px; font: var(--small); color: var(--text-ink); background: transparent; border: 1px solid var(--border-rule); border-radius: var(--radius); cursor: pointer; }
+.upload__code { display: flex; flex-direction: column; gap: var(--s4); font: var(--button); }
+.upload__code input { min-height: 44px; width: 240px; max-width: 100%; padding: 0 12px; font: var(--body); color: var(--text-ink); background: var(--bg-surface); border: 1px solid var(--text-muted); border-radius: var(--radius); }
+.upload .upload__status { margin: 0; min-height: 24px; font: var(--small); }
+.upload__status.is-error { color: var(--accent-text); }

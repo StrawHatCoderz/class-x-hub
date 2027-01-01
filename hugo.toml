@@ -8,6 +8,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 [params]
   description = "Daily lessons, practice and formulas for Class X AP SSC."
   meta = "AP SSC, 2026–27"
+  uploadURL = "https://script.google.com/macros/s/AKfycbz2hSFA8uJA07qDSLXXGgzXvf5P9lNrCCznlCEu7kXBvOWOWPa_qT96LBEEYyy0NXg7Ug/exec"
 
 [markup]
   [markup.goldmark.renderer]

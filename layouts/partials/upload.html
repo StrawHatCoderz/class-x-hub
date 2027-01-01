@@ -1,0 +1,37 @@
+{{/* "Upload answers" block on assessment pages. Hidden until params.uploadURL is set. */}}
+{{ with site.Params.uploadURL }}
+  {{ $url := . }}
+  {{ $name := $.File.ContentBaseName }}
+  {{ $subject := "" }}{{ $chapter := "" }}
+  {{ range site.Home.Sections }}
+    {{ $slug := path.Base .RelPermalink }}
+    {{ if hasPrefix $name (printf "%s-" $slug) }}
+      {{ $subject = .Title }}
+      {{ $chSlug := index (split (strings.TrimPrefix (printf "%s-" $slug) $name) "-") 0 }}
+      {{ range .Sections }}
+        {{ if hasPrefix (path.Base .RelPermalink) (printf "%s-" $chSlug) }}
+          {{ $words := after 1 (split (path.Base .RelPermalink) "-") }}
+          {{ $chapter = printf "Ch %s %s" (strings.TrimPrefix "ch" $chSlug) (humanize (delimit $words " ")) }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ if and $subject $chapter }}
+  <section class="upload" data-upload data-url="{{ $url }}" data-subject="{{ $subject }}" data-chapter="{{ $chapter }}" data-check="{{ $.Params.crumb | default $.Title }}" data-pagefind-ignore aria-labelledby="upload-title">
+    <h2 id="upload-title">Upload answers</h2>
+    <p>Write your answers on paper, then add one photo of each page, in order.</p>
+    <form novalidate>
+      <label class="btn btn--secondary upload__pick">Add photos<input type="file" accept="image/*" multiple data-upload-input></label>
+      <ol class="upload__list" data-upload-list></ol>
+      <label class="upload__code">Upload code
+        <input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-upload-code>
+      </label>
+      <button type="submit" class="btn btn--primary" data-upload-send disabled>Send answers</button>
+      <p class="upload__status" role="status" data-upload-status></p>
+    </form>
+    <noscript><p>Uploading needs JavaScript.</p></noscript>
+  </section>
+  {{ $js := resources.Get "js/upload.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  {{ end }}
+{{ end }}
