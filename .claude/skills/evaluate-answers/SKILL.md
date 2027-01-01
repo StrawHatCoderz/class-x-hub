@@ -1,6 +1,6 @@
 ---
 name: evaluate-answers
-description: Judge a learner's uploaded answer photos for a check or practice set publish the result and add the worked answers to Drive. Use whenever asked to evaluate, check, verify or correct uploaded answers, photos or pages.
+description: Judge a learner's uploaded answer photos for a check or practice set and make a result document to send on WhatsApp. Use whenever asked to evaluate, check, verify or correct uploaded answers, photos or pages.
 ---
 
 # Evaluate answers
@@ -22,19 +22,9 @@ Read `EVALUATION_RULES.md` first. It is the only source for states, wording and 
 
 Then add a Google Doc, `Correct answers - <check>`, to the attempt folder, with each answer worked step by step. Skip it if one is already there. The folder is private to the owner; never put these answers in the repository.
 
-## 3. Publish the result
-Publish straight away (V2). Write `data/results/<key>.json`, then commit to `main`, push and confirm the deploy. The key is the page's path under `content/` with `-` for `/` and no `.md`, such as `maths-ch13-statistics-day-4`.
+## 3. Make the result document
+Write a phone-friendly PDF, laid out as "In the result document" says, and send it to the owner. The owner forwards it on WhatsApp. Never add a result to the site or the repository.
 
-```json
-{"questions": {"1": {"state": "partly", "issue": "Calculation slip", "note": ["..."], "fix": "..."}}}
-```
-
-- Keys count the questions from the top of the page, starting at 1.
-- `state`: `correct`, `steps`, `partly`, `wrong`, `none` or `check`.
-- `issue`, `note`, `fix` and `steps` are optional. `steps` is the numbered hint for `wrong`. `**words**` are highlighted.
-- The repository is public: no names, no photos, no full solutions.
-- A new attempt replaces the file for that page.
-
-## 5. Report and gaps
+## 4. Report and gaps
 Tell the owner the state of each question, which pages you judged and anything you were unsure of.
 If a case is not covered by the rules, tell the owner and propose a rule. Do not decide it silently.

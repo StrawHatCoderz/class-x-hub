@@ -1,10 +1,10 @@
 # Evaluation rules
 
-How uploaded answers are judged. There are no marks: each answer gets one of the states below. Results are published on the public site from `data/results/`. Never put names, photos or answer keys there.
+How uploaded answers are judged. There are no marks: each answer gets one of the states below. Results are never shown on the site. The owner sends them to the learner as a document. This repository is public: never put answer keys or a learner's answers or results in it.
 
 ## Before judging
 - **V1** Solve each question independently before reading the learner's answer.
-- **V2** The owner asking for an upload to be evaluated also approves publishing its result. Nothing else publishes a result.
+- **V2** Only the owner sends a result to the learner.
 
 ## Correct
 Mark an answer **Correct** only when all of these are true:
@@ -28,7 +28,7 @@ Do not mark as Correct:
 Result:
 
 - **R10** The learner sees a tick and "Correct", usually with nothing else.
-- **R11** Only when needed, add one line of at most 15 words, folded under the tick. It is needed when something should change next time, such as rounding or a missing unit.
+- **R11** Only when needed, add one line of at most 15 words, under the tick. It is needed when something should change next time, such as rounding or a missing unit.
 
 ## Correct with steps missing
 Mark an answer **Correct, steps missing** when all of these are true:
@@ -45,10 +45,10 @@ Keep apart:
 Result:
 
 - **S6** The learner sees "Correct, steps missing".
-- **S7** In the folded part, explain in plain, friendly sentences what is missing and why it matters. Highlight it with a tinted background. No fixed format.
+- **S7** Explain in plain, friendly sentences what is missing and why it matters. Highlight it with a tinted background. No fixed format.
 - **S8** Keep it to two or three short sentences, in the lesson's words, and write out the missing step.
 - **S9** Show only the missing steps, not the whole solution.
-- **S10** The result is public, so write only the missing step there. Full worked answers go only in Drive.
+- **S10** Full worked answers stay in Drive, apart from the result document.
 
 Reasons to draw on, in your own words:
 
@@ -68,20 +68,20 @@ Mark an answer **Partly right** when the start is sound and something later is w
 - **P2** This covers a calculation slip, a wrong value picked, an unfinished answer, or only some parts right.
 - **P3** A right answer from wrong working belongs here (R8).
 - **P4** Point to the first slip only. Later steps that follow correctly from it are not new mistakes.
-- **P5** The learner sees "Partly right". Name the issue (one of P2 or P3) and highlight it with a tinted background. In the folded part, say in two or three friendly sentences where it first went wrong and why, and highlight the wrong step or value.
+- **P5** The learner sees "Partly right". Name the issue (one of P2 or P3) and highlight it with a tinted background. say in two or three friendly sentences where it first went wrong and why, and highlight the wrong step or value.
 - **P6** Write out only that step as it should be. Leave the rest for the learner to redo.
 
 ## Wrong
 Mark an answer **Wrong** when the method is wrong from the start.
 
 - **W1** No step the question needs is right.
-- **W2** The learner sees "Wrong". In the folded part, say kindly why the method does not fit, then give the hint as steps.
+- **W2** The learner sees "Wrong". say kindly why the method does not fit, then give the hint as steps.
 - **W3** Write two to four short numbered steps, one action each, in the lesson's words. A learner who remembers nothing should be able to follow them.
 - **W4** The steps say what to do. They do not put in the question's numbers or give the final answer.
 
 ## Not attempted
 - **N1** The question is blank, or only the question has been copied.
-- **N2** The learner sees "Not attempted" and, in the folded part, one line on how to begin.
+- **N2** The learner sees "Not attempted" and, one line on how to begin.
 
 ## Cannot check
 - **C1** The page is missing, blurred or cut off, so the answer cannot be judged.
@@ -94,9 +94,9 @@ Mark an answer **Wrong** when the method is wrong from the start.
 - **B2** Skipping it shows nothing.
 - **B3** After any attempt, right or wrong, explain the method in at most three lines.
 
-## On the page
-- **D1** Each result sits under its question, in a callout that is folded until opened. Nothing is added at the top of the page.
-- **D2** Questions marked Partly right, Wrong or Not attempted carry a small "Redo" tag, visible without opening anything. Do not tint the whole question.
+## In the result document
+- **D1** One document per request, with the questions in page order under each set's name.
+- **D2** Mark questions that are Partly right, Wrong or Not attempted with "Redo" beside the question number.
 - **D3** Cannot check is not a redo. It asks for the page again.
 
 ## Which one to use

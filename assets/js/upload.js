@@ -31,7 +31,7 @@
   var preparing = 0;
 
   // The code is typed for each send. Drop any copy saved by an earlier version.
-  try { localStorage.removeItem("uploadCode"); localStorage.removeItem("resultsCode"); } catch (e) {}
+  try { localStorage.removeItem("uploadCode"); } catch (e) {}
 
   function say(text, isError) {
     status.textContent = text;

@@ -10,7 +10,6 @@
     {{ end }}
     {{ .Content }}
     {{ if and .IsPage (or (eq .Section "assessments") (.HasShortcode "question")) }}{{ partial "upload.html" . }}{{ end }}
-    {{ partial "results.html" . }}
     {{ partial "prevnext.html" . }}
   </article>
   {{ if .Params.toc }}

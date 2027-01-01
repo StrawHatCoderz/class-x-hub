@@ -1,9 +1,0 @@
-{{/* Results for this page, if any: data/results/<content path with "-" for "/">.json */}}
-{{ with .File }}
-  {{ $key := replace (strings.TrimSuffix ".md" .Path) "/" "-" }}
-  {{ with index (site.Data.results | default dict) $key }}
-    <script type="application/json" data-results>{{ . | jsonify | safeJS }}</script>
-    {{ $js := resources.Get "js/results.js" | minify | fingerprint }}
-    <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
-  {{ end }}
-{{ end }}
