@@ -10,7 +10,7 @@ lead: "Guess the mean first, then correct the guess. Same answer, smaller number
 toc: true
 ---
 
-## T2 · Shortcut methods for the mean
+## Topic 2: Shortcut methods for the mean
 
 Textbook: section 13.2, the assumed mean and step-deviation parts.
 {.source-line}

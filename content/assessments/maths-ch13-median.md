@@ -6,12 +6,13 @@ crumb: "Median"
 weight: 160
 date: 2026-12-13T12:00:00+05:30
 eyebrow: "Mathematics · Ch 13 · Statistics"
-lead: "Five questions on the median, with a little of the mode."
+lead: "Median and a little mean and mode. Four sourced questions and one challenge."
 ---
 
 ## Instructions
 
-- 5 questions, 2 marks each (10 marks). About 25 minutes. The challenge is a bonus.
+- 5 questions, 14 marks in all, plus a 2-mark bonus. About 30 minutes.
+- Show every step. Write the formula first.
 
 ## Questions
 
@@ -19,16 +20,24 @@ lead: "Five questions on the median, with a little of the mode."
 Find the median of 12, 7, 3, 15, 9, 11.
 {{< /question >}}
 
-{{< question n="2" source="2 marks" >}}
-Find the median.
+{{< question n="2" source="Exercise 13.3 Q5 · 4 marks" >}}
+The following table gives the distribution of the life time of 400 neon lamps:
 
-| Class | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 |
-|---|---|---|---|---|---|
-| f | 5 | 8 | 12 | 9 | 6 |
+| Life time (in hours) | 1500–2000 | 2000–2500 | 2500–3000 | 3000–3500 | 3500–4000 | 4000–4500 | 4500–5000 |
+|---|---|---|---|---|---|---|---|
+| Number of lamps | 14 | 56 | 60 | 86 | 74 | 62 | 48 |
+
+Find the median life time of a lamp.
 {{< /question >}}
 
-{{< question n="3" source="2 marks" >}}
-For the table in Q2, find the mode. Is the median more or less than the mode?
+{{< question n="3" source="Exercise 13.3 Q6 · 6 marks" >}}
+100 surnames were randomly picked up from a local telephone directory and the frequency distribution of the number of letters in the English alphabets in the surnames was obtained as follows:
+
+| Number of letters | 1–4 | 4–7 | 7–10 | 10–13 | 13–16 | 16–19 |
+|---|---|---|---|---|---|---|
+| Number of surnames | 6 | 30 | 40 | 16 | 4 | 4 |
+
+Determine the median number of letters in the surnames. Find the mean number of letters in the surnames? Also, find the modal size of the surnames.
 {{< /question >}}
 
 {{< question n="4" source="2 marks" >}}

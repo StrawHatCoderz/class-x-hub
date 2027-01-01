@@ -45,11 +45,12 @@ General rules apply to every subject. The skills cover **Mathematics only** for 
 
 ### Lesson checks
 - **D1** Each lesson gets a short, tough check that needs application and mixes in earlier topics.
-- **D2** A check may use original questions.
+- **D2** Original questions are allowed only in the challenge slot (D7), or when no unused textbook or past-paper question is left. Tell the owner when that happens.
 - **D3** A check may include **one challenge question** that goes beyond what was taught. It stays within the syllabus, builds on known ideas, is labelled "Challenge", comes last and is scored as a bonus. Explain its method after the learner has tried.
 - **D4** Every other question tests only what has been taught.
 - **D5** State marks and time.
 - **D6** Answer keys stay private.
+- **D7** The 80/20 rule: in every check, 4 of every 5 questions come from the textbook or past papers, and 1 of every 5 is an original question from outside the lesson that stretches the learner (this is the D3 challenge). Sourced questions must not already be in that lesson's Practice. Each carries its source, and marks go by the source (for example 4 or 8 marks for an exam-style question). If fewer unused sourced questions remain, use all that exist, fill the rest with original questions, and tell the owner.
 
 ### Review
 - **E1** Trace every fact and practice question to its source.

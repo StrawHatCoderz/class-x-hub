@@ -10,14 +10,14 @@ lead: "Missing frequencies, gapped classes, and which average to use."
 toc: true
 ---
 
-## T5 · Harder median problems
+## Topic 5: Harder median problems
 
-Textbook: section 13.4, Example 8, and Exercise 13.3 Q2 to Q4.
+Textbook: section 13.4, Example 8, and Exercise 13.3 Q3 and Q4.
 {.source-line}
 
 ### Concept
 
-The median formula stays the same. Only the starting table changes. In each case the job is to turn the table into a normal one (continuous classes, clear frequencies, a cf column) and then use the formula.
+Think of each problem here as a normal median table with something hidden: a missing number, a gap between classes, or running totals instead of frequencies. The median formula from Topic 4 does not change. Your job is to uncover the hidden part, turn the table into a normal one (continuous classes, clear frequencies, a cf column), and then use the formula.
 
 #### 1. Missing frequencies
 
@@ -44,7 +44,7 @@ Check: cf = 4, 18, 32, ... The class 20–30 is the first with cf of 25 or more,
 
 #### 2. Classes with gaps
 
-Classes like 1–10, 11–20 have a gap of 1 between them. The formula needs **continuous** classes. Take half the gap (0.5) off each lower limit and add it to each upper limit.
+Classes like 1–10, 11–20 have a gap of 1 between them. The formula needs **continuous** classes. With classes 118–126 and 127–135, a length of 126.5 mm belongs to neither class. So the formula cannot tell where one class ends and the next begins. Take half the gap (0.5) off each lower limit and add it to each upper limit.
 
 <figure class="diagram">
 <svg viewBox="0 0 420 150" role="img" aria-labelledby="st5t">
@@ -122,15 +122,7 @@ The median of the following data is 525. Find the values of x and y, if the tota
 | 900–1000 | 4 |
 {{< /question >}}
 
-{{< question n="2" source="Exercise 13.3 Q2" >}}
-If the median of the distribution given below is 28.5, find the values of x and y.
-
-| Class interval | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 | 50–60 | Total |
-|---|---|---|---|---|---|---|---|
-| Frequency | 5 | x | 20 | 15 | y | 5 | 60 |
-{{< /question >}}
-
-{{< question n="3" source="Exercise 13.3 Q3" >}}
+{{< question n="2" source="Exercise 13.3 Q3" >}}
 A life insurance agent found the following data for distribution of ages of 100 policy holders. Calculate the median age, if policies are given only to persons having age 18 years onwards but less than 60 year.
 
 | Age (in years) | Below 20 | Below 25 | Below 30 | Below 35 | Below 40 | Below 45 | Below 50 | Below 55 | Below 60 |
@@ -138,7 +130,7 @@ A life insurance agent found the following data for distribution of ages of 100 
 | Number of policy holders | 2 | 6 | 24 | 45 | 78 | 89 | 92 | 98 | 100 |
 {{< /question >}}
 
-{{< question n="4" source="Exercise 13.3 Q4" >}}
+{{< question n="3" source="Exercise 13.3 Q4" >}}
 The lengths of 40 leaves of a plant are measured correct to the nearest millimetre, and the data obtained is represented in the following table:
 
 | Length (in mm) | 118–126 | 127–135 | 136–144 | 145–153 | 154–162 | 163–171 | 172–180 |
@@ -148,7 +140,7 @@ The lengths of 40 leaves of a plant are measured correct to the nearest millimet
 Find the median length of the leaves.
 {{< /question >}}
 
-## T6 · Choosing a measure
+## Topic 6: Choosing a measure
 
 Textbook: end of section 13.4, and Exercise 13.3 Q1.
 {.source-line}

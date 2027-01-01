@@ -10,7 +10,7 @@ lead: "Guess where the mode will land before you calculate. Then use the guess t
 toc: true
 ---
 
-## T3b · Where the mode sits
+## Optional: Where the mode sits
 
 Optional. Read it after the Mode lesson. It uses the same formula.
 {.source-line}

@@ -6,21 +6,22 @@ crumb: "Median problems"
 weight: 170
 date: 2026-12-13T11:00:00+05:30
 eyebrow: "Mathematics · Ch 13 · Statistics"
-lead: "Five questions on missing frequencies, gapped classes and choosing a measure."
+lead: "Missing frequencies, gapped classes and choosing a measure."
 ---
 
 ## Instructions
 
-- 5 questions, 2 marks each (10 marks). About 25 minutes. The challenge is a bonus.
+- 5 questions, 10 marks in all, plus a 2-mark bonus. About 25 minutes.
+- Show every step. Write the formula first.
 
 ## Questions
 
-{{< question n="1" source="2 marks" >}}
-The median is 25 and the total frequency is 50. Find a and b.
+{{< question n="1" source="Exercise 13.3 Q2 · 4 marks" >}}
+If the median of the distribution given below is 28.5, find the values of x and y.
 
-| Class | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 |
-|---|---|---|---|---|---|
-| f | 5 | a | 20 | 12 | b |
+| Class interval | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 | 50–60 | Total |
+|---|---|---|---|---|---|---|---|
+| Frequency | 5 | x | 20 | 15 | y | 5 | 60 |
 {{< /question >}}
 
 {{< question n="2" source="2 marks" >}}

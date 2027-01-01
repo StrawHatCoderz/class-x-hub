@@ -10,7 +10,7 @@ lead: "Find the value that occurs most often, even when the data is grouped."
 toc: true
 ---
 
-## T3 · Mode
+## Topic 3: Mode
 
 Textbook: section 13.3, Examples 4, 5 and 6, and Exercise 13.2.
 {.source-line}

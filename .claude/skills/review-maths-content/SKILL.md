@@ -16,7 +16,7 @@ Review with fresh eyes: judge what is on the page, not what the writer meant. A 
 4. **Repeats.** Read all practice blocks and the earlier lessons together.
 5. **Structure and pages.** Block levels, diagram placement, nothing forbidden by C3. If you can preview the site, look at it 390 px wide.
 
-For a lesson check, also apply D1–D6, and confirm no answers are in the file.
+For a lesson check, also apply D1–D7 (count how many questions are sourced against the 80/20 split, and confirm none repeats the lesson's Practice), and confirm no answers are in the file.
 
 ## Report
 Start with the verdict: **Ready** or **Not ready**. Then:

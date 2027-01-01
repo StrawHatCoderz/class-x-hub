@@ -10,9 +10,9 @@ lead: "Find the middle value using cumulative frequency."
 toc: true
 ---
 
-## T4 · Median
+## Topic 4: Median
 
-Textbook: section 13.4, Example 7, and Exercise 13.3 Q5 to Q7.
+Textbook: section 13.4, Example 7, and Exercise 13.3 Q7.
 {.source-line}
 
 ### Concept
@@ -139,27 +139,7 @@ Find the median height.
 Write the formula to find the median of a grouped data and explain the terms involved in it.
 {{< /question >}}
 
-{{< question n="3" source="Exercise 13.3 Q5" >}}
-The following table gives the distribution of the life time of 400 neon lamps:
-
-| Life time (in hours) | 1500–2000 | 2000–2500 | 2500–3000 | 3000–3500 | 3500–4000 | 4000–4500 | 4500–5000 |
-|---|---|---|---|---|---|---|---|
-| Number of lamps | 14 | 56 | 60 | 86 | 74 | 62 | 48 |
-
-Find the median life time of a lamp.
-{{< /question >}}
-
-{{< question n="4" source="Exercise 13.3 Q6" >}}
-100 surnames were randomly picked up from a local telephone directory and the frequency distribution of the number of letters in the English alphabets in the surnames was obtained as follows:
-
-| Number of letters | 1–4 | 4–7 | 7–10 | 10–13 | 13–16 | 16–19 |
-|---|---|---|---|---|---|---|
-| Number of surnames | 6 | 30 | 40 | 16 | 4 | 4 |
-
-Determine the median number of letters in the surnames. Find the mean number of letters in the surnames? Also, find the modal size of the surnames.
-{{< /question >}}
-
-{{< question n="5" source="2026 paper Q32(a), 8 marks · also 2023 paper Q31(a) · Exercise 13.3 Q7" >}}
+{{< question n="3" source="2026 paper Q32(a), 8 marks · also 2023 paper Q31(a) · Exercise 13.3 Q7" >}}
 The distribution below gives the weights of 30 students of a class. Find the median weight of the students using the cumulative frequencies.
 
 | Weight (in kg) | 40–45 | 45–50 | 50–55 | 55–60 | 60–65 | 65–70 | 70–75 |

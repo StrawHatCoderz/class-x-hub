@@ -10,7 +10,7 @@ Read `CONTENT_RULES.md` and the naming table in `CONTENT_STRUCTURE.md` first.
 ## Creating a lesson check
 1. Read the lesson it checks, the earlier lessons and existing checks, so questions are new and mix earlier topics.
 2. Write `content/assessments/<subject>-<chapter>-<lesson-slug>.md`, copying the front matter and Instructions block of an existing check.
-3. Default: 5 questions, 3 marks each, about 30 minutes. A challenge question is optional and extra, last, as `source="Challenge · bonus N marks"`.
+3. Default: 5 questions, about 30 minutes. Apply D7 (80/20): 4 of 5 from the textbook or past papers that the lesson's Practice does not already use, each with its source in `source=`, and 1 original challenge, last, as `source="Challenge · bonus N marks"`. If the unused sourced pool is too small, say so to the owner.
 4. Write the answer key **outside the repository** and give it to the owner privately. The repo is public.
 5. Run `review-maths-content`.
 
