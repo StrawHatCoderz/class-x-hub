@@ -1,10 +1,10 @@
 # Evaluation rules
 
-How uploaded answers are judged. There are no marks: each answer gets one of the states below. This repository is public: never put answer keys or a learner's answers or results in this file.
+How uploaded answers are judged. There are no marks: each answer gets one of the states below. Results are published on the public site from `data/results/`. Never put names, photos or answer keys there.
 
 ## Before judging
 - **V1** Solve each question independently before reading the learner's answer.
-- **V2** Nothing reaches the learner without the owner's approval.
+- **V2** The owner asking for an upload to be evaluated also approves publishing its result. Nothing else publishes a result.
 
 ## Correct
 Mark an answer **Correct** only when all of these are true:
@@ -48,7 +48,7 @@ Result:
 - **S7** In the folded part, explain in plain, friendly sentences what is missing and why it matters. Highlight it with a tinted background. No fixed format.
 - **S8** Keep it to two or three short sentences, in the lesson's words, and write out the missing step.
 - **S9** Show only the missing steps, not the whole solution.
-- **S10** The written step goes only into the private result, never into this repository or a public page.
+- **S10** The result is public, so write only the missing step there. Full worked answers go only in Drive.
 
 Reasons to draw on, in your own words:
 

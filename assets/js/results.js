@@ -1,12 +1,10 @@
 (function () {
   "use strict";
 
-  // Approved results, shown under each question on the device that uploaded the answers.
-  var root = document.querySelector("[data-upload]");
+  // Results come with the page, from data/results/.
+  var source = document.querySelector("[data-results]");
   var questions = document.querySelectorAll(".question");
-  var code = null;
-  try { code = localStorage.getItem("resultsCode"); } catch (e) {}
-  if (!root || !questions.length || !code) return;
+  if (!source || !questions.length) return;
 
   var STATES = {
     correct: "Correct",
@@ -59,22 +57,7 @@
     text.parentNode.appendChild(box);
   }
 
-  fetch(root.dataset.url, {
-    method: "POST",
-    headers: { "Content-Type": "text/plain;charset=utf-8" },
-    body: JSON.stringify({
-      action: "results",
-      code: code,
-      subject: root.dataset.subject,
-      chapter: root.dataset.chapter,
-      check: root.dataset.check
-    })
-  }).then(function (res) { return res.json(); }).then(function (out) {
-    if (out.error === "code") {
-      try { localStorage.removeItem("resultsCode"); } catch (e) {}
-    }
-    if (!out.ok || !out.results || !out.results.questions) return;
-    // Keys count the questions from the top of the page: lessons can repeat numbers.
-    questions.forEach(function (q, i) { show(q, out.results.questions[i + 1]); });
-  }).catch(function () {});   // offline: the page reads as usual
+  var results = JSON.parse(source.textContent).questions || {};
+  // Keys count the questions from the top of the page: lessons can repeat numbers.
+  questions.forEach(function (q, i) { show(q, results[i + 1]); });
 })();

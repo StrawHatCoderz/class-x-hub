@@ -1,0 +1,28 @@
+{
+ "questions": {
+  "1": {
+   "state": "partly",
+   "issue": "Calculation slip",
+   "note": [
+    "Your table and values are right. It went wrong in the bracket: you **multiplied by 5 twice**. Your answer should fall between 145 and 150."
+   ],
+   "fix": "145 + (14.5 ÷ 18) × 5, with the × 5 done **once**."
+  },
+  "2": {
+   "state": "partly",
+   "issue": "Unfinished term",
+   "note": [
+    "The formula is right. For **cf** you wrote only \"cumulative frequency\", so it is not clear which class it comes from."
+   ],
+   "fix": "cf = cumulative frequency of the class **before** the median class."
+  },
+  "3": {
+   "state": "partly",
+   "issue": "Wrong value picked",
+   "note": [
+    "Your running totals are right. You picked **50–55** as the median class, but its total is only 13 and you need to pass 15."
+   ],
+   "fix": "The median class is **55–60**. Take l, cf and f again and redo it."
+  }
+ }
+}

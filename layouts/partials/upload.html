@@ -51,7 +51,7 @@
     </form>
   </dialog>
   </div>
-  {{ range slice "js/upload.js" "js/results.js" }}
+  {{ range slice "js/upload.js" }}
     {{ $js := resources.Get . | minify | fingerprint }}
     <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
   {{ end }}

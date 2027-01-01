@@ -14,7 +14,6 @@ function doPost(e) {
     var props = PropertiesService.getScriptProperties();
     var code = props.getProperty("UPLOAD_CODE");
     if (!code || body.code !== code) return reply({ ok: false, error: "code" });
-    if (body.action === "results") return reply({ ok: true, results: readResults(props, body) });
 
     var page = Number(body.page);
     if (!(page >= 1 && page <= MAX_PAGES && page === Math.floor(page))) return reply({ ok: false, error: "page" });
@@ -67,33 +66,8 @@ function rootFolder(props) {
 }
 
 function child(parent, name) {
-  return existing(parent, name) || parent.createFolder(name);
-}
-
-// Skips folders that are in the bin.
-function existing(parent, name) {
   var found = parent.getFoldersByName(name);
-  while (found.hasNext()) {
-    var folder = found.next();
-    if (!folder.isTrashed()) return folder;
-  }
-  return null;
-}
-
-// An approved result is "results.json" in the check's folder. Reading never creates anything.
-function readResults(props, body) {
-  var folder = rootFolder(props);
-  [body.subject, body.chapter, body.check].forEach(function (part) {
-    folder = folder && existing(folder, clean(part));
-  });
-  if (!folder) return null;
-  var files = folder.getFilesByName("results.json");
-  var newest = null;
-  while (files.hasNext()) {
-    var file = files.next();
-    if (!file.isTrashed() && (!newest || file.getLastUpdated() > newest.getLastUpdated())) newest = file;
-  }
-  return newest ? JSON.parse(newest.getBlob().getDataAsString()) : null;
+  return found.hasNext() ? found.next() : parent.createFolder(name);
 }
 
 function clean(text) {

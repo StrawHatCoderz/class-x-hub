@@ -1,0 +1,43 @@
+{
+ "questions": {
+  "1": {
+   "state": "partly",
+   "issue": "Wrong value picked",
+   "note": [
+    "Putting the numbers in order was right. It went wrong when you picked **11** as the middle."
+   ],
+   "fix": "There are 6 numbers, so there are **two** middle ones, 9 and 11. Take their average."
+  },
+  "2": {
+   "state": "partly",
+   "issue": "Calculation slip",
+   "note": [
+    "Your table, formula and values are all right. Only the last division slipped: you wrote **406.9**."
+   ],
+   "fix": "35000 ÷ 86 = **406.98**. Then add it to 3000."
+  },
+  "3": {
+   "state": "partly",
+   "issue": "Calculation slip",
+   "note": [
+    "Your median and mode are right. In the mean table, the 7–10 row has **420**, so the total and the mean came out wrong."
+   ],
+   "fix": "40 × 8.5 = **340**. Add the f × x column again."
+  },
+  "4": {
+   "state": "partly",
+   "issue": "Calculation slip",
+   "note": [
+    "Your running totals and formula are right. It went wrong when you found the frequencies: **26 − 9 = 15**.",
+    "Subtract the running total before it, not the frequency before it."
+   ],
+   "fix": "For 20–30 the frequency is **26 − 14 = 12**. Find 30–40 the same way, then choose the median class again."
+  },
+  "5": {
+   "state": "check",
+   "note": [
+    "The Q5 page is cut off in the photo. Please send that page again."
+   ]
+  }
+ }
+}
