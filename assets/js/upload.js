@@ -8,7 +8,7 @@
   if (!root) return;
 
   var form = root.querySelector("form");
-  var input = root.querySelector("[data-upload-input]");
+  var inputs = root.querySelectorAll("[data-upload-input]");
   var list = root.querySelector("[data-upload-list]");
   var code = root.querySelector("[data-upload-code]");
   var send = root.querySelector("[data-upload-send]");
@@ -48,8 +48,10 @@
   function refresh() {
     root.querySelector("[data-upload-keep]").hidden = !busy;
     send.disabled = busy || preparing > 0 || !photos.length;
-    input.disabled = busy;
-    input.parentNode.classList.toggle("is-disabled", busy);
+    inputs.forEach(function (input) {
+      input.disabled = busy;
+      input.parentNode.classList.toggle("is-disabled", busy);
+    });
     code.disabled = busy;
   }
 
@@ -109,7 +111,8 @@
     });
   }
 
-  input.addEventListener("change", function () {
+  function addFiles() {
+    var input = this;
     var files = Array.prototype.slice.call(input.files);
     input.value = "";
     if (busy || !files.length) return;   // pages cannot change during a send
@@ -135,7 +138,8 @@
       else say("Check that each photo is clear before sending.");
       refresh();
     });
-  });
+  }
+  inputs.forEach(function (input) { input.addEventListener("change", addFiles); });
 
   function base64(blob) {
     return new Promise(function (resolve, reject) {
