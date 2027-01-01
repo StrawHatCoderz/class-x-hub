@@ -94,11 +94,10 @@ Mark an answer **Wrong** when the method is wrong from the start.
 - **B2** Skipping it shows nothing.
 - **B3** After any attempt, right or wrong, explain the method in at most three lines.
 
-## Redo on the page
-- **D1** Redo questions are those marked Partly right, Wrong or Not attempted.
-- **D2** Highlight the whole question with a tinted background and a "Redo" label, visible without opening anything. Do not use a left-border stripe.
-- **D3** At the top of the result, list them, such as "Redo: Q2, Q4". Each number jumps to its question.
-- **D4** Cannot check is not a redo. It asks for the page again.
+## On the page
+- **D1** Each result sits under its question, in a callout that is folded until opened. Nothing is added at the top of the page.
+- **D2** Questions marked Partly right, Wrong or Not attempted carry a small "Redo" tag, visible without opening anything. Do not tint the whole question.
+- **D3** Cannot check is not a redo. It asks for the page again.
 
 ## Which one to use
 Take the first that fits: Cannot check, Not attempted, Correct, Correct with steps missing, Partly right, Wrong.

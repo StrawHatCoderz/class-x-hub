@@ -23,12 +23,25 @@ Read `EVALUATION_RULES.md` first. It is the only source for states, wording and 
 ## 3. Draft the result
 Write `<check>-results.md` **outside the repository**. The repo is public.
 
-- First line: the count per state, then `Redo: Q2, Q4` if any (D3).
+- First line: the count per state.
 - Then each question in page order: number, short title, state, issue name if Partly right, and the folded note the rules call for.
 - No marks and no scores.
 
 ## 4. Hand over
 1. Send the draft to the owner. Say which pages you judged and anything you were unsure of.
 2. Nothing reaches the learner without the owner's approval (V2).
-3. The site cannot show results yet. Do not add a result to any page, commit it or push it.
-4. If a case is not covered by the rules, tell the owner and propose a rule. Do not decide it silently.
+3. Never put a result in the repository.
+
+## 5. Publish, only after the owner approves
+Create `results.json` with the Drive connector in the check's folder (`Class X Answers / subject / chapter / check`), as plain text, not a Google Doc. The page shows it under each question on the device that uploaded.
+
+```json
+{"questions": {"1": {"state": "partly", "issue": "Calculation slip", "note": ["..."], "fix": "..."}}}
+```
+
+- Keys count the questions from the top of the page, starting at 1.
+- `state`: `correct`, `steps`, `partly`, `wrong`, `none` or `check`.
+- `issue`, `note`, `fix` and `steps` are optional. `steps` is the numbered hint for `wrong`. `**words**` are highlighted.
+
+## 6. Gaps
+If a case is not covered by the rules, tell the owner and propose a rule. Do not decide it silently.

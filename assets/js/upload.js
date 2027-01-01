@@ -30,7 +30,7 @@
   var busy = false;
   var preparing = 0;
 
-  // The code is typed for each send. Drop any copy saved by an earlier version.
+  // The box is typed in for each send. Drop any copy saved by an earlier version.
   try { localStorage.removeItem("uploadCode"); } catch (e) {}
 
   function say(text, isError) {
@@ -195,6 +195,8 @@
           .then(function () { p.sent = true; bar.value = (i + 1) / photos.length; });
       });
     }, Promise.resolve()).then(function () {
+      // Kept on this device so approved results can be shown under the questions.
+      try { localStorage.setItem("resultsCode", code.value.trim()); } catch (e) {}
       code.value = "";
       var n = photos.length;
       photos.forEach(function (p) { URL.revokeObjectURL(p.url); });
