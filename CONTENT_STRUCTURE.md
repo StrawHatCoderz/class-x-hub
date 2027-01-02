@@ -23,12 +23,13 @@ Inside a block:
 
 This applies to every lesson, formula sheet and assessment, in every subject.
 
+- **One question, once per chapter.** A question appears only once across a chapter's diagnostic, worked examples, practice, lesson checks and whole-chapter check. It is the same question if it uses the same data or asks the same thing in the same words, even when another source prints it or another method is asked for. This applies to everything published after 2 January 2027; Statistics and Probability stay as they are.
 - **One question per skill.** Each practice question must test something no other question on the page tests. Two questions are duplicates when they ask the same thing with different numbers or wording (for example, "P(E) = 0.05, find P(not E)" and "P(E) = 0.3, find P(not E)").
 - **Keep one, credit the rest.** When the textbook and past papers ask the same question, keep one copy and name the other sources in its `source` line, for example `source="Exercise 14.1 Q4 · also 2024 paper Q12"`. Prefer the past-paper version when the wording is the same, since that is the exam format.
 - **Keep only the new parts.** When a question overlaps only partly with one already on the page, keep just the parts that are new and say so in the source line ("parts not covered above").
 - **No repeat of the worked example.** A question already solved as a worked example in the Concept section does not appear again under Practice.
 - **Say each fact once.** Don't restate a rule, definition or tip that the page already gave. Refer back to it instead.
-- **Check the whole page, not just one topic.** Before publishing, read every Practice block on the page together and remove repeats.
+- **Check the whole chapter, not just one page.** Before publishing, read every Practice block on the page together, then compare its questions with the chapter's other lessons and checks, and remove repeats.
 
 # Naming assessments
 

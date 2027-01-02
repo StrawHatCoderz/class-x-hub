@@ -13,7 +13,7 @@ You need the textbook chapter, the 2025 and 2026 papers and the 2027 blueprint. 
 Scanned PDFs often extract badly: render pages with `pdftoppm` and read the images. If a source is missing or unreadable, say which and stop. Do not fill the gap from memory, because an invented "textbook" question looks exactly like a real one.
 
 ## 2. Plan the chapter slice
-List, in textbook order, the ideas this lesson covers, the textbook questions for each, and past-paper questions with year and marks. Use the marks to decide depth (A2). Show this plan if the scope is unclear.
+List, in textbook order, the ideas this lesson covers, the textbook questions for each, and past-paper questions with year and marks. Use the marks to decide depth (A2). Give each question one place in the chapter: this lesson's practice, a check, or the whole-chapter check (D8). If the chapter has no such list yet, make it for the whole chapter first. Show this plan if the scope is unclear.
 
 ## 3. Write
 - One file per lesson in `content/maths/chNN-name/`, following the neighbouring files' names and front matter. Keep `draft: true`.

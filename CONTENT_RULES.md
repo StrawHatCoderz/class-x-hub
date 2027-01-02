@@ -51,12 +51,13 @@ General rules apply to every subject. The skills cover **Mathematics only** for 
 - **D4** Every other question tests only what has been taught.
 - **D5** State the time. Do not state marks (C5).
 - **D6** Answer keys stay private.
-- **D7** The 80/20 rule: in every check, 4 of every 5 questions come from the textbook or past papers, and 1 of every 5 is an original question from outside the lesson that stretches the learner (this is the D3 challenge). Sourced questions must not already be in that lesson's Practice. Each carries its source. If fewer unused sourced questions remain, use all that exist, fill the rest with original questions, and tell the owner.
+- **D7** The 80/20 rule: in every check, 4 of every 5 questions come from the textbook or past papers, and 1 of every 5 is an original question from outside the lesson that stretches the learner (this is the D3 challenge). No question may already appear anywhere else in the chapter (D8). Each carries its source. If fewer unused sourced questions remain, use all that exist, fill the rest with original questions, and tell the owner.
+- **D8** No question is repeated within a chapter, as set out under "One question, once per chapter" in CONTENT_STRUCTURE.md. Before writing a chapter, share the textbook and past-paper questions out between practice, lesson checks and the whole-chapter check, and hold some past-paper questions back for the whole-chapter check.
 
 ### Review
 - **E1** Trace every fact and practice question to its source.
 - **E2** Solve every question and worked example independently.
-- **E3** Check for out-of-syllabus content, untaught terms or methods, and repeats. The labelled challenge question may use an untaught method.
+- **E3** Check for out-of-syllabus content, untaught terms or methods, and repeats anywhere in the chapter (D8). The labelled challenge question may use an untaught method.
 - **E4** Report each finding as **blocker** (wrong or misleading, or breaks a rule) or **improvement**.
 - **E5** Review is a separate pass from writing.
 
