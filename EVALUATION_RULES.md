@@ -69,7 +69,7 @@ Mark an answer **Partly right** when the start is sound and something later is w
 - **P3** A right answer from wrong working belongs here (R8).
 - **P4** Point to the first slip only. Later steps that follow correctly from it are not new mistakes.
 - **P5** The learner sees "Partly right". Name the issue (one of P2 or P3) and highlight it with a tinted background. say in two or three friendly sentences where it first went wrong and why, and highlight the wrong step or value.
-- **P6** Write out only that step as it should be. Leave the rest for the learner to redo.
+- **P6** Show how to redo it from that step, as set out under "Explaining a Redo question" in [RESULT_DOC_RULES.md](RESULT_DOC_RULES.md). Do not give the final answer.
 
 ## Wrong
 Mark an answer **Wrong** when the method is wrong from the start.
@@ -95,6 +95,8 @@ Mark an answer **Wrong** when the method is wrong from the start.
 - **B3** After any attempt, right or wrong, explain the method in at most three lines.
 
 ## In the result document
+Layout, fonts, colours and the formula and steps boxes are in [RESULT_DOC_RULES.md](RESULT_DOC_RULES.md).
+
 - **D1** One PDF per upload, named "Results - <set>.pdf", with the questions in page order.
 - **D2** Mark questions that are Partly right, Wrong or Not attempted with "Redo" beside the question number.
 - **D3** Cannot check is not a redo. It asks for the page again.
