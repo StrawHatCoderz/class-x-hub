@@ -16,6 +16,8 @@
         {{ end }}
       {{ end }}
     {{ end }}
+    {{/* A starting diagnostic goes live before its chapter folder exists, so it names the folder itself. */}}
+    {{ if not $chDir }}{{ $chDir = $.Params.chapterDir | default "" }}{{ end }}
   {{ else }}
     {{/* A lesson: its folder is the chapter. Kept apart from the check of the same name. */}}
     {{ with $.CurrentSection.Parent }}{{ $subject = .Title }}{{ end }}

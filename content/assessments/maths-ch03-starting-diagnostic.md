@@ -4,6 +4,7 @@ linkTitle: "Linear equations: Starting diagnostic"
 navTitle: "Linear equations: Starting diagnostic"
 crumb: "Starting diagnostic"
 weight: 205
+chapterDir: "ch03-linear-equations"
 date: 2027-01-02T12:00:00+05:30
 lead: "Ten questions on ideas from Classes 8 and 9 that Chapter 3 needs. Do this before the first lesson. The last two are challenges."
 ---
