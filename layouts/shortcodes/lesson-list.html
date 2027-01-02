@@ -1,5 +1,8 @@
+{{/* Lessons run in textbook order. Checks run newest first. */}}
+{{ $pages := .Page.RegularPages.ByWeight }}
+{{ if eq .Page.Section "assessments" }}{{ $pages = $pages.Reverse }}{{ end }}
 <ol class="lessons">
-{{ range .Page.RegularPages.ByWeight }}
+{{ range $pages }}
   <li><a href="{{ .RelPermalink }}"><span class="lessons__title">{{ .Title }}</span>{{ with .Params.lead }}<span class="lessons__lead">{{ . }}</span>{{ end }}</a></li>
 {{ end }}
 </ol>

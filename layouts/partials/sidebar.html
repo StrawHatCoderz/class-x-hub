@@ -1,4 +1,12 @@
 {{ $current := . }}
+{{/* On a page outside any chapter (Home, a subject, Assessments, search), the latest published chapter starts open.
+     Latest goes by the `date` in the chapter's _index.md. */}}
+{{ $latest := false }}
+{{ if not (or (partial "chapter.html" .) (and .IsPage (eq .Section "assessments"))) }}
+  {{ range site.Sections }}{{ range .Sections }}
+    {{ if or (not $latest) (gt .Date.Unix $latest.Date.Unix) }}{{ $latest = . }}{{ end }}
+  {{ end }}{{ end }}
+{{ end }}
 <nav id="sidebar" class="sidebar" aria-label="Contents" data-sidebar>
   <div class="sidebar__close">
     <p class="label">Contents</p>
@@ -15,21 +23,26 @@
         <span class="nav-subject__dot" aria-hidden="true"></span>{{ .Title }}
       </a>
       {{ range .Sections.ByWeight }}
-        {{ $chapter := . }}
-        <a class="nav-chapter" href="{{ .RelPermalink }}">{{ .Params.navTitle | default .Title }}</a>
-        <ul class="nav-list">
-          <li><a class="nav-item" href="{{ .RelPermalink }}"{{ if eq $current $chapter }} aria-current="page"{{ end }}>Overview</a></li>
-          {{ range $chapter.RegularPages.ByWeight }}
-            <li><a class="nav-item" href="{{ .RelPermalink }}"{{ if eq $current . }} aria-current="page"{{ end }}>{{ .Params.navTitle | default .LinkTitle }}</a></li>
-          {{ end }}
-        </ul>
+        {{ partial "nav-group.html" (dict "current" $current "title" (.Params.navTitle | default .Title) "overview" . "open" (eq . $latest) "pages" .RegularPages.ByWeight) }}
       {{ end }}
       {{ if and (not .Sections) .RegularPages }}
-        <ul class="nav-list nav-list--flat">
-          {{ range .RegularPages.ByWeight }}
-            <li><a class="nav-item" href="{{ .RelPermalink }}"{{ if eq $current . }} aria-current="page"{{ end }}>{{ .Params.navTitle | default .LinkTitle }}</a></li>
-          {{ end }}
-        </ul>
+        {{/* Checks are grouped by chapter, read from the file name: <subject>-chNN-<lesson>.
+             Newest first, for the chapters and for the checks inside each. */}}
+        {{ $groups := dict }}{{ $keys := slice }}
+        {{ range .RegularPages.ByWeight.Reverse }}
+          {{ $key := delimit (first 2 (split .File.ContentBaseName "-")) "-" }}
+          {{ if not (in $keys $key) }}{{ $keys = $keys | append $key }}{{ end }}
+          {{ $groups = merge $groups (dict $key ((index $groups $key | default slice) | append .)) }}
+        {{ end }}
+        {{ range $key := $keys }}
+          {{ $pages := index $groups $key }}
+          {{ $first := index $pages 0 }}
+          {{/* "Statistics: Mode" gives the chapter topic, "Statistics". */}}
+          {{ $topic := index (split (replace ($first.Params.navTitle | default $first.LinkTitle) " · " ": ") ": ") 0 }}
+          {{ $number := strings.TrimLeft "0" (index (findRE `[0-9]+` $key 1 | default (slice "")) 0) }}
+          {{ $title := cond (ne $number "") (printf "Ch %s: %s" $number $topic) $topic }}
+          {{ partial "nav-group.html" (dict "current" $current "title" $title "pages" $pages "short" true) }}
+        {{ end }}
       {{ end }}
     </div>
     {{ end }}

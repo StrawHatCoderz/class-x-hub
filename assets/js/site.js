@@ -35,12 +35,22 @@
     // Keep keyboard focus inside the open drawer.
     sidebar.addEventListener("keydown", function (e) {
       if (e.key !== "Tab" || desktop.matches || !sidebar.classList.contains("is-open")) return;
-      var f = sidebar.querySelectorAll("a[href], button");
+      // Links inside a closed chapter are hidden, so they can't take focus.
+      var f = Array.prototype.filter.call(sidebar.querySelectorAll("a[href], button, summary"), function (el) {
+        return el.tagName === "SUMMARY" || !el.closest("details:not([open])");
+      });
       if (!f.length) return;
       var first = f[0], last = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     });
+  }
+
+  /* ---------- Contents list: bring the current page into view ---------- */
+  var here = sidebar && sidebar.querySelector('[aria-current="page"]');
+  if (here) {
+    var gap = here.getBoundingClientRect().bottom - sidebar.getBoundingClientRect().bottom;
+    if (gap > 0) sidebar.scrollTop += gap + 48;
   }
 
   /* ---------- "On this page": highlight the section in view ---------- */

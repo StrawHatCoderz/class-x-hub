@@ -59,7 +59,12 @@ a:hover { text-decoration-thickness: 2px; }
 .nav-section { margin: 0 0 8px; }
 .nav-subject { display: flex; align-items: center; gap: 10px; padding: 7px 4px; font: var(--button); color: var(--text-ink); text-decoration: none; }
 .nav-subject__dot { width: 10px; height: 10px; border-radius: 2px; background: var(--subject-maths); flex: none; }
-.nav-chapter { display: block; padding: 6px 0 6px 20px; font: var(--button); font-size: 15px; color: var(--subject-maths); text-decoration: none; }
+.nav-chapter { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; padding: 6px 8px 6px 20px; font: var(--button); font-size: 15px; color: var(--subject-maths); cursor: pointer; list-style: none; border-radius: var(--radius); }
+.nav-chapter::-webkit-details-marker { display: none; }
+.nav-chapter:hover { background: var(--bg-paper); }
+.nav-chapter svg { width: 18px; height: 18px; flex: none; color: var(--text-muted); transition: transform 0.15s ease; }
+.nav-group[open] > .nav-chapter svg { transform: rotate(90deg); }
+.nav-group[open] > .nav-list { padding-bottom: 8px; }
 .nav-list { list-style: none; margin: 0; padding: 0 0 0 20px; }
 .nav-item { display: block; padding: 7px 12px 7px 16px; font: var(--nav); color: var(--text-ink); text-decoration: none; border-radius: var(--radius); }
 .nav-item:hover { background: var(--bg-paper); }

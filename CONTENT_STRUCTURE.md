@@ -41,5 +41,8 @@ Name every assessment after the lesson it checks, never with a number such as "C
 | `title` | `<Lesson name>: diagnostic check` | Complements & bounds: diagnostic check |
 | `navTitle`, `linkTitle` | `<Chapter topic>: <Lesson name>` | Probability: Complements & bounds |
 | `crumb` | `<Lesson name>` | Complements & bounds |
+| `weight` | higher than every check already published | 210 |
+
+The site lists checks newest first, by `weight`, and groups them in the contents list by the `<subject>-<chapter>` part of the file name.
 
 When a check also covers earlier lessons, it is still named after the latest lesson; say in the `lead` which lessons it covers.

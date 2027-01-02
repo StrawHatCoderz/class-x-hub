@@ -1,0 +1,13 @@
+{{/* One folding chapter in the contents list. The chapter of the current page starts open, the rest start folded unless `open` is set.
+     Takes: current, title, pages, open (optional), overview (optional chapter page), short (use the crumb as the item name). */}}
+{{ $current := .current }}{{ $short := .short }}
+{{ $open := or .open (and .overview (eq $current .overview)) (in .pages $current) }}
+<details class="nav-group"{{ if $open }} open{{ end }}>
+  <summary class="nav-chapter"><span>{{ .title }}</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+  <ul class="nav-list">
+    {{ with .overview }}<li><a class="nav-item" href="{{ .RelPermalink }}"{{ if eq $current . }} aria-current="page"{{ end }}>Overview</a></li>{{ end }}
+    {{ range .pages }}
+    <li><a class="nav-item" href="{{ .RelPermalink }}"{{ if eq $current . }} aria-current="page"{{ end }}>{{ $name := .Params.navTitle | default .LinkTitle }}{{ if $short }}{{ $name = .Params.crumb | default $name }}{{ end }}{{ $name }}</a></li>
+    {{ end }}
+  </ul>
+</details>
