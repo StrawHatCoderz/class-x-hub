@@ -9,7 +9,7 @@ How uploaded answers are judged. There are no marks: each answer gets one of the
 ## Correct
 Mark an answer **Correct** only when all of these are true:
 
-- **R1** The final answer is right.
+- **R1** The final answer is right, or is off only by a small slip (R12).
 - **R2** The method is valid. Any valid method counts, unless the question asks for a particular one.
 - **R3** The working the question needs is shown. A question answered in one step needs only the answer. A calculation needs the formula or key step, the values put in, and the table if it has one.
 - **R4** Every part of the question is answered and right.
@@ -17,7 +17,8 @@ Mark an answer **Correct** only when all of these are true:
 Accept:
 
 - **R5** Equal forms, such as a fraction and its decimal.
-- **R6** A rounding difference of up to 0.01 in a decimal answer.
+- **R6** A rounding difference of up to 0.01 in a decimal answer. This needs no note.
+- **R12** A small slip when the method is right: a final answer rounded wrongly or cut off too early (such as 12.3 for 12.38), or a term described correctly but not in full. Always add the one-line note (R11). A wrong calculation, a wrong value picked or a missing part is not a small slip; see Partly right.
 - **R7** Untidy work, spelling slips and crossed-out attempts. Mark what is not crossed out.
 
 Do not mark as Correct:
@@ -28,7 +29,7 @@ Do not mark as Correct:
 Result:
 
 - **R10** The learner sees a tick and "Correct", usually with nothing else.
-- **R11** Only when needed, add one line of at most 15 words, under the tick. It is needed when something should change next time, such as rounding or a missing unit.
+- **R11** Only when needed, add one line of at most 15 words, under the tick. It is needed when something should change next time, such as rounding or a missing unit, and always for a small slip (R12).
 
 ## Correct with steps missing
 Mark an answer **Correct, steps missing** when all of these are true:
@@ -65,7 +66,7 @@ Reasons to draw on, in your own words:
 Mark an answer **Partly right** when the start is sound and something later is wrong or unfinished.
 
 - **P1** At least one step the question needs is right.
-- **P2** This covers a calculation slip, a wrong value picked, an unfinished answer, or only some parts right.
+- **P2** This covers a calculation slip (but not a rounding slip, R12), a wrong value picked, an unfinished answer, or only some parts right.
 - **P3** A right answer from wrong working belongs here (R8).
 - **P4** Point to the first slip only. Later steps that follow correctly from it are not new mistakes.
 - **P5** The learner sees "Partly right". Name the issue (one of P2 or P3) and highlight it with a tinted background. say in two or three friendly sentences where it first went wrong and why, and highlight the wrong step or value.
